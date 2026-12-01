@@ -4,6 +4,7 @@
   /* Reviews slider: one card on mobile, two from 768px. Uses Swiper (loaded from cdnjs). */
   const init = () => {
     document.querySelectorAll('[data-rr-reviews-slider]').forEach((slider) => {
+      const readMoreUpdates = [];
       slider.querySelectorAll('.rr-review-read-more').forEach((button) => {
         const quote = button.closest('blockquote')?.querySelector('[data-review-quote]');
         if (!quote) {
@@ -27,7 +28,8 @@
         };
 
         updateReadMore();
-        window.addEventListener('resize', updateReadMore);
+        readMoreUpdates.push(updateReadMore);
+        window.addEventListener('resize', () => window.requestAnimationFrame(updateReadMore));
         button.addEventListener('click', () => {
           const expanded = button.getAttribute('aria-expanded') !== 'true';
           quote.classList.toggle('is-collapsed', !expanded);
@@ -75,6 +77,10 @@
         breakpoints: {
           768: { slidesPerView: 2, spaceBetween: 22 },
         },
+      });
+
+      window.requestAnimationFrame(() => {
+        readMoreUpdates.forEach((update) => update());
       });
     });
   };
