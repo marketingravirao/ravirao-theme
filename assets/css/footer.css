@@ -788,3 +788,569 @@
         animation: none !important;
     }
 }
+
+.business-enquiry-section--standard {
+    padding: 88px 0;
+    border-top: 0;
+    background: linear-gradient(110deg, #3a4f6b 0%, #22354e 55%, #0e2038 100%);
+    color: #fff;
+}
+
+.business-enquiry-section--standard::before {
+    display: none;
+}
+
+.business-enquiry-section--standard .business-enquiry-section__heading--standard {
+    position: relative;
+    z-index: 1;
+    width: min(1180px, 90%);
+    max-width: none;
+    margin: 0 auto 38px;
+    text-align: center;
+}
+
+.business-enquiry-section--standard .business-enquiry-section__eyebrow {
+    margin: 0 0 10px;
+    color: #d5a677;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.19em;
+    line-height: 1.4;
+    text-transform: uppercase;
+}
+
+.business-enquiry-section--standard .business-enquiry-section__heading .rr-section-title {
+    margin: 0;
+    color: #f6f0e4;
+    font-family: Georgia, "Times New Roman", serif !important;
+    font-size: clamp(36px, 4.2vw, 58px) !important;
+    font-weight: 400;
+    line-height: 1.08;
+    letter-spacing: -0.045em;
+    text-align: center;
+}
+
+.business-enquiry-layout--standard {
+    width: min(1180px, 90%);
+    max-width: none;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: stretch;
+    gap: clamp(2rem, 4vw, 3.5rem);
+    padding: 46px 50px;
+    border-radius: 6px;
+    background: #fff;
+    box-shadow: 0 30px 70px rgba(5, 12, 24, 0.45);
+    color: #0e2038;
+}
+
+.business-enquiry-section--standard .business-enquiry-copy {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+}
+
+.business-enquiry-section--standard .business-enquiry-copy p,
+.business-enquiry-section--standard .business-enquiry-copy .business-enquiry-section__description {
+    color: #22354e;
+}
+
+.business-enquiry-section--standard .business-enquiry-copy .business-enquiry-section__description {
+    margin: 0 0 16px;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.business-enquiry-section--standard .business-enquiry-copy .business-enquiry-section__services {
+    margin: 0;
+    color: #d83c30;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    line-height: 1.6;
+    text-transform: uppercase;
+}
+
+.business-enquiry-section--standard .business-enquiry-section__channels {
+    max-width: none;
+    gap: 14px;
+    margin-top: 24px;
+}
+
+.business-enquiry-section--standard .business-enquiry-section__channels a {
+    color: #0e2038;
+}
+
+.business-enquiry-section--standard .business-enquiry-section__icon {
+    border-color: #efcfca;
+    background: #fdf4f2;
+}
+
+.business-enquiry-section--standard .business-enquiry-section__icon svg {
+    color: #d83c30;
+}
+
+.business-enquiry-section--standard .business-enquiry-section__channels a:hover .business-enquiry-section__icon {
+    background: #fbe3df;
+}
+
+.business-enquiry-section--standard .business-enquiry-section__contact small {
+    color: #3a4f6b;
+}
+
+.business-enquiry-section--standard .business-enquiry-copy .business-enquiry-section__appointment {
+    max-width: none;
+    margin: auto 0 0;
+    padding-top: 22px;
+    color: #617283;
+}
+
+.business-enquiry-section--standard .business-enquiry-form {
+    min-height: 80vh;
+    padding: 30px;
+    border-top: 5px solid #d83c30;
+    background: #e8e0d0;
+}
+
+.business-enquiry-section--standard .business-enquiry-form iframe {
+    min-height: max(459px, calc(80vh - 7rem));
+}
+
+.business-enquiry-section--standard .business-enquiry-section__form-title {
+    color: #0e2038;
+    font-family: Georgia, "Times New Roman", serif !important;
+}
+
+.ravirao-site-footer {
+    padding: 56px 0 28px;
+    background: #131b29;
+    color: #e8e0d0;
+}
+
+.ravirao-site-footer__inner {
+    width: min(1180px, 90%);
+    margin-inline: auto;
+}
+
+.ravirao-site-footer__grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1.1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.ravirao-site-footer__brand p {
+    max-width: 280px;
+    margin: 12px 0 0;
+    color: #a9bbcd;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.ravirao-site-footer__logo {
+    display: inline-flex;
+    align-items: center;
+    padding: 10px 14px;
+    border-radius: 2px;
+    background: #f6f0e4;
+}
+
+.ravirao-site-footer__logo img {
+    display: block;
+    width: auto;
+    height: clamp(28px, 7vw, 36px);
+    object-fit: contain;
+}
+
+.ravirao-site-footer__column {
+    min-width: 0;
+}
+
+.ravirao-site-footer__column h2 {
+    margin: 0 0 14px;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+
+.ravirao-site-footer__column ul {
+    display: grid;
+    gap: 9px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 13px;
+}
+
+.ravirao-site-footer__column a {
+    color: #e8e0d0;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.ravirao-site-footer__column a:hover,
+.ravirao-site-footer__column a:focus-visible {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.ravirao-site-footer__appointment {
+    color: rgba(229, 213, 187, 0.62);
+    font-size: 12px;
+}
+
+.ravirao-site-footer__bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.11);
+    color: rgba(229, 213, 187, 0.62);
+    font-size: 11px;
+}
+
+.ravirao-site-footer__bottom a {
+    color: #b9c9da;
+    text-decoration: none;
+}
+
+.ravirao-site-footer__bottom a:hover,
+.ravirao-site-footer__bottom a:focus-visible {
+    color: #fff;
+    text-decoration: underline;
+}
+
+@media (max-width: 1000px) {
+    .ravirao-site-footer__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .ravirao-site-footer__brand {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 900px) {
+    .business-enquiry-layout--standard {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 2rem;
+    }
+
+    .business-enquiry-section--standard .business-enquiry-copy .business-enquiry-section__appointment {
+        margin-top: 22px;
+    }
+}
+
+@media (max-width: 700px) {
+    .business-enquiry-section--standard {
+        padding: 64px 0;
+    }
+
+    .business-enquiry-section--standard .business-enquiry-section__heading--standard {
+        margin-bottom: 30px;
+    }
+
+    .business-enquiry-layout--standard {
+        width: calc(100% - 32px);
+        gap: 24px;
+        padding: 28px 20px;
+    }
+
+    .business-enquiry-section--standard .business-enquiry-form {
+        padding: 20px;
+    }
+
+    .ravirao-site-footer__grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 28px;
+    }
+
+    .ravirao-site-footer__brand {
+        grid-column: auto;
+    }
+
+    .ravirao-site-footer__bottom {
+        flex-direction: column;
+    }
+}
+
+.main-footer-branded-v2--standard {
+    background: #131b29;
+}
+
+.rr-site-footer {
+    padding: 60px 0 26px;
+    border-top: 3px solid #d5a677;
+    background: #131b29;
+    color: #e8e0d0;
+}
+
+.rr-site-footer__inner {
+    width: min(calc(100% - 2rem), 75rem);
+    margin-inline: auto;
+}
+
+.rr-site-footer__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) repeat(2, minmax(0, 1fr)) minmax(0, 1.25fr);
+    gap: 44px;
+    align-items: start;
+}
+
+.rr-site-footer__grid--no-consultations {
+    grid-template-columns: minmax(0, 1.25fr) repeat(2, minmax(0, 1fr));
+}
+
+.rr-site-footer__brand,
+.rr-site-footer__column {
+    min-width: 0;
+}
+
+.rr-site-footer__logo {
+    display: inline-flex;
+    align-items: center;
+}
+
+.rr-site-footer__logo img {
+    display: block;
+    width: auto;
+    height: clamp(28px, 7vw, 36px);
+    padding: 10px 14px;
+    border-radius: 2px;
+    background: #f6f0e4;
+    box-sizing: content-box;
+    object-fit: contain;
+}
+
+.rr-site-footer__description {
+    max-width: 290px;
+    margin: 12px 0 0;
+    color: #a9bbcd;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.rr-site-footer__follow {
+    margin-top: 22px;
+}
+
+.rr-site-footer__eyebrow {
+    display: block;
+    margin-bottom: 10px;
+    color: #d5a677;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+}
+
+.rr-site-footer__social {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.rr-site-footer__social a {
+    display: grid;
+    width: 38px;
+    height: 38px;
+    place-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
+    transition: border-color 0.2s, background 0.2s;
+}
+
+.rr-site-footer__social a:hover,
+.rr-site-footer__social a:focus-visible {
+    border-color: #d5a677;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.rr-site-footer__social svg {
+    width: 23px;
+    height: 23px;
+    fill: none;
+    stroke: #f6f0e4;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+footer#site-footer .rr-site-footer__column h2.rr-site-footer__heading {
+    margin: 0 0 16px;
+    padding-left: 10px;
+    border-left: 3px solid #e45b47;
+    color: #f6f0e4;
+    font-size: 18px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.04em !important;
+    line-height: 1.2;
+    text-transform: uppercase;
+    font-family: var(--font-body) !important;
+}
+
+.rr-site-footer__menu {
+    display: grid;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 14px;
+}
+
+.rr-site-footer__menu a {
+    color: #e8e0d0;
+    line-height: 1.5;
+    text-decoration: none;
+}
+
+.rr-site-footer__menu a:hover,
+.rr-site-footer__menu a:focus-visible,
+.rr-site-footer__legal a:hover,
+.rr-site-footer__legal a:focus-visible {
+    color: #d5a677;
+}
+
+.rr-site-footer__contact address {
+    margin: 0 0 14px;
+    color: #e8e0d0;
+    font-size: 14px;
+    font-style: normal;
+    line-height: 1.75;
+}
+
+.rr-site-footer__contact .rr-site-footer__tel {
+    color: #fff;
+    font-weight: 700;
+}
+
+.rr-site-footer__menu--contact a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.rr-site-footer__contact-icon {
+    display: grid;
+    width: 32px;
+    height: 32px;
+    flex: 0 0 32px;
+    place-items: center;
+    border: 1px solid rgba(213, 166, 119, 0.4);
+    border-radius: 50%;
+    background: rgba(213, 166, 119, 0.08);
+    color: #d5a677;
+    transition: color 0.2s, background 0.2s, border-color 0.2s;
+}
+
+.rr-site-footer__contact-icon svg {
+    width: 16px;
+    height: 16px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.rr-site-footer__contact-label {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.rr-site-footer__menu--contact a:hover .rr-site-footer__contact-icon,
+.rr-site-footer__menu--contact a:focus-visible .rr-site-footer__contact-icon {
+    border-color: #d5a677;
+    background: #d5a677;
+    color: #131b29;
+}
+
+.rr-site-footer__appointment {
+    margin: 14px 0 0;
+    color: #a9bbcd;
+    font-size: 12px;
+}
+
+.rr-site-footer__map {
+    display: inline-block;
+    margin-top: 10px;
+    border-bottom: 1px solid rgba(213, 166, 119, 0.4);
+    color: #d5a677;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.rr-site-footer__map:hover,
+.rr-site-footer__map:focus-visible {
+    border-color: #d5a677;
+}
+
+.rr-site-footer__bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 46px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    color: #a9bbcd;
+    font-size: 12px;
+}
+
+.rr-site-footer__legal {
+    display: flex;
+    gap: 22px;
+}
+
+.rr-site-footer__legal a {
+    color: #d5dfe9;
+    text-decoration: none;
+}
+
+@media (max-width: 1000px) {
+    .rr-site-footer__grid,
+    .rr-site-footer__grid--no-consultations {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 36px 28px;
+    }
+
+    .rr-site-footer__brand {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 640px) {
+    .rr-site-footer {
+        padding: 44px 0 22px;
+    }
+
+    .rr-site-footer__grid,
+    .rr-site-footer__grid--no-consultations {
+        gap: 32px 20px;
+    }
+
+    .rr-site-footer__brand,
+    .rr-site-footer__contact {
+        grid-column: 1 / -1;
+    }
+
+    .rr-site-footer__brand {
+        order: -2;
+    }
+
+    .rr-site-footer__contact {
+        order: -1;
+    }
+
+    .rr-site-footer__bottom {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+}

@@ -246,7 +246,7 @@ function ravirao_journal_register_acf_fields() {
                 'label' => __('Photo Albums', 'ravirao-journal-content'),
                 'name' => 'gallery_album_help',
                 'type' => 'message',
-                'message' => __('For a Photo Album, add images and captions to the main editor using a Gallery block. Set a featured image for the archive card.', 'ravirao-journal-content'),
+                'message' => __('For a Photo Album, add images and captions to the main editor using a Gallery block. Set a featured image for the archive card, then click the star in the Gallery list to include it in the homepage Gallery section.', 'ravirao-journal-content'),
                 'new_lines' => 'wpautop',
                 'esc_html' => 1,
             ],
@@ -359,6 +359,92 @@ function ravirao_journal_save_editorial_meta($post_id) {
         );
     }
 }
+
+function ravirao_journal_add_gallery_featured_column($columns) {
+    $gallery_columns = [];
+    foreach ($columns as $key => $label) {
+        $gallery_columns[$key] = $label;
+        if ($key === 'title') {
+            $gallery_columns['gallery_featured'] = __('Homepage', 'ravirao-journal-content');
+        }
+    }
+
+    if (!isset($gallery_columns['gallery_featured'])) {
+        $gallery_columns['gallery_featured'] = __('Homepage', 'ravirao-journal-content');
+    }
+
+    return $gallery_columns;
+}
+add_filter('manage_gallery_posts_columns', 'ravirao_journal_add_gallery_featured_column');
+
+function ravirao_journal_render_gallery_featured_column($column, $post_id) {
+    if ($column !== 'gallery_featured') {
+        return;
+    }
+
+    $is_featured = (string) get_post_meta($post_id, 'gallery_featured', true) === '1';
+    $icon_class = $is_featured ? 'dashicons-star-filled' : 'dashicons-star-empty';
+    $color = $is_featured ? '#c28a4b' : '#8c8f94';
+    $label = $is_featured
+        ? __('Remove from homepage Gallery', 'ravirao-journal-content')
+        : __('Feature on homepage', 'ravirao-journal-content');
+
+    if (!current_user_can('edit_post', $post_id)) {
+        printf('<span class="dashicons %1$s" style="color:%2$s;" aria-label="%3$s"></span>', esc_attr($icon_class), esc_attr($color), esc_attr($label));
+        return;
+    }
+
+    $url = wp_nonce_url(
+        add_query_arg(
+            [
+                'action' => 'ravirao_toggle_gallery_featured',
+                'post' => $post_id,
+            ],
+            admin_url('admin-post.php')
+        ),
+        'ravirao_toggle_gallery_featured_' . $post_id
+    );
+
+    printf(
+        '<a href="%1$s" class="button-link" aria-label="%2$s" title="%2$s"><span class="dashicons %3$s" style="color:%4$s;" aria-hidden="true"></span></a>',
+        esc_url($url),
+        esc_attr($label),
+        esc_attr($icon_class),
+        esc_attr($color)
+    );
+}
+add_action('manage_gallery_posts_custom_column', 'ravirao_journal_render_gallery_featured_column', 10, 2);
+
+function ravirao_journal_toggle_gallery_featured() {
+    $post_id = isset($_GET['post']) && is_scalar($_GET['post'])
+        ? absint(wp_unslash($_GET['post']))
+        : 0;
+    if (!$post_id || get_post_type($post_id) !== 'gallery' || !current_user_can('edit_post', $post_id)) {
+        wp_die(esc_html__('You are not allowed to update this Gallery item.', 'ravirao-journal-content'));
+    }
+
+    check_admin_referer('ravirao_toggle_gallery_featured_' . $post_id);
+
+    if ((string) get_post_meta($post_id, 'gallery_featured', true) === '1') {
+        $updated = delete_post_meta($post_id, 'gallery_featured');
+    } else {
+        $updated = update_post_meta($post_id, 'gallery_featured', '1');
+    }
+
+    if (!$updated) {
+        wp_die(esc_html__('The homepage Gallery feature could not be updated. Please try again.', 'ravirao-journal-content'));
+    }
+
+    $redirect_to = wp_get_referer();
+    if (!$redirect_to) {
+        $redirect_to = admin_url('edit.php?post_type=gallery');
+    }
+
+    wp_safe_redirect($redirect_to);
+    exit;
+}
+add_action('admin_post_ravirao_toggle_gallery_featured', 'ravirao_journal_toggle_gallery_featured');
+
 if (function_exists('acf_add_local_field_group')) {
     add_action('add_meta_boxes', 'ravirao_journal_remove_native_taxonomy_boxes', 99);
     add_action('acf/save_post', 'ravirao_journal_clear_legacy_meta_after_acf_save', 20);

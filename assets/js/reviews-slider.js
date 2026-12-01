@@ -3,13 +3,44 @@
 
   /* Reviews slider: one card on mobile, two from 768px. Uses Swiper (loaded from cdnjs). */
   const init = () => {
-    if (typeof window.Swiper !== 'function') {
-      return;
-    }
-
-    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
     document.querySelectorAll('[data-rr-reviews-slider]').forEach((slider) => {
+      slider.querySelectorAll('.rr-review-read-more').forEach((button) => {
+        const quote = button.closest('blockquote')?.querySelector('[data-review-quote]');
+        if (!quote) {
+          return;
+        }
+
+        const updateReadMore = () => {
+          const expanded = button.getAttribute('aria-expanded') === 'true';
+          quote.classList.remove('is-collapsed');
+          const fullHeight = quote.getBoundingClientRect().height;
+          quote.classList.add('is-collapsed');
+          const collapsedHeight = quote.getBoundingClientRect().height;
+          const needsReadMore = fullHeight > collapsedHeight + 1;
+
+          button.hidden = !needsReadMore;
+          quote.classList.toggle('is-collapsed', needsReadMore && !expanded);
+          if (!needsReadMore) {
+            button.setAttribute('aria-expanded', 'false');
+            button.textContent = 'Read more';
+          }
+        };
+
+        updateReadMore();
+        window.addEventListener('resize', updateReadMore);
+        button.addEventListener('click', () => {
+          const expanded = button.getAttribute('aria-expanded') !== 'true';
+          quote.classList.toggle('is-collapsed', !expanded);
+          button.setAttribute('aria-expanded', String(expanded));
+          button.textContent = expanded ? 'Read less' : 'Read more';
+        });
+      });
+
+      if (typeof window.Swiper !== 'function') {
+        return;
+      }
+
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       const viewport = slider.querySelector('.swiper');
       if (!viewport || viewport.swiper) {
         return;

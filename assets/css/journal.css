@@ -155,9 +155,6 @@
 .rrj-hero h1 {
   max-width: 780px;
   color: var(--rrj-navy);
-  font-size: clamp(52px, 7vw, 88px);
-  line-height: 1.04;
-  letter-spacing: -0.035em;
   text-wrap: balance;
 }
 

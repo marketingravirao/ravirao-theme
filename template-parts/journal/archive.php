@@ -134,7 +134,7 @@ $rrj_press_query = $rrj_query_type('press', 3);
       <div class="rrj-hero__art" aria-hidden="true">
         <img
           class="rrj-hero__lotus"
-          src="<?php echo esc_url(get_theme_file_uri('/assets/images/journal/journal-hero-lotus.svg')); ?>"
+          src="<?php echo esc_url(get_theme_file_uri('/assets/images/journal/journal-hero-lotus-1.svg')); ?>"
           alt=""
           width="560"
           height="448"

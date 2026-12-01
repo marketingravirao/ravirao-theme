@@ -51,3 +51,73 @@ body.home p.lead {
   font-size: var(--rr-type-copy-size) !important;
   line-height: var(--rr-type-copy-line-height) !important;
 }
+
+:root {
+  --rr-hero-header-offset: calc(52px + 85px);
+}
+
+@media (max-width: 600px) {
+  :root {
+    --rr-hero-header-offset: calc(75px + 85px);
+  }
+}
+
+@media (max-width: 320px) {
+  :root {
+    --rr-hero-header-offset: calc(93px + 85px);
+  }
+}
+
+body.page header[class*="hero"],
+body.page section[class*="hero"],
+body.home header[class*="hero"],
+body.home section[class*="hero"],
+.rr-blog-archive-hero,
+.rrj-hero {
+  box-sizing: border-box;
+  min-height: calc(100vh - var(--rr-hero-header-offset)) !important;
+}
+
+@supports (height: 100svh) {
+  body.page header[class*="hero"],
+  body.page section[class*="hero"],
+  body.home header[class*="hero"],
+  body.home section[class*="hero"],
+  .rr-blog-archive-hero,
+  .rrj-hero {
+    min-height: calc(100svh - var(--rr-hero-header-offset)) !important;
+  }
+}
+
+body.home .hero.hero--full-background .hero-grid,
+body.page .ab-hero-grid,
+body.page .rr-client-hero-inner,
+body.page .rr-muhurat__hero-inner,
+.rrj-hero__inner {
+  min-height: inherit !important;
+}
+
+body.page header[class*="hero"] h1,
+body.page section[class*="hero"] h1,
+body.home header[class*="hero"] h1,
+body.home section[class*="hero"] h1 {
+  font-size: clamp(38px, calc(4vw + 10px), 68px) !important;
+}
+
+.rr-blog-archive-hero h1 {
+  font-size: clamp(50px, calc(5vw + 10px), 68px) !important;
+}
+
+.rrj-hero h1 {
+  font-size: clamp(42px, calc(4vw + 10px), 68px) !important;
+}
+
+.rrj-hero--compact h1 {
+  font-size: clamp(56px, calc(6vw + 10px), 68px) !important;
+}
+
+@media (max-width: 760px) {
+  .rrj-hero h1 {
+    font-size: clamp(54px, calc(10vw + 10px), 68px) !important;
+  }
+}

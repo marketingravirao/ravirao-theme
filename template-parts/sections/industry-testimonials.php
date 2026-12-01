@@ -47,10 +47,16 @@ $testimonials = $section_args['variant'] === 'homepage-design'
             'role' => 'Corporate client',
         ],
         [
-            'title' => 'Mentorship & professional guidance',
-            'quote' => 'I often remember the great time I spent with you and your team. Your way of handling projects and the top-notch exposure with premium clients that I got while working with you and your team members have helped me to set the vision and approach right. I shall always be obliged to you, Sir. I always see you as a fantastic mentor and guide!',
-            'name' => 'Mudassar M. Shaikh',
+            'title' => 'Architectural integrity with Astro Vaastu',
+            'quote' => 'As an architect, I have always appreciated how spatial planning impacts human well-being, and working alongside Dr. Ravi Rao in Ahmedabad in 2003 was a truly rewarding chapter in my career. Together, we collaborated on a wide spectrum of residential and large-scale industrial projects, including prestigious assignments for elite clients. Dr. Rao possesses a rare command over Astro Vaastu, translating complex principles into practical, harmonious spatial solutions without compromising architectural integrity. Even over two decades later, I deeply value our association and wholeheartedly recommend him to anyone seeking authentic, insightful Vaastu consultation.',
+            'name' => 'Mudassar Shaikh',
             'role' => 'Senior Healthcare Architect, INI Design Studio, Ahmedabad',
+        ],
+        [
+            'title' => 'Clear, practical Vaastu guidance',
+            'quote' => 'We had a wonderful experience with Dr. Rao while getting a Vaastu consultation done for both our house and office. He has a deep understanding. His guidance was clear, practical and thoughtful. What impressed us most was the confidence he gives through his advice. We are extremely satisfied with our entire experience. Thank you, Dr. Rao, for your valuable guidance and support! 🙏',
+            'name' => 'Mrs. Jyoti Kediya',
+            'role' => 'Residential and Office Client',
         ],
         [
             'title' => 'A kind-hearted, positive approach',
@@ -79,10 +85,16 @@ $testimonials = $section_args['variant'] === 'homepage-design'
             'role' => 'Corporate Client',
         ],
         [
-            'title' => 'Mentorship & Professional Guidance',
-            'quote' => '«I often remember the great time I spent with you and your team. Your way of handling projects and the top-notch exposure with premium clients that I got while working with you and your team members have helped me to set the vision and approach right. I shall always be obliged to you, Sir. I always see you as a fantastic mentor and guide!»',
-            'name' => 'Mudassar M. Shaikh',
+            'title' => 'Architectural Integrity With Astro Vaastu',
+            'quote' => '“As an architect, I have always appreciated how spatial planning impacts human well-being, and working alongside Dr. Ravi Rao in Ahmedabad in 2003 was a truly rewarding chapter in my career. Together, we collaborated on a wide spectrum of residential and large-scale industrial projects, including prestigious assignments for elite clients. Dr. Rao possesses a rare command over Astro Vaastu, translating complex principles into practical, harmonious spatial solutions without compromising architectural integrity. Even over two decades later, I deeply value our association and wholeheartedly recommend him to anyone seeking authentic, insightful Vaastu consultation.”',
+            'name' => 'Mudassar Shaikh',
             'role' => 'Senior Healthcare Architect, INI Design Studio, Ahmedabad',
+        ],
+        [
+            'title' => 'Clear, Practical Vaastu Guidance',
+            'quote' => '“We had a wonderful experience with Dr. Rao while getting a Vaastu consultation done for both our house and office. He has a deep understanding. His guidance was clear, practical and thoughtful. What impressed us most was the confidence he gives through his advice. We are extremely satisfied with our entire experience. Thank you, Dr. Rao, for your valuable guidance and support! 🙏”',
+            'name' => 'Mrs. Jyoti Kediya',
+            'role' => 'Residential and Office Client',
         ],
         [
             'title' => 'A Kind-Hearted, Positive Approach',
@@ -114,7 +126,7 @@ if ($section_args['variant'] === 'homepage-design') :
     <section class="section testi" id="testimonials" aria-labelledby="testimonials-heading">
       <div class="wrap section-heading">
         <div>
-          <div class="eyebrow">06 / Client perspectives</div>
+          <div class="eyebrow">07 / Client perspectives</div>
           <h2 class="serif" id="testimonials-heading">What industry leaders say about Dr. Rao’s Vaastu expertise</h2>
         </div>
       </div>
@@ -126,7 +138,10 @@ if ($section_args['variant'] === 'homepage-design') :
                 <figure class="tq swiper-slide">
                   <span class="tq-mark" aria-hidden="true">“</span>
                   <figcaption class="tq-title"><?php echo esc_html($testimonial['title']); ?></figcaption>
-                  <blockquote><?php echo esc_html($testimonial['quote']); ?></blockquote>
+                  <blockquote>
+                    <span data-review-quote><?php echo esc_html($testimonial['quote']); ?></span>
+                    <button class="rr-review-read-more" type="button" aria-expanded="false" hidden>Read more</button>
+                  </blockquote>
                   <div class="tq-by">
                     <b><?php echo esc_html($testimonial['name']); ?></b>
                     <span><?php echo esc_html($testimonial['role']); ?></span>
@@ -160,7 +175,8 @@ endif;
       <figure class="<?php echo esc_attr(trim($section_args['card_class'] . ' ' . $section_args['card_reveal_class'] . ' swiper-slide')); ?>">
         <h3 class="<?php echo esc_attr($section_args['card_heading_class']); ?>"><?php echo esc_html($testimonial['title']); ?></h3>
         <blockquote class="<?php echo esc_attr($section_args['quote_class']); ?>">
-          <span class="<?php echo esc_attr($section_args['text_class']); ?>"><?php echo esc_html($testimonial['quote']); ?></span>
+          <span class="<?php echo esc_attr($section_args['text_class']); ?>" data-review-quote><?php echo esc_html($testimonial['quote']); ?></span>
+          <button class="rr-review-read-more" type="button" aria-expanded="false" hidden>Read more</button>
         </blockquote>
         <figcaption class="<?php echo esc_attr($section_args['profile_class']); ?>">
           <?php if ($section_args['simple_profile']) : ?>
