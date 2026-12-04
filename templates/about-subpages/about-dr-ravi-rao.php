@@ -20,7 +20,7 @@ get_header();
 <main class="ravirao-homepage rr-about-dr-page">
     <section class="ab-hero" id="top" aria-labelledby="rr-about-dr-title">
         <figure class="ab-hero-bg">
-            <img src="<?php echo esc_url($asset('about-dr-ravi-rao/hero-city-balcony.jpg')); ?>"
+            <img src="<?php echo esc_url($asset('about-dr-ravi-rao/about-dr-ravi-rao-hero-iamge.jpeg')); ?>"
                 alt="Dr. Ravi Rao looking out over a city and the sea" fetchpriority="high">
         </figure>
         <div class="ab-hero-ornament" aria-hidden="true"></div>
