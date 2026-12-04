@@ -1898,7 +1898,7 @@ html {
 
 /* --- books --- */
 .books {
-  background: var(--rr-beige);
+  background: var(--rr-navy);
 }
 .books-grid {
   display: grid;
@@ -3049,7 +3049,6 @@ html {
   background: var(--rr-white);
 }
 #media {
-  background: var(--rr-navy);
   color: var(--rr-white);
   padding: 48px 0 8px;
 }
