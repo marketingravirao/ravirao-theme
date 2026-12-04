@@ -93,7 +93,7 @@ $homepage_upcoming_events = get_posts([
         <div aria-hidden="true" class="hero-overlay-layer"></div>
         <div class="wrap hero-grid">
             <div class="hero-copy">
-                <div class="eyebrow">DR. RAVI RAO &middot; ASTRO-VAASTU RESEARCH CENTRE</div>
+                <div class="eyebrow">DR. RAVI RAO</div>
                 <h1 class="serif">Strategic Astro-Vaastu for Enterprises, Developers and Leaders Worldwide</h1>
                 <p class="hero-intro">For over 35 years, Dr. Ravi Rao has advised industrial groups, developers and
                     business families on site, layout and timing &mdash; combining Vaastu Shastra, India&rsquo;s
