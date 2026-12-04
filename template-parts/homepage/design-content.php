@@ -342,33 +342,63 @@ $homepage_upcoming_events = get_posts([
                         alt="Dr. Ravi Rao with his books A Nation's Prophecy and Sports Astrology" width="1280"
                         height="853" loading="lazy" decoding="async" /></figure>
                 <ul class="book-list">
-                    <li><a class="book" href="https://www.amazon.in/dp/8192304965"
-                            target="_blank" rel="noopener noreferrer" data-cta="book_nations_prophecy"><span
-                                class="cover"><img
+                    <li>
+                        <article class="book">
+                            <a class="cover" href="<?php echo esc_url(home_url('/about-us/about-dr-ravi-rao/#books')); ?>"
+                                aria-label="About the book: A Nation’s Prophecy"><img
                                     src="<?php echo esc_url($homepage_design_assets . '/book-nations-prophecy.jpg'); ?>"
                                     alt="Cover of A Nation's Prophecy" width="429" height="570" loading="lazy"
-                                    decoding="async" /></span><span class="bk-tx"><b>A Nation’s
-                                    Prophecy</b><em>Inclusive Methodology of Mundane Astrology</em><span>A method for
-                                    reading the astrology of nations and world events.</span><u>Buy on Amazon.in
-                                    →</u></span></a></li>
-                    <li><a class="book"
-                            href="https://www.amazon.in/dp/8192935809"
-                            target="_blank" rel="noopener noreferrer" data-cta="book_sports_astrology"><span
-                                class="cover"><img
+                                    decoding="async" /></a>
+                            <div class="bk-tx">
+                                <b><a class="book-title" href="<?php echo esc_url(home_url('/about-us/about-dr-ravi-rao/#books')); ?>">A Nation’s Prophecy</a></b>
+                                <em>Inclusive Methodology of Mundane Astrology</em>
+                                <span>A method for reading the astrology of nations and world events.</span>
+                                <div class="book-actions">
+                                    <a class="book-action book-action--about" href="<?php echo esc_url(home_url('/about-us/about-dr-ravi-rao/#books')); ?>">About the book <span aria-hidden="true">→</span></a>
+                                    <a class="book-action book-action--amazon" href="https://www.amazon.in/dp/8192304965"
+                                        target="_blank" rel="noopener noreferrer" data-cta="book_nations_prophecy">Buy on Amazon <span aria-hidden="true">↗</span></a>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+                    <li>
+                        <article class="book">
+                            <a class="cover" href="<?php echo esc_url(home_url('/about-us/about-dr-ravi-rao/#books')); ?>"
+                                aria-label="About the book: Sports Astrology"><img
                                     src="<?php echo esc_url($homepage_design_assets . '/book-sports-astrology.jpg'); ?>"
                                     alt="Cover of Sports Astrology" width="435" height="573" loading="lazy"
-                                    decoding="async" /></span><span class="bk-tx"><b>Sports Astrology</b><em>The
-                                    Inclusive Methodology of Game Analysis</em><span>An astrological approach to
-                                    analysing games and tournaments such as the World Cup, T-20 and IPL.</span><u>Buy on
-                                    Amazon.in →</u></span></a></li>
-                    <li><a class="book" href="https://www.amazon.in/Vaastu-Shastra-Everyone-Ravi-Raos/dp/8196245521"
-                            target="_blank" rel="noopener noreferrer" data-cta="book_vaastu_everyone"><span
-                                class="cover"><img
+                                    decoding="async" /></a>
+                            <div class="bk-tx">
+                                <b><a class="book-title" href="<?php echo esc_url(home_url('/about-us/about-dr-ravi-rao/#books')); ?>">Sports Astrology</a></b>
+                                <em>The Inclusive Methodology of Game Analysis</em>
+                                <span>An astrological approach to analysing games and tournaments such as the World Cup, T-20 and IPL.</span>
+                                <div class="book-actions">
+                                    <a class="book-action book-action--about" href="<?php echo esc_url(home_url('/about-us/about-dr-ravi-rao/#books')); ?>">About the book <span aria-hidden="true">→</span></a>
+                                    <a class="book-action book-action--amazon" href="https://www.amazon.in/dp/8192935809"
+                                        target="_blank" rel="noopener noreferrer" data-cta="book_sports_astrology">Buy on Amazon <span aria-hidden="true">↗</span></a>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+                    <li>
+                        <article class="book">
+                            <a class="cover" href="<?php echo esc_url(home_url('/about-us/about-dr-ravi-rao/#books')); ?>"
+                                aria-label="About the book: Vaastu Shastra for Everyone"><img
                                     src="<?php echo esc_url($homepage_design_assets . '/book-vaastu-everyone.jpg'); ?>"
                                     alt="Cover of Vaastu Shastra for Everyone" width="435" height="552" loading="lazy"
-                                    decoding="async" /></span><span class="bk-tx"><b>Vaastu Shastra for
-                                    Everyone</b><em>Dr. Ravi Rao’s</em><span>Vaastu Shastra presented for every reader,
-                                    not only for specialists.</span><u>Buy on Amazon.in →</u></span></a></li>
+                                    decoding="async" /></a>
+                            <div class="bk-tx">
+                                <b><a class="book-title" href="<?php echo esc_url(home_url('/about-us/about-dr-ravi-rao/#books')); ?>">Vaastu Shastra for Everyone</a></b>
+                                <em>Dr. Ravi Rao’s</em>
+                                <span>Vaastu Shastra presented for every reader, not only for specialists.</span>
+                                <div class="book-actions">
+                                    <a class="book-action book-action--about" href="<?php echo esc_url(home_url('/about-us/about-dr-ravi-rao/#books')); ?>">About the book <span aria-hidden="true">→</span></a>
+                                    <a class="book-action book-action--amazon" href="https://www.amazon.in/dp/8196245521"
+                                        target="_blank" rel="noopener noreferrer" data-cta="book_vaastu_everyone">Buy on Amazon <span aria-hidden="true">↗</span></a>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
                 </ul>
             </div>
         </div>
