@@ -129,10 +129,10 @@ $homepage_upcoming_events = get_posts([
             <div class="section-heading">
                 <div>
                     <div class="eyebrow">01 / Advisory</div>
-                    <h2 class="serif">Vaastu consultation<br />for every scale of vision</h2>
+                    <h2 class="serif">Advisory for every scale of decision</h2>
                 </div>
-                <p class="lead">Distinct areas of expertise, united by a thoughtful application of traditional Vaastu
-                    principles.</p>
+                <p class="lead">From an executive office to an industrial campus or a township master plan, each
+                    engagement is scoped to your site, your timeline and your team.</p>
             </div>
             <div class="services-grid">
                 <article class="service service--uniform service--featured">
@@ -141,9 +141,9 @@ $homepage_upcoming_events = get_posts([
                     <div class="service-content">
                         <div class="eyebrow">Featured specialization</div>
                         <h3>Corporate Astro-Vaastu</h3>
-                        <p>Strategic consultation for corporate offices, business environments, organizational
-                            expansion and complex decisions.</p><a href="<?php echo esc_url(home_url('/corporate-vaastu/')); ?>"
-                            data-cta="svc_corporate">Explore service →</a>
+                        <p>Headquarters, executive floors, expansion and brand identity — aligned in space and in
+                            time.</p><a href="<?php echo esc_url(home_url('/corporate-vaastu/')); ?>"
+                            data-cta="svc_corporate">Corporate advisory →</a>
                     </div>
                 </article>
                 <article class="service service--uniform">
@@ -151,93 +151,95 @@ $homepage_upcoming_events = get_posts([
                             src="<?php echo esc_url($homepage_design_assets . '/svc-industrial.jpg'); ?>" /></div>
                     <div class="service-content">
                         <h3>Industrial Vaastu</h3>
-                        <p>Factories, plant layouts, machinery, utilities and industrial expansion.</p><a
+                        <p>Site selection, plant layout, machinery and utilities, planned with your engineers from
+                            master plan to commissioning.</p><a
                             href="<?php echo esc_url(home_url('/industrial-vaastu/')); ?>"
-                            data-cta="svc_industrial">Explore service →</a>
-                    </div>
-                </article>
-                <article class="service service--uniform">
-                    <div class="pic"><img alt="Commercial architecture" decoding="async" loading="lazy"
-                            src="<?php echo esc_url($homepage_design_assets . '/svc-commercial.jpg'); ?>" /></div>
-                    <div class="service-content">
-                        <h3>Commercial Vaastu</h3>
-                        <p>Commercial complexes, hospitality, retail, real estate and mixed-use developments.</p><a
-                            href="<?php echo esc_url(home_url('/commercial-vaastu/')); ?>" data-cta="svc_commercial">Explore
-                            service →</a>
-                    </div>
-                </article>
-                <article class="service service--uniform">
-                    <div class="pic"><img alt="Modern residence" decoding="async" loading="lazy"
-                            src="<?php echo esc_url($homepage_design_assets . '/svc-residential.jpg'); ?>" /></div>
-                    <div class="service-content">
-                        <h3>Residential Vaastu</h3>
-                        <p>Homes, apartments, villas, residential plots and existing properties.</p><a
-                            href="<?php echo esc_url(home_url('/residential-vaastu/')); ?>"
-                            data-cta="svc_residential">Explore service →</a>
+                            data-cta="svc_industrial">Industrial advisory →</a>
                     </div>
                 </article>
                 <article class="service service--uniform">
                     <div class="pic"><img alt="Large-scale architecture" decoding="async" loading="lazy"
                             src="<?php echo esc_url($homepage_design_assets . '/svc-townships.jpg'); ?>" /></div>
                     <div class="service-content">
-                        <h3>Townships &amp; Master Planning</h3>
-                        <p>Large-scale developments, site planning, community infrastructure and public facilities.</p>
-                        <a href="<?php echo esc_url(home_url('/township-public-vaastu/')); ?>" data-cta="svc_townships">Explore
-                            service →</a>
+                        <h3>Real Estate &amp; Townships</h3>
+                        <p>Land evaluation, master planning and launch timing for developers and public projects.</p>
+                        <a href="<?php echo esc_url(home_url('/township-public-vaastu/')); ?>"
+                            data-cta="svc_townships">For developers →</a>
+                    </div>
+                </article>
+                <article class="service service--uniform">
+                    <div class="pic"><img alt="Commercial architecture" decoding="async" loading="lazy"
+                            src="<?php echo esc_url($homepage_design_assets . '/svc-commercial.jpg'); ?>" /></div>
+                    <div class="service-content">
+                        <h3>Commercial &amp; Hospitality</h3>
+                        <p>Retail, hospitality and mixed-use developments, planned around orientation and the flow of
+                            people.</p><a href="<?php echo esc_url(home_url('/commercial-vaastu/')); ?>"
+                            data-cta="svc_commercial">Commercial advisory →</a>
+                    </div>
+                </article>
+                <article class="service service--uniform">
+                    <div class="pic"><img alt="Modern residence" decoding="async" loading="lazy"
+                            src="<?php echo esc_url($homepage_design_assets . '/svc-residential.jpg'); ?>" /></div>
+                    <div class="service-content">
+                        <h3>Private Clients</h3>
+                        <p>Residences and family offices, handled with complete discretion.</p><a
+                            href="<?php echo esc_url(home_url('/residential-vaastu/')); ?>"
+                            data-cta="svc_residential">Residential Vaastu →</a>
                     </div>
                 </article>
                 <article class="service service--uniform">
                     <div class="pic"><img alt="Illustrative temple architecture" decoding="async" loading="lazy"
                             src="<?php echo esc_url($homepage_design_assets . '/temple-space-card.JPG'); ?>" /></div>
                     <div class="service-content">
-                        <h3>Temples &amp; Spiritual Spaces</h3>
-                        <p>Vaastu and Jyotisha guidance for Hindu temples and sacred complexes, from the choice of land
-                            to the consecration of the deity. It covers site and orientation, the sanctum, shrines,
-                            Mandapas and courtyards, the review of existing temples, and the auspicious Muhurta for each
-                            stage.</p>
-                        <p> Dr. Ravi Rao works with architects, sthapatis and temple committees, and conducts the
-                            rituals together with his team of Brahmin priests.
-                        </p><a href="<?php echo esc_url(home_url('/temple-vaastu/')); ?>" data-cta="svc_temples">Explore
-                            service →</a>
+                        <h3>Temples &amp; Institutions</h3>
+                        <p>Temples and sacred complexes, from land selection to consecration, with architects and
+                            sthapatis.</p><a href="<?php echo esc_url(home_url('/temple-vaastu/')); ?>"
+                            data-cta="svc_temples">Temple Vaastu →</a>
                     </div>
                 </article>
             </div>
+            <p class="services-sectors"><strong>Sectors served:</strong> manufacturing · power · textiles · chemicals
+                · pharmaceuticals · construction &amp; real estate · hospitality &amp; retail · IT &amp; finance ·
+                logistics</p>
         </div>
     </section>
     <section class="section method">
         <div class="wrap method-grid">
             <div>
                 <div class="eyebrow">02 / Method</div>
-                <h2 class="serif">From first plans to thoughtful recommendations</h2>
-                <p class="lead">Vaastu Shastra considers the relationship between the built environment, natural
-                    elements and the organization of space. Each assessment also respects the realities of
-                    architecture, operations and project planning.</p>
+                <h2 class="serif">Space and timing, in one advisory process</h2>
+                <p class="lead">Vaastu Shastra addresses where and how a space is planned. Jyotisha (Vedic astrology)
+                    addresses when key steps are taken. Dr. Rao brings both into one practical set of recommendations.</p>
                 <div class="steps">
                     <div class="step"><b>01</b>
                         <div>
-                            <h3>Understand the project</h3>
-                            <p>Review the site, objectives, available plans and practical requirements.</p>
+                            <h3>Brief</h3>
+                            <p>Share plans, site coordinates, key dates and business objectives — on site or remotely.</p>
                         </div>
                     </div>
                     <div class="step"><b>02</b>
                         <div>
-                            <h3>Evaluate the space</h3>
-                            <p>Assess orientation, spatial arrangement and relevant Vaastu considerations.</p>
+                            <h3>Analysis</h3>
+                            <p>Orientation, zoning and flows are reviewed against Vaastu principles; key dates are
+                                assessed through Jyotisha.</p>
                         </div>
                     </div>
                     <div class="step"><b>03</b>
                         <div>
-                            <h3>Develop recommendations</h3>
-                            <p>Shape practical guidance around the project’s requirements and Vaastu considerations.</p>
+                            <h3>Recommendations</h3>
+                            <p>A prioritised, written set of recommendations that works within your architecture,
+                                engineering and budget.</p>
                         </div>
                     </div>
                     <div class="step"><b>04</b>
                         <div>
-                            <h3>Guide implementation</h3>
-                            <p>Communicate recommendations to owners, architects and project teams.</p>
+                            <h3>Implementation &amp; timing</h3>
+                            <p>Coordination with your architects and project team, with auspicious timing (Muhurat)
+                                for groundbreaking, launches and moves.</p>
                         </div>
                     </div>
                 </div>
+                <p class="method-confidentiality">Every engagement is confidential. <span>NDA available on request.</span></p>
             </div>
             <div class="method-image"><img alt="Dr. Ravi Rao reviewing site plans with a client" width="1600"
                     height="1052" decoding="async" loading="lazy"

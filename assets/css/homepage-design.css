@@ -270,6 +270,16 @@ body {
   line-height: 1.65;
   color: var(--rr-slate);
 }
+.method-confidentiality {
+  margin: 24px 0 0;
+  color: var(--rr-muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+.method-confidentiality span {
+  color: var(--rr-navy);
+  font-weight: 700;
+}
 .philosophy {
   background: var(--rr-beige);
 }
@@ -881,6 +891,18 @@ body {
 }
 #services .services-grid > .service.service--uniform:hover {
   border-color: var(--rr-mist-muted);
+}
+#services .services-sectors {
+  margin: 24px 0 0;
+  padding-top: 18px;
+  border-top: 1px solid var(--rr-line);
+  color: var(--rr-muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+#services .services-sectors strong {
+  color: var(--rr-navy);
+  font-weight: 800;
 }
 @media (max-width: 900px) {
   #services .services-grid {
