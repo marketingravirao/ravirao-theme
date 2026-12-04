@@ -497,13 +497,6 @@ $homepage_upcoming_events = get_posts([
     <section class="recognition-press" id="media">
         <div class="wrap">
             <div class="media-feature-layout">
-                <div class="media-flipbook">
-                    <iframe
-                        src="https://online.fliphtml5.com/mpfdv/rdfc/#p=68"
-                        title="Passion Vista feature on Dr. Ravi Rao"
-                        loading="lazy"
-                        allowfullscreen></iframe>
-                </div>
                 <div class="media-collage" aria-label="Dr. Ravi Rao in the press">
                     <figure class="mc mc-cover"><img
                             src="<?php echo esc_url($homepage_design_assets . '/media-passion-cover.jpg'); ?>"
@@ -554,7 +547,7 @@ $homepage_upcoming_events = get_posts([
                 <article class="research-card research-card--featured">
                     <h3>Vaastu Education</h3>
                     <p>For architects, designers, developers and homeowners who want to apply Vaastu principles with rigour.</p>
-                    <a class="research-card__link" href="<?php echo esc_url(home_url('/education/vaastu-courses/')); ?>" data-cta="home_edu_vaastu">Explore Vaastu education <span aria-hidden="true">→</span></a>
+                    <a class="research-card__link" href="<?php echo esc_url(home_url('#')); ?>" data-cta="home_edu_vaastu">Explore Vaastu education <span aria-hidden="true">→</span></a>
                 </article>
                 <article class="research-card research-card--featured">
                     <h3>Jyotish Education</h3>
@@ -564,7 +557,7 @@ $homepage_upcoming_events = get_posts([
                 <article class="research-card research-card--featured">
                     <h3>Seminars for Organisations</h3>
                     <p>Briefings for boards, industry associations and professional bodies, led by Dr. Rao.</p>
-                    <a class="research-card__link" href="<?php echo esc_url(home_url('/education/workshops-seminars/')); ?>" data-cta="home_edu_seminars">Invite Dr. Rao to speak <span aria-hidden="true">→</span></a>
+                    <a class="research-card__link" href="<?php echo esc_url(home_url('#')); ?>" data-cta="home_edu_seminars">Invite Dr. Rao to speak <span aria-hidden="true">→</span></a>
                 </article>
             </div>
             <p class="research__article"><a href="<?php echo esc_url(home_url('/education/#disciplines')); ?>" data-cta="home_edu_article">Why study Vaastu and Jyotish <span aria-hidden="true">→</span></a></p>
