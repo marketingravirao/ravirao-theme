@@ -664,6 +664,7 @@ body {
 }
 .home-film__action .btn {
   display: inline-flex;
+  font-size: 1.15rem;
 }
 
 /* Video showcase: 16:9 responsive player with independent YouTube URL configuration */

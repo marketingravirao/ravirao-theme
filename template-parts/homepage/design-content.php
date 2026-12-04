@@ -146,7 +146,7 @@ $homepage_upcoming_events = get_posts([
                     <div><b>Author</b><span>Vaastu Shastra &amp; Jyotisha</span></div>
                 </div>
                 <div class="about-links"><a class="text-link"
-                        href="<?php echo esc_url(home_url('/about-us/about-dr-ravi-rao')); ?>" data-cta="about_profile">Read
+                        href="<?php echo esc_url(home_url('/about-us/about-dr-ravi-rao/')); ?>" data-cta="about_profile">Read
                         About Dr. Ravi Rao →</a></div>
             </div>
         </div>
@@ -169,7 +169,7 @@ $homepage_upcoming_events = get_posts([
                         <div class="eyebrow">Featured specialization</div>
                         <h3>Corporate Astro-Vaastu</h3>
                         <p>Headquarters, executive floors, expansion and brand identity — aligned in space and in
-                            time.</p><a href="<?php echo esc_url(home_url('/corporate-vaastu/')); ?>"
+                            time.</p><a href="<?php echo esc_url(home_url('/services/corporate-astro-vaastu/')); ?>"
                             data-cta="svc_corporate">Corporate advisory →</a>
                     </div>
                 </article>
@@ -180,7 +180,7 @@ $homepage_upcoming_events = get_posts([
                         <h3>Industrial Vaastu</h3>
                         <p>Site selection, plant layout, machinery and utilities, planned with your engineers from
                             master plan to commissioning.</p><a
-                            href="<?php echo esc_url(home_url('/industrial-vaastu/')); ?>"
+                            href="<?php echo esc_url(home_url('/services/industrial-vaastu/')); ?>"
                             data-cta="svc_industrial">Industrial advisory →</a>
                     </div>
                 </article>
@@ -190,7 +190,7 @@ $homepage_upcoming_events = get_posts([
                     <div class="service-content">
                         <h3>Real Estate &amp; Townships</h3>
                         <p>Land evaluation, master planning and launch timing for developers and public projects.</p>
-                        <a href="<?php echo esc_url(home_url('/township-public-vaastu/')); ?>"
+                        <a href="<?php echo esc_url(home_url('/services/township-public-places-vaastu/')); ?>"
                             data-cta="svc_townships">For developers →</a>
                     </div>
                 </article>
@@ -200,7 +200,7 @@ $homepage_upcoming_events = get_posts([
                     <div class="service-content">
                         <h3>Commercial &amp; Hospitality</h3>
                         <p>Retail, hospitality and mixed-use developments, planned around orientation and the flow of
-                            people.</p><a href="<?php echo esc_url(home_url('/commercial-vaastu/')); ?>"
+                            people.</p><a href="<?php echo esc_url(home_url('/services/commercial-vaastu/')); ?>"
                             data-cta="svc_commercial">Commercial advisory →</a>
                     </div>
                 </article>
@@ -210,7 +210,7 @@ $homepage_upcoming_events = get_posts([
                     <div class="service-content">
                         <h3>Private Clients</h3>
                         <p>Residences and family offices, handled with complete discretion.</p><a
-                            href="<?php echo esc_url(home_url('/residential-vaastu/')); ?>"
+                            href="<?php echo esc_url(home_url('/services/residential-vaastu/')); ?>"
                             data-cta="svc_residential">Residential Vaastu →</a>
                     </div>
                 </article>
@@ -220,7 +220,7 @@ $homepage_upcoming_events = get_posts([
                     <div class="service-content">
                         <h3>Temples &amp; Institutions</h3>
                         <p>Temples and sacred complexes, from land selection to consecration, with architects and
-                            sthapatis.</p><a href="<?php echo esc_url(home_url('/temple-vaastu/')); ?>"
+                            sthapatis.</p><a href="<?php echo esc_url(home_url('/services/temple-vaastu/')); ?>"
                             data-cta="svc_temples">Temple Vaastu →</a>
                     </div>
                 </article>
@@ -324,7 +324,7 @@ $homepage_upcoming_events = get_posts([
                 </div>
                 <p class="elements-note">Each of the five elements is traditionally linked to a direction of the
                     compass — the logic behind every plan reviewed in a consultation.</p>
-                <a class="text-link" href="<?php echo esc_url(home_url('/about-vaastu-alina/')); ?>"
+                <a class="text-link" href="<?php echo esc_url(home_url('/about-us/about-vaastu/')); ?>"
                     data-cta="philosophy_vaastu">Explore About Vaastu →</a>
             </div>
             <div class="vp-art" role="img" aria-label="Animated Vaastu compass over a home floor plan">
@@ -465,7 +465,7 @@ $homepage_upcoming_events = get_posts([
                                 <span>An astrological approach to analysing games and tournaments such as the World Cup, T-20 and IPL.</span>
                                 <div class="book-actions">
                                     <a class="book-action book-action--about" href="<?php echo esc_url(home_url('/about-us/about-dr-ravi-rao/#books')); ?>">About the book <span aria-hidden="true">→</span></a>
-                                    <a class="book-action book-action--amazon" href="https://www.amazon.in/dp/8192935809"
+                                    <a class="book-action book-action--amazon" href="https://www.amazon.in/dp/B0DTY7TDTY"
                                         target="_blank" rel="noopener noreferrer" data-cta="book_sports_astrology">Buy on Amazon <span aria-hidden="true">↗</span></a>
                                 </div>
                             </div>

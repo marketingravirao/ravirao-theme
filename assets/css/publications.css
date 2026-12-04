@@ -21,22 +21,6 @@
   border: 0;
 }
 
-/* --- Placeholders from the Copy doc: [confirm], [scan] … stay visible until filled --- */
-.rr-pub-page .rr-pub-todo {
-  display: inline;
-  padding: 0 .3em;
-  border-radius: 2px;
-  background: color-mix(in srgb, var(--rr-coral, #e94e3c) 16%, transparent);
-  color: inherit;
-  font-size: .875em;
-  font-weight: 500;
-}
-.rr-pub-page .rr-pub-todo--block {
-  display: block;
-  width: fit-content;
-  margin: .625rem 0 0;
-}
-
 /* --- 1. Breadcrumbs in the top section (About pages print none; markup follows the Journal / Industrial crumbs) --- */
 .rr-pub-page .rr-pub-crumbs {
   margin: 0 0 1.25rem;
@@ -378,8 +362,7 @@
   line-height: 1.5;
   color: rgba(255, 255, 255, .76);
 }
-.rr-pub-page .rr-pub-press-card__more,
-.rr-pub-page .rr-pub-press-card .rr-pub-todo {
+.rr-pub-page .rr-pub-press-card__more {
   align-self: flex-start;
   margin-top: auto;
 }
@@ -433,9 +416,6 @@
 }
 .rr-pub-page .rr-pub-archive th:nth-child(2) {
   width: 13rem;
-}
-.rr-pub-page .rr-pub-archive th:last-child {
-  width: 7rem;
 }
 .rr-pub-page .rr-pub-archive td:first-child {
   font-variant-numeric: tabular-nums;
@@ -526,12 +506,6 @@
     letter-spacing: .12em;
     text-transform: uppercase;
     color: rgba(255, 255, 255, .68);
-  }
-  .rr-pub-page .rr-pub-archive__pending td {
-    display: block;
-  }
-  .rr-pub-page .rr-pub-archive__pending td::before {
-    content: none;
   }
 }
 

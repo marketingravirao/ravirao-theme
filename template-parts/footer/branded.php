@@ -2,6 +2,7 @@
 if (!defined('ABSPATH')) { exit; }
 $rr_is_temple_vaastu_page = is_page_template('templates/temple-vaastu.php');
 $rr_is_education_page = is_page_template('templates/education.php') || is_singular('education');
+$rr_privacy_policy_url = get_privacy_policy_url();
 ?>
 <?php if (!$rr_is_education_page) : ?>
 <section class="business-enquiry-section<?php echo $rr_is_temple_vaastu_page ? '' : ' business-enquiry-section--standard'; ?>" id="business-enquiry" aria-labelledby="business-enquiry-heading">
@@ -101,9 +102,9 @@ $rr_is_education_page = is_page_template('templates/education.php') || is_singul
     <div class="footer-col-v2 links">
       <div class="footer-heading-v2"><span class="footer-bar-v2"></span> <span>Links</span></div>
       <ul>
-        <li><a href="<?php echo esc_url(home_url('/homepage-ms/')); ?>"><span class="footer-link-arrow">&#8250;</span> <span class="footer-link-label">Home</span></a></li>
+        <li><a href="<?php echo esc_url(home_url('/')); ?>"><span class="footer-link-arrow">&#8250;</span> <span class="footer-link-label">Home</span></a></li>
         <li><a href="<?php echo esc_url(home_url('/about-us/')); ?>"><span class="footer-link-arrow">&#8250;</span> <span class="footer-link-label">About</span></a></li>
-        <li><a href="<?php echo esc_url(home_url('/clients-sectors/')); ?>"><span class="footer-link-arrow">&#8250;</span> <span class="footer-link-label">Clients</span></a></li>
+        <li><a href="<?php echo esc_url(home_url('/clients/')); ?>"><span class="footer-link-arrow">&#8250;</span> <span class="footer-link-label">Clients</span></a></li>
         <li><a href="<?php echo esc_url(home_url('/blogs/')); ?>"><span class="footer-link-arrow">&#8250;</span> <span class="footer-link-label">Blogs</span></a></li>
         <li><a href="<?php echo esc_url(home_url('/services/')); ?>"><span class="footer-link-arrow">&#8250;</span> <span class="footer-link-label">Services</span></a></li>
         <li><a href="<?php echo esc_url(home_url('/#business-enquiry')); ?>"><span class="footer-link-arrow">&#8250;</span> <span class="footer-link-label">Contact</span></a></li>
@@ -217,7 +218,7 @@ $rr_is_education_page = is_page_template('templates/education.php') || is_singul
           <ul class="rr-site-footer__menu">
             <li><a href="<?php echo esc_url(home_url('/')); ?>">Home</a></li>
             <li><a href="<?php echo esc_url(home_url('/about-us/')); ?>">About</a></li>
-            <li><a href="<?php echo esc_url(home_url('/clients-sectors/')); ?>">Clients</a></li>
+            <li><a href="<?php echo esc_url(home_url('/clients/')); ?>">Clients</a></li>
             <li><a href="<?php echo esc_url(home_url('/blogs/')); ?>">Blogs</a></li>
             <li><a href="<?php echo esc_url(home_url('/services/')); ?>">Services</a></li>
             <li><a href="<?php echo esc_url(home_url('/#business-enquiry')); ?>">Contact</a></li>
@@ -267,7 +268,9 @@ $rr_is_education_page = is_page_template('templates/education.php') || is_singul
     <div class="rr-site-footer__bottom">
       <span>&copy; <?php echo esc_html(date_i18n('Y')); ?> Dr. Ravi Rao &middot; Astro-Vaastu Research Centre</span>
       <div class="rr-site-footer__legal">
-        <a href="<?php echo esc_url(home_url('/privacy-policy/')); ?>">Privacy Policy</a>
+        <?php if ($rr_privacy_policy_url) : ?>
+          <a href="<?php echo esc_url($rr_privacy_policy_url); ?>">Privacy Policy</a>
+        <?php endif; ?>
         <a href="#top">Back to top &uarr;</a>
       </div>
     </div>
