@@ -24,18 +24,6 @@ $homepage_gallery_query = new WP_Query([
         'date' => 'DESC',
     ],
 ]);
-$homepage_education_query = new WP_Query([
-    'post_type' => 'education',
-    'post_status' => 'publish',
-    'posts_per_page' => 3,
-    'no_found_rows' => true,
-    'meta_key' => '_education_template_kind',
-    'meta_value' => 'subpage',
-    'orderby' => [
-        'menu_order' => 'ASC',
-        'title' => 'ASC',
-    ],
-]);
 $homepage_journal_query = new WP_Query([
     'post_type' => 'journal',
     'post_status' => 'publish',
@@ -331,7 +319,7 @@ $homepage_upcoming_events = get_posts([
         <div class="wrap">
             <div class="section-heading">
                 <div>
-                    <div class="eyebrow">05 / Recognition</div>
+                    <div class="eyebrow">06 / Recognition</div>
                     <h2 class="serif">Author, researcher and a voice in the press</h2>
                 </div>
                 <p class="lead">Three books on Vaastu Shastra, mundane and sports astrology, and features in leading
@@ -446,46 +434,39 @@ $homepage_upcoming_events = get_posts([
         </div>
     </section>
     <section class="section research" id="research" aria-labelledby="research-title">
-        <div class="wrap">
-            <div class="section-heading">
-                <div>
-                    <div class="eyebrow">06 / Research &amp; Teaching</div>
-                    <h2 class="serif" id="research-title">Research &amp; Teaching</h2>
+        <div class="wrap research__wrap">
+            <header class="research__heading">
+                <div class="research__heading-copy">
+                    <p class="eyebrow">07 / Research &amp; Teaching</p>
+                    <h2 class="serif" id="research-title">A practice that also trains the next generation</h2>
                 </div>
-                <p class="lead">Explore Dr. Ravi Rao’s work in Jyotisha, Vaastu study and workshops.</p>
-            </div>
+                <p class="research__lead">Through Astro-Vaastu Research Centre, Dr. Rao teaches the methodology behind his consultations to students, architects and designers worldwide.</p>
+            </header>
             <div class="research-grid">
-                <?php if ($homepage_education_query->have_posts()) : ?>
-                    <?php while ($homepage_education_query->have_posts()) : $homepage_education_query->the_post(); ?>
-                        <?php
-                        $education_excerpt = get_the_excerpt();
-                        if ($education_excerpt === '') {
-                            $education_excerpt = wp_trim_words(
-                                wp_strip_all_tags(strip_shortcodes(get_the_content())),
-                                24
-                            );
-                        }
-                        ?>
-                        <article class="research-card">
-                            <h3><a href="<?php echo esc_url(get_permalink()); ?>"><?php echo esc_html(get_the_title()); ?></a></h3>
-                            <?php if ($education_excerpt !== '') : ?>
-                                <p><?php echo esc_html($education_excerpt); ?></p>
-                            <?php endif; ?>
-                            <a class="research-card__link" href="<?php echo esc_url(get_permalink()); ?>">Explore <span aria-hidden="true">→</span></a>
-                        </article>
-                    <?php endwhile; ?>
-                    <?php wp_reset_postdata(); ?>
-                <?php else : ?>
-                    <p>Education pages will be available here soon.</p>
-                <?php endif; ?>
+                <article class="research-card">
+                    <h3>Vaastu Education</h3>
+                    <p>For architects, designers, developers and homeowners who want to apply Vaastu principles with rigour.</p>
+                    <a class="research-card__link" href="<?php echo esc_url(home_url('/education/vaastu-courses/')); ?>" data-cta="home_edu_vaastu">Explore Vaastu education <span aria-hidden="true">→</span></a>
+                </article>
+                <article class="research-card">
+                    <h3>Jyotish Education</h3>
+                    <p>Structured, multilingual programmes in Vedic astrology, from foundations to predictive methods.</p>
+                    <a class="research-card__link" href="<?php echo esc_url(home_url('/education/jyotish-courses/')); ?>" data-cta="home_edu_jyotish">Explore Jyotish courses <span aria-hidden="true">→</span></a>
+                </article>
+                <article class="research-card research-card--featured">
+                    <h3>Seminars for Organisations</h3>
+                    <p>Briefings for boards, industry associations and professional bodies, led by Dr. Rao.</p>
+                    <a class="research-card__link" href="<?php echo esc_url(home_url('/education/workshops-seminars/')); ?>" data-cta="home_edu_seminars">Invite Dr. Rao to speak <span aria-hidden="true">→</span></a>
+                </article>
             </div>
+            <p class="research__article"><a href="<?php echo esc_url(home_url('/education/#disciplines')); ?>" data-cta="home_edu_article">Why study Vaastu and Jyotish <span aria-hidden="true">→</span></a></p>
         </div>
     </section>
     <section class="section journal" id="journal" aria-labelledby="journal-title">
         <div class="wrap">
             <div class="section-heading">
                 <div>
-                    <div class="eyebrow">07 / Journal</div>
+                    <div class="eyebrow">08 / Journal</div>
                     <h2 class="serif" id="journal-title">Latest articles &amp; upcoming events</h2>
                 </div>
             </div>
