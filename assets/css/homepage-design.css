@@ -3315,14 +3315,14 @@ html {
   font:
     400 clamp(18px, 1.35vw, 22px)/1.6 "Satoshi",
     sans-serif;
-  color: var(--rr-cream);
+  color: white;
   max-width: 760px;
   margin: 0 0 20px;
 }
 .hero.hero--full-background .hero-regions {
   max-width: 900px;
   margin: 0 0 38px;
-  color: var(--rr-mist);
+  color: white;
   font:
     400 14px/1.6 "Satoshi",
     sans-serif;
@@ -3330,7 +3330,7 @@ html {
 .hero.hero--full-background .hero-assurance {
   max-width: 900px;
   margin: 30px 0 0;
-  color: var(--rr-mist);
+  color: white;
   font:
     400 14px/1.6 "Satoshi",
     sans-serif;
