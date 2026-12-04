@@ -2491,12 +2491,6 @@ html {
 .book-list {
   border-top-color: var(--rr-beige-border);
 }
-.journal {
-  background: var(--rr-white);
-}
-.research {
-  background: var(--rr-beige);
-}
 .research__heading {
   display: flex;
   flex-wrap: wrap;
@@ -3015,15 +3009,22 @@ html {
     max-height: 38px;
   }
 }
-/* ===== Homepage section color rhythm =====
-   Hero / film / testimonials / footer use strong fields; advisory / recognition /
-   research / journal sections alternate between the light palette and the red band. */
+/* ===== Homepage section color rhythm ===== */
 
+.trust {
+  background: var(--rr-white);
+}
+.home-film {
+  background: var(--rr-navy);
+}
+.about {
+  background: var(--rr-beige);
+}
 .philosophy {
   background: var(--rr-white);
 }
 #services {
-  background: var(--rr-beige);
+  background: var(--rr-white);
 }
 #services .services-grid > .service.service--uniform:nth-child(4),
 #services
@@ -3033,7 +3034,10 @@ html {
   background: var(--rr-white);
 }
 .method {
-  background: var(--rr-white);
+  background: var(--rr-beige);
+}
+.home-gallery {
+  background: var(--rr-beige);
 }
 .video-feature {
   background: radial-gradient(
@@ -3104,8 +3108,11 @@ html {
 #media .text-link {
   color: var(--rr-coral-light);
 }
-.journal {
+.research {
   background: var(--rr-beige);
+}
+.journal {
+  background: var(--rr-white);
 }
 .muhurat {
   background: var(--rr-white);
