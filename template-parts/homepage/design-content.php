@@ -445,7 +445,7 @@ $homepage_upcoming_events = get_posts([
                                 <em>Inclusive Methodology of Mundane Astrology</em>
                                 <span>A method for reading the astrology of nations and world events.</span>
                                 <div class="book-actions">
-                                    <a class="book-action book-action--about" href="<?php echo esc_url(home_url('/about-us/about-dr-ravi-rao/#books')); ?>">About the book <span aria-hidden="true">→</span></a>
+                                    <a class="book-action book-action--about" href="<?php echo esc_url(home_url('/about-us/press-and-publications/')); ?>">About the book <span aria-hidden="true">→</span></a>
                                     <a class="book-action book-action--amazon" href="https://www.amazon.in/dp/8192304965"
                                         target="_blank" rel="noopener noreferrer" data-cta="book_nations_prophecy">Buy on Amazon <span aria-hidden="true">↗</span></a>
                                 </div>
@@ -464,7 +464,7 @@ $homepage_upcoming_events = get_posts([
                                 <em>The Inclusive Methodology of Game Analysis</em>
                                 <span>An astrological approach to analysing games and tournaments such as the World Cup, T-20 and IPL.</span>
                                 <div class="book-actions">
-                                    <a class="book-action book-action--about" href="<?php echo esc_url(home_url('/about-us/about-dr-ravi-rao/#books')); ?>">About the book <span aria-hidden="true">→</span></a>
+                                    <a class="book-action book-action--about" href="<?php echo esc_url(home_url('/about-us/press-and-publications/')); ?>">About the book <span aria-hidden="true">→</span></a>
                                     <a class="book-action book-action--amazon" href="https://www.amazon.in/dp/B0DTY7TDTY"
                                         target="_blank" rel="noopener noreferrer" data-cta="book_sports_astrology">Buy on Amazon <span aria-hidden="true">↗</span></a>
                                 </div>
@@ -483,7 +483,7 @@ $homepage_upcoming_events = get_posts([
                                 <em>Dr. Ravi Rao’s</em>
                                 <span>Vaastu Shastra presented for every reader, not only for specialists.</span>
                                 <div class="book-actions">
-                                    <a class="book-action book-action--about" href="<?php echo esc_url(home_url('/about-us/about-dr-ravi-rao/#books')); ?>">About the book <span aria-hidden="true">→</span></a>
+                                    <a class="book-action book-action--about" href="<?php echo esc_url(home_url('/about-us/press-and-publications/')); ?>">About the book <span aria-hidden="true">→</span></a>
                                     <a class="book-action book-action--amazon" href="https://www.amazon.in/dp/8196245521"
                                         target="_blank" rel="noopener noreferrer" data-cta="book_vaastu_everyone">Buy on Amazon <span aria-hidden="true">↗</span></a>
                                 </div>
@@ -544,12 +544,12 @@ $homepage_upcoming_events = get_posts([
                 <p class="research__lead">Through Astro-Vaastu Research Centre, Dr. Rao teaches the methodology behind his consultations to students, architects and designers worldwide.</p>
             </header>
             <div class="research-grid">
-                <article class="research-card">
+                <article class="research-card research-card--featured">
                     <h3>Vaastu Education</h3>
                     <p>For architects, designers, developers and homeowners who want to apply Vaastu principles with rigour.</p>
                     <a class="research-card__link" href="<?php echo esc_url(home_url('/education/vaastu-courses/')); ?>" data-cta="home_edu_vaastu">Explore Vaastu education <span aria-hidden="true">→</span></a>
                 </article>
-                <article class="research-card">
+                <article class="research-card research-card--featured">
                     <h3>Jyotish Education</h3>
                     <p>Structured, multilingual programmes in Vedic astrology, from foundations to predictive methods.</p>
                     <a class="research-card__link" href="<?php echo esc_url(home_url('/education/jyotish-courses/')); ?>" data-cta="home_edu_jyotish">Explore Jyotish courses <span aria-hidden="true">→</span></a>
