@@ -40,6 +40,17 @@ $homepage_journal_query = new WP_Query([
     'orderby' => 'date',
     'order' => 'DESC',
 ]);
+$homepage_journal_excerpt = static function ($post_id, $word_count = 22) {
+    $excerpt = get_the_excerpt($post_id);
+    if ($excerpt === '') {
+        $excerpt = wp_trim_words(
+            wp_strip_all_tags(strip_shortcodes(get_post_field('post_content', $post_id))),
+            $word_count
+        );
+    }
+
+    return $excerpt;
+};
 $homepage_upcoming_events = get_posts([
     'post_type' => 'education',
     'post_status' => 'publish',
@@ -556,39 +567,62 @@ $homepage_upcoming_events = get_posts([
                     <h2 class="serif" id="journal-title">Latest articles &amp; upcoming events</h2>
                 </div>
             </div>
-            <div class="journal-grid">
-                <div class="journal-articles">
-                    <h3 class="journal-subheading">Latest articles</h3>
-                    <?php if ($homepage_journal_query->have_posts()) : ?>
-                        <?php while ($homepage_journal_query->have_posts()) : $homepage_journal_query->the_post(); ?>
-                            <?php
-                            $journal_excerpt = get_the_excerpt();
-                            if ($journal_excerpt === '') {
-                                $journal_excerpt = wp_trim_words(
-                                    wp_strip_all_tags(strip_shortcodes(get_the_content())),
-                                    22
-                                );
-                            }
-                            ?>
-                            <article class="journal-card">
-                                <?php if (has_post_thumbnail()) : ?>
-                                    <a class="journal-card__image" href="<?php echo esc_url(get_permalink()); ?>" tabindex="-1" aria-hidden="true">
-                                        <?php the_post_thumbnail('medium_large', ['loading' => 'lazy', 'decoding' => 'async']); ?>
-                                    </a>
-                                <?php endif; ?>
-                                <div class="journal-card__content">
-                                    <time datetime="<?php echo esc_attr(get_the_date(DATE_W3C)); ?>"><?php echo esc_html(get_the_date('j F Y')); ?></time>
-                                    <h4><a href="<?php echo esc_url(get_permalink()); ?>"><?php echo esc_html(get_the_title()); ?></a></h4>
-                                    <?php if ($journal_excerpt !== '') : ?><p><?php echo esc_html($journal_excerpt); ?></p><?php endif; ?>
-                                    <a class="research-card__link" href="<?php echo esc_url(get_permalink()); ?>">Read article <span aria-hidden="true">→</span></a>
-                                </div>
-                            </article>
-                        <?php endwhile; ?>
-                        <?php wp_reset_postdata(); ?>
-                    <?php else : ?>
-                        <p>No journal articles are available yet.</p>
+            <?php $homepage_journal_has_more = $homepage_journal_query->post_count > 1; ?>
+            <?php if ($homepage_journal_query->post_count > 0) : ?>
+                <?php $homepage_journal_query->the_post(); ?>
+                <?php $homepage_featured_journal_id = get_the_ID(); ?>
+                <article class="blog-feature<?php echo has_post_thumbnail($homepage_featured_journal_id) ? '' : ' blog-feature--no-image'; ?>">
+                    <?php if (has_post_thumbnail($homepage_featured_journal_id)) : ?>
+                        <a class="blog-feature-photo" href="<?php echo esc_url(get_permalink($homepage_featured_journal_id)); ?>">
+                            <?php the_post_thumbnail('large', [
+                                'alt' => get_the_title($homepage_featured_journal_id),
+                                'loading' => 'lazy',
+                                'decoding' => 'async',
+                            ]); ?>
+                        </a>
                     <?php endif; ?>
-                </div>
+                    <div class="blog-feature-body">
+                        <div class="blog-kicker">Featured article</div>
+                        <h3 class="serif"><a href="<?php echo esc_url(get_permalink($homepage_featured_journal_id)); ?>"><?php echo esc_html(get_the_title($homepage_featured_journal_id)); ?></a></h3>
+                        <p><?php echo esc_html($homepage_journal_excerpt($homepage_featured_journal_id, 48)); ?></p>
+                        <a class="blog-read" href="<?php echo esc_url(get_permalink($homepage_featured_journal_id)); ?>">Read the article <span aria-hidden="true">→</span></a>
+                    </div>
+                </article>
+            <?php else : ?>
+                <p class="journal-empty">No journal articles are available yet.</p>
+            <?php endif; ?>
+            <div class="journal-lower<?php echo $homepage_journal_has_more ? '' : ' journal-lower--events-only'; ?>">
+                <?php if ($homepage_journal_has_more) : ?>
+                    <div class="journal-more">
+                        <h3 class="journal-subheading">More articles</h3>
+                        <div class="journal-more-grid">
+                            <?php while ($homepage_journal_query->have_posts()) : $homepage_journal_query->the_post(); ?>
+                                <?php
+                                $journal_post_id = get_the_ID();
+                                $journal_excerpt = $homepage_journal_excerpt($journal_post_id, 18);
+                                ?>
+                                <article class="journal-card">
+                                    <?php if (has_post_thumbnail($journal_post_id)) : ?>
+                                        <a class="journal-card__image" href="<?php echo esc_url(get_permalink($journal_post_id)); ?>">
+                                            <?php the_post_thumbnail('medium_large', [
+                                                'alt' => get_the_title($journal_post_id),
+                                                'loading' => 'lazy',
+                                                'decoding' => 'async',
+                                            ]); ?>
+                                        </a>
+                                    <?php endif; ?>
+                                    <div class="journal-card__content">
+                                        <time datetime="<?php echo esc_attr(get_the_date(DATE_W3C, $journal_post_id)); ?>"><?php echo esc_html(get_the_date('j F Y', $journal_post_id)); ?></time>
+                                        <h4><a href="<?php echo esc_url(get_permalink($journal_post_id)); ?>"><?php echo esc_html(get_the_title($journal_post_id)); ?></a></h4>
+                                        <?php if ($journal_excerpt !== '') : ?><p><?php echo esc_html($journal_excerpt); ?></p><?php endif; ?>
+                                        <a class="journal-card__link" href="<?php echo esc_url(get_permalink($journal_post_id)); ?>">Read article <span aria-hidden="true">→</span></a>
+                                    </div>
+                                </article>
+                            <?php endwhile; ?>
+                        </div>
+                    </div>
+                <?php endif; ?>
+                <?php wp_reset_postdata(); ?>
                 <aside class="journal-events" aria-labelledby="journal-events-title">
                     <h3 class="journal-subheading" id="journal-events-title">Upcoming events</h3>
                     <?php if ($homepage_upcoming_events) : ?>

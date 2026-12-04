@@ -13,6 +13,7 @@ body {
   font-family: "DM Sans", sans-serif;
   --font-body: "DM Sans", sans-serif;
   --font-serif: "DM Sans", sans-serif;
+  --rr-section-space: 88px;
 }
 :where(.ravirao-homepage) a {
   text-decoration: none;
@@ -60,8 +61,13 @@ body {
   --font-body: Georgia, serif;
   --font-serif: Georgia, serif;
 }
-.section {
-  padding: 88px 0;
+.section,
+.trust,
+.home-film,
+.video-feature,
+.recognition-press,
+#media {
+  padding: var(--rr-section-space) 0;
 }
 .section h2 {
   font-size: clamp(36px, 4.2vw, 58px);
@@ -74,7 +80,6 @@ body {
   color: var(--rr-slate);
 }
 .trust {
-  padding: 30px 0 40px;
   border-bottom: 1px solid var(--rr-line);
 }
 .trust-top {
@@ -334,9 +339,6 @@ body {
   }
 }
 @media (max-width: 640px) {
-  .section {
-    padding: 60px 0;
-  }
   .section-heading {
     display: block;
   }
@@ -557,7 +559,6 @@ body {
 /* Main hosted film: full-width 16:9 player, separate from the YouTube block */
 .home-film {
   background: var(--rr-navy-deep);
-  padding: 94px 0 100px;
   color: var(--rr-white);
 }
 .home-film__heading {
@@ -658,7 +659,7 @@ body {
   text-transform: uppercase;
 }
 .home-film__action {
-  margin-top: 24px;
+  margin-top: 50px;
   text-align: center;
 }
 .home-film__action .btn {
@@ -668,7 +669,6 @@ body {
 /* Video showcase: 16:9 responsive player with independent YouTube URL configuration */
 .video-feature {
   background: var(--rr-beige);
-  padding: 94px 0 100px;
 }
 .video-feature .video-heading {
   text-align: center;
@@ -709,11 +709,8 @@ body {
 }
 
 @media (max-width: 760px) {
-  .video-feature {
-    padding: 65px 0;
-  }
-  .home-film {
-    padding: 65px 0;
+  .ravirao-homepage {
+    --rr-section-space: 60px;
   }
   .home-film__play-icon {
     width: 72px;
@@ -990,7 +987,6 @@ body {
   display: block;
 }
 .video-feature--compact {
-  padding: 48px 0 0;
   background: transparent;
   color: var(--rr-white);
 }
@@ -1069,6 +1065,7 @@ body {
   align-items: center;
 }
 #journal .blog-feature-photo {
+  display: block;
   min-height: 400px;
   overflow: hidden;
   background: var(--rr-beige);
@@ -1095,11 +1092,22 @@ body {
   --font-body: "DM Sans", sans-serif;
   --font-serif: "DM Sans", sans-serif;
 }
-#journal .blog-feature-body h2 {
+#journal .blog-feature--no-image {
+  grid-template-columns: 1fr;
+}
+#journal .blog-feature--no-image .blog-feature-body {
+  max-width: 760px;
+}
+#journal .blog-feature-body h2,
+#journal .blog-feature-body h3 {
   font-size: clamp(30px, 3.5vw, 50px);
   line-height: 1.13;
   color: var(--rr-navy);
   margin: 0 0 22px;
+}
+#journal .blog-feature-body h2 a,
+#journal .blog-feature-body h3 a {
+  color: inherit;
 }
 #journal .blog-feature-body p {
   font-size: 16px;
@@ -2477,9 +2485,6 @@ html {
 .books {
   background: var(--rr-white);
 }
-.recognition-press {
-  padding: 52px 0 8px;
-}
 .recognition-press .media-collage {
   max-width: 1120px;
   margin-inline: auto;
@@ -2625,11 +2630,20 @@ html {
   border-color: currentColor;
   color: var(--rr-coral);
 }
-.journal-grid {
+.journal-lower {
   display: grid;
   grid-template-columns: minmax(0, 1.7fr) minmax(240px, 0.8fr);
   gap: 40px;
   align-items: start;
+  margin-top: 48px;
+}
+.journal-lower--events-only {
+  grid-template-columns: 1fr;
+}
+.journal-more-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
 }
 .journal-subheading {
   margin: 0 0 20px;
@@ -2637,15 +2651,22 @@ html {
   font: 400 26px/1.2 Georgia, "Times New Roman", serif;
 }
 .journal-card {
-  display: grid;
-  grid-template-columns: minmax(130px, 0.65fr) minmax(0, 1fr);
-  gap: 22px;
-  padding: 20px 0;
-  border-top: 1px solid var(--rr-line);
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 0;
+  border: 1px solid var(--rr-line);
+  border-top: 3px solid var(--rr-coral);
+  background: var(--rr-white);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
 }
-.journal-card:first-of-type {
-  padding-top: 0;
-  border-top: 0;
+.journal-card:hover,
+.journal-card:focus-within {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px rgba(var(--rr-navy-rgb), 0.12);
 }
 .journal-card__image {
   display: block;
@@ -2654,9 +2675,16 @@ html {
   background: var(--rr-beige);
 }
 .journal-card__image img {
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+.journal-card__content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 20px;
 }
 .journal-card time,
 .journal-events time {
@@ -2667,12 +2695,39 @@ html {
   font-weight: 700;
 }
 .journal-card h4 {
-  margin: 0 0 8px;
+  margin: 0 0 12px;
   color: var(--rr-navy);
-  font: 400 22px/1.25 Georgia, "Times New Roman", serif;
+  font: 400 21px/1.25 Georgia, "Times New Roman", serif;
 }
-.journal-card p {
+.journal-card__content p {
+  margin: 0 0 18px;
+}
+.journal-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  width: max-content;
+  margin-top: auto;
+  padding-bottom: 4px;
+  border-bottom: 1px solid currentColor;
+  color: var(--rr-blue);
+  font-size: 13px;
+  font-weight: 700;
+}
+.journal-card__link span {
+  transition: transform 0.2s ease;
+}
+.journal-card__link:hover span {
+  transform: translateX(4px);
+}
+.journal-card__link:focus-visible,
+.blog-read:focus-visible {
+  outline: 2px solid var(--rr-coral);
+  outline-offset: 4px;
+}
+.journal-empty {
   margin: 0;
+  color: var(--rr-slate);
 }
 .journal-events {
   padding: 26px;
@@ -2694,16 +2749,13 @@ html {
   font-weight: 700;
 }
 @media (max-width: 800px) {
-  .journal-grid {
+  .journal-lower {
     grid-template-columns: 1fr;
   }
 }
 @media (max-width: 520px) {
-  .journal-card {
+  .journal-more-grid {
     grid-template-columns: 1fr;
-  }
-  .journal-card__image {
-    max-width: 360px;
   }
 }
 
@@ -3075,13 +3127,9 @@ html {
 .books {
   background: var(--rr-white);
 }
-#recognition {
-  padding-bottom: 0;
-}
 #media {
   background: var(--rr-navy);
   color: var(--rr-white);
-  padding: 48px 0 8px;
 }
 #media .eyebrow {
   color: var(--rr-coral-light);
@@ -3118,7 +3166,6 @@ html {
   background: var(--rr-white);
 }
 .video-feature--compact {
-  padding: 48px 0 0;
   background: transparent;
 }
 .video-feature--compact .video-heading h3 {
@@ -3164,6 +3211,8 @@ html {
   .research-card,
   .research-card__link span,
   .research__article a,
+  .journal-card,
+  .journal-card__link span,
   #media .mc img,
   .books-photo img,
   .book {
