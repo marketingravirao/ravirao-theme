@@ -5,6 +5,16 @@ if (!defined('ABSPATH')) {
 
 $post_id = get_queried_object_id();
 $education_overview_url = ravirao_education_overview_url();
+$listing_slug = get_post_field('post_name', $post_id);
+if ($listing_slug === 'jyotish-courses') {
+    get_header();
+    get_template_part('template-parts/education/jyotisha', null, [
+        'education_overview_url' => $education_overview_url,
+    ]);
+    get_footer();
+    return;
+}
+
 $education_parent_id = wp_get_post_parent_id($post_id);
 if ($education_parent_id) {
     get_header();
@@ -16,14 +26,11 @@ if ($education_parent_id) {
     return;
 }
 
-$listing_slug = get_post_field('post_name', $post_id);
 $kind = ravirao_education_meta_value($post_id, '_education_template_kind', 'subpage');
 if ($kind === 'subpage') {
     $kind = $listing_slug;
 }
-if ($listing_slug === 'jyotish-courses') {
-    $kind = 'jyotish';
-} elseif ($listing_slug === 'workshops-seminars') {
+if ($listing_slug === 'workshops-seminars') {
     $kind = 'workshops';
 } elseif ($listing_slug === 'vaastu-courses') {
     $kind = 'vaastu';
@@ -129,7 +136,7 @@ $workshop_entries = $kind === 'workshops'
     ? ravirao_education_get_listing_entries('workshop', $listing_slug)
     : [];
 $listing_item_kind = $kind === 'vaastu' ? 'resource' : 'course';
-$course_entries = $kind === 'workshops'
+$course_entries = in_array($kind, ['workshops', 'jyotish'], true)
     ? []
     : ravirao_education_get_listing_entries($listing_item_kind, $listing_slug);
 $past_entries = $kind === 'workshops'
@@ -147,6 +154,13 @@ $hero_size_class = $kind === 'workshops' ? 'rr-education-hero--compact' : '';
 $hero_is_dark = in_array($kind, ['jyotish', 'workshops'], true);
 
 get_header();
+if ($kind === 'jyotish') {
+    get_template_part('template-parts/education/jyotisha', null, [
+        'education_overview_url' => $education_overview_url,
+    ]);
+    get_footer();
+    return;
+}
 ?>
 <main class="rr-education-page rr-education-page--<?php echo esc_attr($kind); ?>" id="main-content">
   <section class="rr-education-hero rr-education-hero--subpage <?php echo esc_attr($hero_size_class); ?> <?php echo $hero_is_dark ? 'rr-education-hero--dark' : 'rr-education-hero--cream'; ?>" aria-labelledby="rr-education-subpage-title">

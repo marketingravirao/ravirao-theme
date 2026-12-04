@@ -53,6 +53,12 @@ if ($section_args['variant'] === 'homepage-design') :
             <?php endforeach; ?>
           </div>
         </div>
+        <div class="trust-press" aria-label="Press features">
+          <span class="trust-press__label">Featured in</span>
+          <span class="trust-press__name">Passion Vista</span>
+          <span class="trust-press__name">The Most Admired Global Indians</span>
+          <span class="trust-press__name">Who’s Who of the Industries</span>
+        </div>
       </div>
     </section>
     <?php

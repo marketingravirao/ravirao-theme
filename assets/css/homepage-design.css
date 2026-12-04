@@ -94,6 +94,26 @@ body {
   background: var(--rr-line);
   flex: 1;
 }
+.trust-press {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px 30px;
+  margin-top: 20px;
+  color: var(--rr-slate);
+}
+.trust-press__label {
+  color: var(--rr-muted);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.trust-press__name {
+  color: var(--rr-navy);
+  font: 600 15px Georgia, "Times New Roman", serif;
+}
 :where(.ravirao-homepage) .about {
   background: var(--rr-beige);
 }
@@ -524,6 +544,117 @@ body {
 
 /* HERO VARIANTS: DOM layers, independently editable */
 
+/* Main hosted film: full-width 16:9 player, separate from the YouTube block */
+.home-film {
+  background: var(--rr-navy-deep);
+  padding: 94px 0 100px;
+  color: var(--rr-white);
+}
+.home-film__heading {
+  max-width: 760px;
+  margin: 0 auto 32px;
+  text-align: center;
+}
+.home-film__heading .eyebrow {
+  color: var(--rr-coral-light);
+}
+.home-film__heading h2 {
+  margin: 0;
+  color: var(--rr-white);
+  font: 400 clamp(35px, 4.5vw, 57px)/1.12 Georgia, serif;
+  letter-spacing: -0.035em;
+}
+.home-film__frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16/9;
+  overflow: hidden;
+  background: var(--rr-navy);
+  box-shadow: 0 30px 70px rgba(var(--rr-black-rgb), 0.6), 0 0 0 1px rgba(var(--rr-white-rgb), 0.13);
+}
+.home-film__frame video-player {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.home-film__frame .home-film__skin {
+  display: block;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 16/9;
+  --media-accent-color: var(--rr-coral);
+}
+.home-film__cover {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: block;
+  width: 1920px;
+  height: 1080px;
+  max-width: none;
+  border: 0;
+  transform-origin: top left;
+  pointer-events: none;
+}
+.home-film__error {
+  position: absolute;
+  right: 16px;
+  bottom: 56px;
+  left: 16px;
+  color: var(--rr-white);
+  text-align: center;
+  font-size: 14px;
+}
+.home-film__play {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--rr-white);
+  cursor: pointer;
+}
+.home-film__play:disabled {
+  cursor: default;
+}
+.home-film__play-icon {
+  display: grid;
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  background: var(--rr-coral);
+  place-items: center;
+  transition: transform 0.25s;
+}
+.home-film__play:not(:disabled):hover .home-film__play-icon {
+  transform: scale(1.06);
+}
+.home-film__play-icon svg {
+  width: 40px;
+  height: 40px;
+  margin-left: 5px;
+  fill: var(--rr-white);
+}
+.home-film__label {
+  position: absolute;
+  bottom: 20px;
+  left: 24px;
+  font: 600 13px "DM Sans", sans-serif;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.home-film__action {
+  margin-top: 24px;
+  text-align: center;
+}
+.home-film__action .btn {
+  display: inline-flex;
+}
+
 /* Video showcase: 16:9 responsive player with independent YouTube URL configuration */
 .video-feature {
   background: var(--rr-beige);
@@ -570,6 +701,17 @@ body {
 @media (max-width: 760px) {
   .video-feature {
     padding: 65px 0;
+  }
+  .home-film {
+    padding: 65px 0;
+  }
+  .home-film__play-icon {
+    width: 72px;
+    height: 72px;
+  }
+  .home-film__play-icon svg {
+    width: 32px;
+    height: 32px;
   }
 }
 
@@ -824,6 +966,32 @@ body {
   height: 100%;
   border: 0;
   display: block;
+}
+.video-feature--compact {
+  padding: 48px 0 0;
+  background: transparent;
+  color: var(--rr-white);
+}
+.video-feature--compact .video-heading {
+  margin: 0 auto 18px;
+}
+.video-feature--compact .video-heading h3 {
+  margin: 0;
+  color: var(--rr-white);
+  font: 500 18px/1.35 "DM Sans", sans-serif;
+  letter-spacing: 0;
+}
+.video-feature--compact .video-frame {
+  max-width: 760px;
+  margin: 0 auto;
+  box-shadow: 0 18px 40px rgba(var(--rr-black-rgb), 0.35);
+}
+.video-caption {
+  margin: 14px auto 0;
+  color: var(--rr-mist);
+  font-size: 13px;
+  line-height: 1.5;
+  text-align: center;
 }
 @media (max-width: 800px) {
   .philosophy-grid {
@@ -2164,6 +2332,13 @@ html {
   grid-template-columns: repeat(2, 1fr);
   gap: 18px;
 }
+.testi-grid--single {
+  display: block;
+}
+.testi-grid--single .rr-reviews-slider {
+  max-width: 900px;
+  margin-inline: auto;
+}
 .tq {
   margin: 0;
   display: flex;
@@ -2238,6 +2413,14 @@ html {
 .books {
   background: var(--rr-white);
 }
+.recognition-press {
+  padding: 52px 0 8px;
+  background: var(--rr-navy-deep);
+}
+.recognition-press .media-collage {
+  max-width: 1120px;
+  margin-inline: auto;
+}
 .book-list,
 .book {
   border-color: var(--rr-beige-border);
@@ -2250,6 +2433,132 @@ html {
 }
 .journal {
   background: var(--rr-white);
+}
+.research {
+  background: var(--rr-beige);
+}
+.research-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+.research-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  padding: 28px;
+  border: 1px solid var(--rr-line);
+  background: var(--rr-white);
+}
+.research-card h3 {
+  margin: 0 0 12px;
+  font: 400 clamp(22px, 2vw, 28px)/1.2 Georgia, "Times New Roman", serif;
+}
+.research-card h3 a,
+.journal-card h4 a {
+  color: inherit;
+}
+.research-card p,
+.journal-card p,
+.journal-events p {
+  color: var(--rr-slate);
+  font-size: 14px;
+  line-height: 1.7;
+}
+.research-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  margin-top: auto;
+  padding-top: 14px;
+  color: var(--rr-coral);
+  font-size: 12px;
+  font-weight: 800;
+}
+.journal-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(240px, 0.8fr);
+  gap: 40px;
+  align-items: start;
+}
+.journal-subheading {
+  margin: 0 0 20px;
+  color: var(--rr-navy);
+  font: 400 26px/1.2 Georgia, "Times New Roman", serif;
+}
+.journal-card {
+  display: grid;
+  grid-template-columns: minmax(130px, 0.65fr) minmax(0, 1fr);
+  gap: 22px;
+  padding: 20px 0;
+  border-top: 1px solid var(--rr-line);
+}
+.journal-card:first-of-type {
+  padding-top: 0;
+  border-top: 0;
+}
+.journal-card__image {
+  display: block;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--rr-beige);
+}
+.journal-card__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.journal-card time,
+.journal-events time {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--rr-muted);
+  font-size: 11px;
+  font-weight: 700;
+}
+.journal-card h4 {
+  margin: 0 0 8px;
+  color: var(--rr-navy);
+  font: 400 22px/1.25 Georgia, "Times New Roman", serif;
+}
+.journal-card p {
+  margin: 0;
+}
+.journal-events {
+  padding: 26px;
+  background: var(--rr-beige);
+}
+.journal-events ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.journal-events li {
+  padding: 16px 0;
+  border-top: 1px solid var(--rr-beige-line);
+  color: var(--rr-navy);
+  font-size: 14px;
+  line-height: 1.5;
+}
+.journal-events li a {
+  font-weight: 700;
+}
+@media (max-width: 800px) {
+  .research-grid {
+    grid-template-columns: 1fr;
+  }
+  .journal-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 520px) {
+  .journal-card {
+    grid-template-columns: 1fr;
+  }
+  .journal-card__image {
+    max-width: 360px;
+  }
 }
 
 /* --- muhurat calendar --- */
@@ -2554,12 +2863,9 @@ html {
     max-height: 38px;
   }
 }
-/* ===== colour rhythm v3.8 =====
-   Light / strong alternation, no two equal tones in a row.
-   STRONG: blue (hero, client perspectives, contact) | navy (video, media, footer) | red (statement band)
-   LIGHT : var(--rr-white) and ONE beige (var(--rr-beige))
-   Order: hero B / logos W / about Be / philosophy W / services Be / RED / approach W / VIDEO N / sectors Be / PERSPECTIVES B /
-          books W / MEDIA N / journal Be / muhurat W / travel (pale red) / CONTACT B / footer N */
+/* ===== Homepage section color rhythm =====
+   Hero / film / testimonials / footer use strong fields; advisory / recognition /
+   research / journal sections alternate between the light palette and the red band. */
 
 .philosophy {
   background: var(--rr-white);
@@ -2616,6 +2922,7 @@ html {
 #media {
   background: var(--rr-navy);
   color: var(--rr-white);
+  padding: 48px 0 8px;
 }
 #media .eyebrow {
   color: var(--rr-coral-light);
@@ -2647,6 +2954,16 @@ html {
 }
 .muhurat {
   background: var(--rr-white);
+}
+.video-feature--compact {
+  padding: 48px 0 0;
+  background: transparent;
+}
+.video-feature--compact .video-heading h3 {
+  color: var(--rr-white);
+}
+.video-feature--compact .video-caption {
+  color: var(--rr-mist);
 }
 
 @media (prefers-reduced-motion: reduce) {

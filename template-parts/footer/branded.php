@@ -27,7 +27,7 @@ $rr_is_education_page = is_page_template('templates/education.php') || is_singul
       </div>
     <?php else : ?>
       <div class="business-enquiry-section__heading business-enquiry-section__heading--standard rr-container">
-        <p class="business-enquiry-section__eyebrow">12 / Consultation</p>
+        <p class="business-enquiry-section__eyebrow">Consultation</p>
         <h2 class="rr-section-title" id="business-enquiry-heading">Let’s discuss your next project</h2>
       </div>
     <?php endif; ?>

@@ -266,6 +266,16 @@ get_header();
     </div>
   </section>
 
+  <?php
+  get_template_part('template-parts/sections/industry-testimonials', null, [
+      'id' => 'rr-corporate-client-testimonials-title',
+      'title' => 'Corporate client perspectives',
+      'eyebrow' => 'Client experiences',
+      'variant' => 'corporate',
+      'section_class' => 'residential-vaastu__client-testimonials',
+  ]);
+  ?>
+
   <section class="residential-vaastu__section residential-vaastu__faq-section" aria-labelledby="residential-vaastu-faq-title">
     <div class="residential-vaastu__container residential-vaastu__faq">
       <p class="residential-vaastu__eyebrow">06 / Questions</p>

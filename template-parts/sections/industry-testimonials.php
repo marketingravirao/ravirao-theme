@@ -104,6 +104,22 @@ $testimonials = $section_args['variant'] === 'homepage-design'
         ],
     ];
 
+if ($section_args['variant'] === 'residential') {
+    $testimonial_names = ['Mrs. Jyoti Kediya', 'Mr. Nilesh Rajanikant Desai'];
+} elseif ($section_args['variant'] === 'industrial') {
+    $testimonial_names = ['Manufacturer of Footwear'];
+} elseif ($section_args['variant'] === 'corporate') {
+    $testimonial_names = [
+        'Owner of Office Furniture Systems',
+        'Business Owner of BPO',
+    ];
+} else {
+    $testimonial_names = ['Mudassar Shaikh'];
+}
+$testimonials = array_values(array_filter($testimonials, static function ($testimonial) use ($testimonial_names) {
+    return in_array($testimonial['name'], $testimonial_names, true);
+}));
+
 // Reviews are shown in a Swiper slider (see ravirao_theme_enqueue_reviews_slider() in functions.php).
 ravirao_theme_enqueue_reviews_slider();
 
@@ -126,14 +142,30 @@ if ($section_args['variant'] === 'homepage-design') :
     <section class="section testi" id="testimonials" aria-labelledby="testimonials-heading">
       <div class="wrap section-heading">
         <div>
-          <div class="eyebrow">07 / Client perspectives</div>
-          <h2 class="serif" id="testimonials-heading">What industry leaders say about Dr. Rao’s Vaastu expertise</h2>
+          <div class="eyebrow">04 / Clients &amp; architects</div>
+          <h2 class="serif" id="testimonials-heading">Clients &amp; architects on working with Dr. Rao</h2>
         </div>
       </div>
-      <div class="wrap testi-grid">
+      <div class="wrap testi-grid<?php echo count($testimonials) === 1 ? ' testi-grid--single' : ''; ?>">
         <div class="rr-reviews-slider" data-rr-reviews-slider>
-          <div class="swiper rr-reviews-slider__viewport">
-            <div class="swiper-wrapper">
+          <?php if (count($testimonials) === 1) : ?>
+            <?php foreach ($testimonials as $testimonial) : ?>
+              <figure class="tq">
+                <span class="tq-mark" aria-hidden="true">“</span>
+                <figcaption class="tq-title"><?php echo esc_html($testimonial['title']); ?></figcaption>
+                <blockquote>
+                  <span data-review-quote><?php echo esc_html($testimonial['quote']); ?></span>
+                  <button class="rr-review-read-more" type="button" aria-expanded="false" hidden>Read more</button>
+                </blockquote>
+                <div class="tq-by">
+                  <b><?php echo esc_html($testimonial['name']); ?></b>
+                  <span><?php echo esc_html($testimonial['role']); ?></span>
+                </div>
+              </figure>
+            <?php endforeach; ?>
+          <?php else : ?>
+            <div class="swiper rr-reviews-slider__viewport">
+              <div class="swiper-wrapper">
               <?php foreach ($testimonials as $testimonial) : ?>
                 <figure class="tq swiper-slide">
                   <span class="tq-mark" aria-hidden="true">“</span>
@@ -148,9 +180,10 @@ if ($section_args['variant'] === 'homepage-design') :
                   </div>
                 </figure>
               <?php endforeach; ?>
+              </div>
             </div>
-          </div>
-          <?php $rr_reviews_controls(); ?>
+            <?php $rr_reviews_controls(); ?>
+          <?php endif; ?>
         </div>
       </div>
     </section>

@@ -1,15 +1,100 @@
 'use strict';
-/* --- video: load the YouTube player only on click (privacy-friendly nocookie embed) --- */
-var playButton = document.getElementById('play-ravi-video');
-if (playButton) playButton.addEventListener('click', function () {
-  var frame = this.parentElement, iframe = document.createElement('iframe');
-  iframe.src = 'https://www.youtube-nocookie.com/embed/KdKxlitTMsU?autoplay=1&rel=0';
-  iframe.title = 'Dr. Ravi Rao — featured video';
-  iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
-  iframe.allowFullscreen = true;
-  iframe.referrerPolicy = 'strict-origin-when-cross-origin';
-  iframe.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;border:0';
-  frame.appendChild(iframe); this.remove();
+/* --- videos: load hosted and YouTube players only on click --- */
+document.querySelectorAll('.video-frame[data-youtube-id]').forEach(function (frame) {
+  var playButton = frame.querySelector('.vf-poster');
+  if (!playButton) return;
+  playButton.addEventListener('click', function () {
+    var youtubeId = frame.getAttribute('data-youtube-id');
+    if (!youtubeId) return;
+    var iframe = document.createElement('iframe');
+    var params = new URLSearchParams({
+      autoplay: '1',
+      rel: '0',
+      modestbranding: '1',
+      playsinline: '1'
+    });
+    iframe.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(youtubeId) + '?' + params.toString();
+    iframe.title = playButton.getAttribute('aria-label') || 'YouTube video';
+    iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    iframe.allowFullscreen = true;
+    iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+    iframe.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;border:0';
+    frame.appendChild(iframe);
+    playButton.remove();
+  });
+});
+
+document.querySelectorAll('.home-film__frame[data-playback-id]').forEach(function (frame) {
+  var playButton = frame.querySelector('.home-film__play');
+  var cover = frame.querySelector('.home-film__cover');
+  var playbackId = frame.getAttribute('data-playback-id');
+  if (!playButton || !playbackId) return;
+  function resizeCover() {
+    if (cover) cover.style.transform = 'scale(' + (frame.clientWidth / 1920) + ')';
+  }
+  resizeCover();
+  window.addEventListener('resize', resizeCover, { passive: true });
+  playButton.disabled = false;
+  var playerModulesPromise;
+  playButton.addEventListener('click', function () {
+    if (playButton.disabled) return;
+    playButton.disabled = true;
+    playButton.setAttribute('aria-busy', 'true');
+
+    var moduleUrls = [
+      'https://cdn.jsdelivr.net/npm/@videojs/cdn@10.7.1/video.js',
+      'https://cdn.jsdelivr.net/npm/@videojs/cdn@10.7.1/media/mux-video.js'
+    ];
+    if (!playerModulesPromise) {
+      playerModulesPromise = moduleUrls.reduce(function (promise, url) {
+        return promise.then(function () {
+          return new Promise(function (resolve, reject) {
+            var script = document.createElement('script');
+            script.type = 'module';
+            script.src = url;
+            script.onload = resolve;
+            script.onerror = function () {
+              reject(new Error('Failed to load Video.js module: ' + url));
+            };
+            document.head.appendChild(script);
+          });
+        });
+      }, Promise.resolve()).catch(function (error) {
+        playerModulesPromise = null;
+        throw error;
+      });
+    }
+
+    playerModulesPromise.then(function () {
+      var player = document.createElement('video-player');
+      var skin = document.createElement('video-skin');
+      var video = document.createElement('mux-video');
+
+      player.setAttribute('aria-label', 'Dr. Ravi Rao — film');
+      skin.className = 'home-film__skin';
+      video.setAttribute('src', 'https://stream.mux.com/' + encodeURIComponent(playbackId) + '.m3u8');
+      video.setAttribute('playsinline', '');
+      video.setAttribute('crossorigin', 'anonymous');
+      video.setAttribute('autoplay', '');
+      video.setAttribute('preload', 'metadata');
+      skin.appendChild(video);
+      player.appendChild(skin);
+      window.removeEventListener('resize', resizeCover);
+      frame.replaceChildren(player);
+    }).catch(function (error) {
+      playButton.disabled = false;
+      playButton.removeAttribute('aria-busy');
+      var status = frame.querySelector('.home-film__error');
+      if (!status) {
+        status = document.createElement('span');
+        status.className = 'home-film__error';
+        status.setAttribute('role', 'alert');
+        frame.appendChild(status);
+      }
+      status.textContent = 'The video player could not be loaded. Please try again.';
+      window.console.error(error);
+    });
+  });
 });
 (function () {
   var dl = function (o) { (window.dataLayer = window.dataLayer || []).push(o); };
