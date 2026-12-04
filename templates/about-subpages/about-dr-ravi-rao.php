@@ -151,7 +151,7 @@ get_header();
                     <p>His professional journey demonstrates how a deep understanding of India’s ancient disciplines can find meaningful application in the modern world of business, industry, and architecture.</p>
                 </div>
                 <figure class="ab-vis rr-reveal rr-reveal-right">
-                    <img src="<?php echo esc_url($asset('about-dr-ravi-rao/journey-industrial-plant.jpg')); ?>"
+                    <img src="<?php echo esc_url($asset('about-dr-ravi-rao/his-journey-image.jpeg')); ?>"
                         alt="Dr. Ravi Rao presenting at an industrial plant" loading="lazy" decoding="async">
                     <figcaption>Decades of professional service to business and industry</figcaption>
                 </figure>
