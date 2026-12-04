@@ -93,7 +93,7 @@ $homepage_upcoming_events = get_posts([
         <div aria-hidden="true" class="hero-overlay-layer"></div>
         <div class="wrap hero-grid">
             <div class="hero-copy">
-                <div class="eyebrow">DR. RAVI RAO</div>
+                <div class="eyebrow">DR. RAVI RAO &middot; ASTRO-VAASTU RESEARCH CENTRE</div>
                 <h1 class="serif">Strategic Astro-Vaastu for Enterprises, Developers and Leaders Worldwide</h1>
                 <p class="hero-intro">For over 35 years, Dr. Ravi Rao has advised industrial groups, developers and
                     business families on site, layout and timing &mdash; combining Vaastu Shastra, India&rsquo;s
@@ -429,9 +429,9 @@ $homepage_upcoming_events = get_posts([
             </div>
             <div class="books-grid">
                 <figure class="books-photo"><img
-                        src="<?php echo esc_url($homepage_design_assets . '/books-author.jpg'); ?>"
-                        alt="Dr. Ravi Rao with his books A Nation's Prophecy and Sports Astrology" width="1280"
-                        height="853" loading="lazy" decoding="async" /></figure>
+                        src="<?php echo esc_url($homepage_design_assets . '/books-ravirao-section.png'); ?>"
+                        alt="Dr. Ravi Rao seated in front of a bookshelf" width="2449"
+                        height="1417" loading="lazy" decoding="async" /></figure>
                 <ul class="book-list">
                     <li>
                         <article class="book">
@@ -497,6 +497,13 @@ $homepage_upcoming_events = get_posts([
     <section class="recognition-press" id="media">
         <div class="wrap">
             <div class="media-feature-layout">
+                <div class="media-flipbook">
+                    <iframe
+                        src="https://online.fliphtml5.com/mpfdv/rdfc/#p=68"
+                        title="Passion Vista feature on Dr. Ravi Rao"
+                        loading="lazy"
+                        allowfullscreen></iframe>
+                </div>
                 <div class="media-collage" aria-label="Dr. Ravi Rao in the press">
                     <figure class="mc mc-cover"><img
                             src="<?php echo esc_url($homepage_design_assets . '/media-passion-cover.jpg'); ?>"

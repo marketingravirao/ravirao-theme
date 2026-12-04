@@ -1760,6 +1760,21 @@ html {
   display: block;
   margin-top: 34px;
 }
+#media .media-flipbook {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  min-height: 420px;
+  margin-bottom: clamp(24px, 4vw, 48px);
+  overflow: hidden;
+  background: var(--rr-navy-deep);
+  box-shadow: 0 18px 40px rgba(var(--rr-black-rgb), 0.47);
+}
+#media .media-flipbook iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
 #media .media-collage {
   display: grid;
   grid-template-columns: 1fr 1.2fr 1fr;
@@ -1840,6 +1855,11 @@ html {
   }
 }
 @media (max-width: 700px) {
+  #media .media-flipbook {
+    aspect-ratio: auto;
+    height: clamp(400px, 72vh, 620px);
+    min-height: 0;
+  }
   #media .media-collage {
     height: auto;
     grid-template-columns: 1fr 1fr;
@@ -1925,7 +1945,7 @@ html {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 3/2;
+  aspect-ratio: 16/9;
   object-fit: cover;
   transition: transform 0.8s ease;
 }
