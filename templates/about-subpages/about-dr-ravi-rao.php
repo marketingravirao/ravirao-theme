@@ -91,15 +91,15 @@ get_header();
     <section class="ab-sec be" id="centre" aria-labelledby="rr-about-dr-centre-title">
         <div class="ab-wrap">
             <p class="eyebrow">03 / Research Centre</p>
-            <h2 class="serif" id="rr-about-dr-centre-title">Founder of Astro-Vaastu Research Centre</h2>
+            <h2 class="serif" id="rr-about-dr-centre-title">Founder of </h2>
             <div class="ab-grid">
                 <div class="ab-tx rr-reveal rr-reveal-up">
-                    <p>An important part of Dr. Ravi Rao’s professional legacy is the establishment of Astro-Vaastu Research Centre, an institution dedicated to the study, preservation, and dissemination of traditional knowledge in Vaastu Shastra, Jyotisha, and related disciplines.</p>
+                    <p>An important part of Dr. Ravi Rao’s professional legacy is the establishment of , an institution dedicated to the study, preservation, and dissemination of traditional knowledge in Vaastu Shastra, Jyotisha, and related disciplines.</p>
                     <p>Today, the Centre brings together traditional research, decades of practical experience, and modern educational technologies, making India’s intellectual heritage accessible to an international audience.</p>
                     <p>One of its key initiatives is professional multilingual online education in Jyotisha. Through its educational platform, Online Astrology Classes, the Centre offers structured Vedic astrology programmes with opportunities to earn certificates. These programmes serve both beginners and students seeking advanced knowledge and professional development.</p>
                     <p>Vaastu Shastra education is another important area of the Centre’s work. Its online courses and practical workshops are designed for a diverse audience — from individuals interested in applying Vaastu principles to their homes and everyday lives to architects, interior designers, property developers, and other professionals working with the built environment.</p>
                     <p>This educational approach connects traditional knowledge with contemporary professional needs, presenting Vaastu not only as a subject of study but also as a foundation for thoughtful spatial planning and design.</p>
-                    <p>Through Astro-Vaastu Research Centre, Dr. Rao continues to pursue his long-term mission: to preserve the depth and authenticity of traditional Indian disciplines while making them accessible to new generations of students and professionals around the world.</p>
+                    <p>Through , Dr. Rao continues to pursue his long-term mission: to preserve the depth and authenticity of traditional Indian disciplines while making them accessible to new generations of students and professionals around the world.</p>
                 </div>
                 <figure class="ab-vis rr-reveal rr-reveal-right">
                     <img src="<?php echo esc_url($asset('about-dr-ravi-rao/centre-credai-event.jpg')); ?>"

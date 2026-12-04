@@ -7,144 +7,168 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-$page_id = get_queried_object_id();
-$overview_title = 'Two classical sciences, taught by one practitioner.';
-$overview_description = 'Vaastu for the spaces we build and Jyotish for the time we live in. Choose a discipline to begin.';
-$hero_cta_label = 'Choose a discipline';
-$hero_cta_url = '#disciplines';
-$workshops_title = 'Workshops and seminars';
-$workshops_description = 'Single-day sessions for individuals, and seminars for teams and boards.';
-$where_title = 'Where to find what';
-$where_left_title = 'On ravirao.com';
-$where_left_text = 'Overview of each discipline, the teacher, who the courses suit and upcoming sessions.';
-$where_right_title = 'On the course sites';
-$where_right_text = 'Full syllabus, schedule, fees, enrolment and student login.';
-$teacher_title = 'Taught by Dr. Ravi Rao';
-$teacher_text = 'Dr. Ravi Rao brings decades of practice, teaching and professional consulting to Jyotish and Vaastu education.';
-$teacher_link_label = 'About Dr. Ravi Rao';
-$teacher_link_url = home_url('/about-dr-ravi-rao/');
-
-$education_entries = get_posts([
-    'post_type' => 'education',
-    'post_status' => 'publish',
-    'posts_per_page' => -1,
-    'orderby' => ['menu_order' => 'ASC', 'title' => 'ASC'],
-    'meta_query' => [
-        ['key' => '_education_template_kind', 'value' => 'subpage', 'compare' => '='],
-    ],
-]);
-
-$education_by_kind = [];
-foreach ($education_entries as $education_entry) {
-    $slug = get_post_field('post_name', $education_entry);
-    $education_by_kind[$slug] = $education_entry;
-}
-
-$jyotish = $education_by_kind['jyotish-courses'] ?? null;
-$vaastu = $education_by_kind['vaastu-courses'] ?? null;
-$workshops = $education_by_kind['workshops-seminars'] ?? null;
-$workshop_preview_entries = ravirao_education_get_listing_entries('workshop', 'workshops-seminars');
-$workshop_preview_entries = array_slice($workshop_preview_entries, 0, 3);
-
 get_header();
 ?>
-<main class="rr-education-page" id="main-content">
-  <section class="rr-education-hero rr-education-hero--overview" aria-labelledby="rr-education-title">
+<div class="rr-education-page">
+
+  <!-- 1. Hero: H1, subtitle, byline -->
+  <section class="rr-education-hero rr-education-hero--overview rr-education-hero--hub" aria-labelledby="rr-education-title">
     <div class="rr-education-hero__art" aria-hidden="true">
       <svg viewBox="0 0 620 500" fill="none">
-        <g transform="translate(210 0) scale(2)"><rect x="1" y="1" width="198" height="198"/><path d="M1 1L199 199M199 1L1 199M100 1L199 100L100 199L1 100Z"/></g>
-        <g class="rr-education-hero__art-secondary" transform="translate(0 230) scale(1.5)"><rect x="1" y="1" width="178" height="178"/><path d="M20 0V180M0 20H180M40 0V180M0 40H180M60 0V180M0 60H180M80 0V180M0 80H180M100 0V180M0 100H180M120 0V180M0 120H180M140 0V180M0 140H180M160 0V180"/><rect x="60" y="60" width="60" height="60"/></g>
+        <g transform="translate(210 0) scale(2)"><rect x="1" y="1" width="198" height="198"></rect><path d="M1 1L199 199M199 1L1 199M100 1L199 100L100 199L1 100Z"></path></g>
+        <g class="rr-education-hero__art-secondary" transform="translate(0 230) scale(1.5)"><rect x="1" y="1" width="178" height="178"></rect><path d="M20 0V180M0 20H180M40 0V180M0 40H180M60 0V180M0 60H180M80 0V180M0 80H180M100 0V180M0 100H180M120 0V180M0 120H180M140 0V180M0 140H180M160 0V180"></path><rect x="60" y="60" width="60" height="60"></rect></g>
       </svg>
     </div>
     <div class="rr-education-container rr-education-hero__inner">
       <div class="rr-education-hero__copy">
         <p class="rr-education-breadcrumb"><a href="<?php echo esc_url(home_url('/')); ?>">Home</a><span>/</span><span aria-current="page">Education</span></p>
         <p class="rr-education-eyebrow rr-education-eyebrow--light">Education</p>
-        <h1 id="rr-education-title"><?php echo esc_html($overview_title); ?></h1>
-        <p class="rr-education-hero__lead"><?php echo esc_html($overview_description); ?></p>
-        <a class="rr-education-button rr-education-button--light" href="<?php echo esc_url($hero_cta_url); ?>"><?php echo esc_html($hero_cta_label); ?> <span aria-hidden="true">→</span></a>
+        <h1 id="rr-education-title">Why Study Vaastu and Jyotish</h1>
+        <p class="rr-education-hero__lead">Ancient knowledge of the relationship between human life, space and time for personal well-being, spiritual growth, professional development and business success.</p>
+        <p class="rr-education-byline"><a href="<?php echo esc_url(home_url('/about-us/about-dr-ravi-rao/')); ?>" rel="author">By Dr. Ravi Rao</a></p>
+        <div class="rr-education-actions">
+          <a class="rr-education-button rr-education-button--light" href="#paths" data-cta="edu_hero_paths">Choose your path of study <span aria-hidden="true">→</span></a>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="rr-education-disciplines" id="disciplines" aria-label="Education disciplines">
-    <article class="rr-education-discipline rr-education-discipline--cream">
+  <!-- 2. Why People Study Vaastu and Jyotish -->
+  <section class="rr-education-section" aria-labelledby="rr-education-why-title">
+    <div class="rr-education-container rr-education-row rr-education-row--article">
+      <div class="rr-education-row__intro">
+        <p class="rr-education-eyebrow">Introduction</p>
+        <h2 id="rr-education-why-title">Why People Study Vaastu and Jyotish</h2>
+      </div>
+      <div class="rr-education-row__content rr-education-prose">
+        <p class="rr-education-prose__lead">Why study Vaastu and Jyotish? In 35 years of practice I have met people seeking answers to many different questions. How do we overcome difficult periods in life, build harmonious relationships, maintain good health and realise our potential? How do we create a favourable environment for our families and achieve business prosperity?</p>
+        <p>In my professional <a href="<?php echo esc_url(home_url('/services/')); ?>">Astro-Vaastu consulting practice</a>, I apply the principles of Vaastu Shastra and Jyotish to the complex challenges of industrial enterprises, corporations and commercial organisations. The aim is practical: improved operational efficiency, struggling businesses revived, financial stability achieved and growth made sustainable.</p>
+        <p>However, I firmly believe that this knowledge should not be limited to professional consultants. Every individual should have the opportunity to study the fundamental principles of Vaastu and Jyotish. They help us understand our own nature, our place in the universe and our relationship with space and time.</p>
+        <p>The purpose of studying these disciplines extends far beyond identifying difficulties in life and finding ways to overcome them. This knowledge is equally valuable for those who seek spiritual growth and a deeper understanding of the higher laws that govern the universe.</p>
+        <p>Jyotish is deeply rooted in Sanatana Dharma. It guides us towards understanding our individual Dharma, recognising our purpose in life and living in harmony with time, space and the Divine. Through the study of Jyotish and Vaastu, we can develop a deeper awareness of the interconnectedness of human existence and the cosmic order.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Why Study Jyotish? | Why Study Vaastu Shastra? -->
+  <section class="rr-education-disciplines rr-education-disciplines--article" id="disciplines" aria-label="Why study Jyotish and Vaastu Shastra">
+    <article class="rr-education-discipline rr-education-discipline--cream" aria-labelledby="rr-education-jyotish-title">
       <div>
         <p class="rr-education-eyebrow">Vedic astrology</p>
-        <h2><?php echo esc_html($jyotish ? get_the_title($jyotish) : 'Jyotish Courses'); ?></h2>
-        <p><?php echo esc_html($jyotish && get_the_excerpt($jyotish) ? get_the_excerpt($jyotish) : 'Vedic astrology from foundational chart reading to specialist topics and predictive methods, taught online.'); ?></p>
-        <?php if ($jyotish) : ?>
-          <a class="rr-education-button" href="<?php echo esc_url(get_permalink($jyotish)); ?>">Explore Jyotish courses <span aria-hidden="true">→</span></a>
-        <?php endif; ?>
-        <a class="rr-education-text-link" href="https://onlineastrologyclasses.com/" target="_blank" rel="noopener noreferrer">onlineastrologyclasses.com</a>
+        <h2 id="rr-education-jyotish-title">Why Study Jyotish?</h2>
+        <p>Jyotish, also known as Jyotisha or Vedic astrology, is an ancient discipline of Vedic knowledge and one of the six Vedangas. It explores the relationship between planetary influences, time, karma and the events of human life.</p>
+        <p>Studying Jyotish provides a deeper understanding of one's individual nature, abilities, purpose in life, underlying challenges and the significance of different periods of life.</p>
+        <p>This knowledge has practical applications across many areas:</p>
+        <ul class="rr-education-checklist">
+          <li>Self-discovery, personal development and understanding one's life path.</li>
+          <li>Spiritual growth, understanding one's Dharma and the relationship between karma and human destiny.</li>
+          <li>Personal and family relationships, compatibility, marriage and matters concerning children.</li>
+          <li>Understanding health-related tendencies and periods of vulnerability through traditional medical astrology.</li>
+          <li>Professional development, career and financial well-being.</li>
+          <li>Understanding difficult life circumstances and traditional remedial measures known as Upayas.</li>
+          <li>Selecting auspicious times for important events and new beginnings through <a href="<?php echo esc_url(home_url('/muhurat/')); ?>">Muhurat</a>.</li>
+          <li>Entrepreneurship, business development and strategic planning.</li>
+        </ul>
+        <p>For some, Jyotish becomes a means of understanding themselves and the lives of their loved ones. For others, it becomes the foundation of a new profession. For business leaders and entrepreneurs, it offers a deeper understanding of time cycles and the selection of favourable periods for important initiatives.</p>
       </div>
     </article>
-    <article class="rr-education-discipline rr-education-discipline--dark">
+    <article class="rr-education-discipline rr-education-discipline--dark" aria-labelledby="rr-education-vaastu-title">
       <div>
         <p class="rr-education-eyebrow rr-education-eyebrow--light">Spatial science</p>
-        <h2><?php echo esc_html($vaastu ? get_the_title($vaastu) : 'Vaastu Courses'); ?></h2>
-        <p><?php echo esc_html($vaastu && get_the_excerpt($vaastu) ? get_the_excerpt($vaastu) : 'The architectural science of direction and space, applied to homes, offices and factories.'); ?></p>
-        <?php if ($vaastu) : ?>
-          <a class="rr-education-button rr-education-button--light" href="<?php echo esc_url(get_permalink($vaastu)); ?>">Explore Vaastu study resources <span aria-hidden="true">→</span></a>
-        <?php endif; ?>
-        <?php if ($vaastu) : ?>
-          <span class="rr-education-platform-label">Vaastu learning resources</span>
-        <?php endif; ?>
+        <h2 id="rr-education-vaastu-title">Why Study Vaastu Shastra?</h2>
+        <p>Vaastu Shastra is the traditional Indian science of space. Its classical sources include the Sthapatya Veda and the Mānasāra. Its working language is the interaction of the five fundamental elements (earth, water, fire, air and space) with the eight directions. New to the subject? Begin with <a href="<?php echo esc_url(home_url('/about-us/about-vaastu/')); ?>">About Vaastu</a>.</p>
+        <p>Human beings are an integral part of the surrounding universe and do not exist in isolation from it. According to Vaastu Shastra, the organisation of the spaces in which we live and work is closely connected with our well-being, inner harmony, family relationships and professional life.</p>
+        <p>Studying Vaastu helps us understand these relationships and learn how to harmonise ourselves with our surroundings, creating conditions for positive changes in our lives.</p>
+        <p>The practical applications of this knowledge include:</p>
+        <ul class="rr-education-checklist">
+          <li>Harmonising residential spaces and creating a favourable environment for the entire family.</li>
+          <li>Understanding the relationship between spatial organisation, well-being, personal relationships and quality of life.</li>
+          <li>Identifying and correcting Vaastu defects in existing buildings.</li>
+          <li>Selecting land, houses, apartments and commercial properties.</li>
+          <li>Planning residential, corporate, commercial and industrial developments.</li>
+          <li>Creating spatial conditions that support operational efficiency, business growth and prosperity.</li>
+        </ul>
+        <p>Vaastu is valuable not only for architects, designers, developers and aspiring consultants. It is relevant to anyone who wishes to consciously shape their surroundings and bring positive changes into their life through spatial harmony.</p>
       </div>
     </article>
   </section>
 
-  <section class="rr-education-section rr-education-workshops-preview" aria-labelledby="rr-education-workshops-title">
-    <div class="rr-education-container rr-education-row">
+  <!-- 4. Two Independent Yet Complementary Disciplines -->
+  <section class="rr-education-section" aria-labelledby="rr-education-together-title">
+    <div class="rr-education-container rr-education-row rr-education-row--article">
       <div class="rr-education-row__intro">
-        <p class="rr-education-eyebrow">Workshops &amp; Seminars</p>
-        <h2 id="rr-education-workshops-title"><?php echo esc_html($workshops ? get_the_title($workshops) : $workshops_title); ?></h2>
-        <p><?php echo esc_html($workshops && get_the_excerpt($workshops) ? get_the_excerpt($workshops) : $workshops_description); ?></p>
-        <?php if ($workshops) : ?>
-          <div class="rr-education-actions rr-education-actions--overview-workshops">
-            <a class="rr-education-button" href="<?php echo esc_url(get_permalink($workshops) . '#request'); ?>">Request a workshop or course</a>
-            <a class="rr-education-text-link" href="<?php echo esc_url(get_permalink($workshops)); ?>">See all sessions</a>
-          </div>
-        <?php endif; ?>
+        <p class="rr-education-eyebrow">Together</p>
+        <h2 id="rr-education-together-title">Two Independent Yet Complementary Disciplines</h2>
+        <svg class="rr-education-venn" viewBox="34 36 316 228" role="img" aria-labelledby="rr-education-venn-title">
+          <title id="rr-education-venn-title">Jyotish (time) and Vaastu (space) are two independent disciplines that meet in Astro-Vaastu</title>
+          <defs><clipPath id="rr-education-venn-clip"><circle cx="140" cy="150" r="104"></circle></clipPath></defs>
+          <rect class="rr-education-venn__lens" x="124" y="38" width="224" height="224" clip-path="url(#rr-education-venn-clip)"></rect>
+          <circle class="rr-education-venn__line" cx="140" cy="150" r="104"></circle>
+          <rect class="rr-education-venn__line" x="124" y="38" width="224" height="224"></rect>
+          <g text-anchor="middle">
+            <text x="80" y="147">Jyotish</text><text class="is-sub" x="80" y="168">Time</text>
+            <text x="184" y="155">Astro-Vaastu</text>
+            <text x="296" y="147">Vaastu</text><text class="is-sub" x="296" y="168">Space</text>
+          </g>
+        </svg>
       </div>
-      <div class="rr-education-row__content">
-        <?php if ($workshop_preview_entries) : ?>
-          <?php foreach ($workshop_preview_entries as $preview_entry) :
-              $preview_date = ravirao_education_meta_value($preview_entry->ID, '_education_item_date', '');
-              $preview_date = ravirao_education_format_date($preview_date);
-              $preview_format = ravirao_education_meta_value($preview_entry->ID, '_education_item_format', '');
-          ?>
-            <article class="rr-education-list-row rr-education-list-row--session-preview">
-              <?php if ($preview_date) : ?><h3><?php echo esc_html($preview_date); ?></h3><?php endif; ?>
-              <p><a href="<?php echo esc_url(get_permalink($preview_entry)); ?>"><?php echo esc_html(get_the_title($preview_entry)); ?></a></p>
-              <?php if ($preview_format) : ?><span><?php echo esc_html($preview_format); ?></span><?php endif; ?>
-            </article>
-          <?php endforeach; ?>
-        <?php else : ?>
-          <p>No upcoming workshops or seminars are listed at this time. Please check back for future sessions.</p>
-        <?php endif; ?>
+      <div class="rr-education-row__content rr-education-prose">
+        <p class="rr-education-prose__lead">Jyotish and Vaastu Shastra have their own classical sources, principles and methods of practical application. Each discipline can be studied independently, according to individual interests and objectives.</p>
+        <p>In my consulting practice, I bring these two disciplines together through the methodology of Astro-Vaastu. Jyotish reveals the principles of time and individual destiny, while Vaastu reveals the principles governing the spaces in which the events of our lives unfold.</p>
+        <p>Studying both disciplines gives a more complete understanding of the human being as an integral part of the universe. It reveals the relationship between human life, space and time, and opens wider possibilities for applying this knowledge in practice.</p>
       </div>
     </div>
   </section>
 
-  <section class="rr-education-section rr-education-section--sand">
-    <div class="rr-education-container rr-education-row">
-      <div class="rr-education-row__intro"><p class="rr-education-eyebrow">Access</p><h2><?php echo esc_html($where_title); ?></h2></div>
-      <div class="rr-education-row__content rr-education-two-column">
-        <div><h3><?php echo esc_html($where_left_title); ?></h3><p><?php echo esc_html($where_left_text); ?></p></div>
-        <div><h3><?php echo esc_html($where_right_title); ?></h3><p><?php echo esc_html($where_right_text); ?></p></div>
+  <!-- 5. Who This Is For -->
+  <section class="rr-education-section rr-education-section--sand" aria-labelledby="rr-education-who-title">
+    <div class="rr-education-container rr-education-row rr-education-row--article">
+      <div class="rr-education-row__intro">
+        <p class="rr-education-eyebrow">Audience</p>
+        <h2 id="rr-education-who-title">Who This Is For</h2>
+        <p>My aim is to make the knowledge of the classical Shastras accessible to people with different personal, spiritual and professional aspirations.</p>
+      </div>
+      <div class="rr-education-row__content">
+        <ul class="rr-education-audience">
+          <li><strong class="rr-education-audience__who">Individuals seeking personal growth</strong><span class="screen-reader-text"> — </span><span class="rr-education-audience__what">Those who wish to better understand themselves, their families, their life circumstances and ways to bring greater harmony into their lives.</span></li>
+          <li><strong class="rr-education-audience__who">Individuals seeking spiritual growth</strong><span class="screen-reader-text"> — </span><span class="rr-education-audience__what">Those who wish to deepen their understanding of Sanatana Dharma, discover their purpose and live in harmony with the Divine and the universal order.</span></li>
+          <li><strong class="rr-education-audience__who">Aspiring professionals</strong><span class="screen-reader-text"> — </span><span class="rr-education-audience__what">Those who wish to pursue a career as a Vedic astrologer or Vaastu consultant.</span></li>
+          <li><strong class="rr-education-audience__who">Practising consultants</strong><span class="screen-reader-text"> — </span><span class="rr-education-audience__what">Those seeking to deepen their knowledge, master specialised methods and develop their professional expertise.</span></li>
+          <li><strong class="rr-education-audience__who">Architects, designers and developers</strong><span class="screen-reader-text"> — </span><span class="rr-education-audience__what">Those who wish to integrate the principles of Vaastu Shastra into their professional practice.</span></li>
+          <li><strong class="rr-education-audience__who">Entrepreneurs, business leaders and business owners</strong><span class="screen-reader-text"> — </span><span class="rr-education-audience__what">Those seeking to apply the knowledge of Jyotish and Vaastu to business development, workplace organisation and strategic planning.</span></li>
+        </ul>
       </div>
     </div>
   </section>
 
-  <section class="rr-education-section">
-    <div class="rr-education-container rr-education-row">
-      <div class="rr-education-row__intro"><p class="rr-education-eyebrow">About the teacher</p><h2><?php echo esc_html($teacher_title); ?></h2></div>
-      <div class="rr-education-row__content">
-        <p><?php echo esc_html($teacher_text); ?></p>
-        <a class="rr-education-text-link" href="<?php echo esc_url($teacher_link_url); ?>"><?php echo esc_html($teacher_link_label); ?> <span aria-hidden="true">→</span></a>
+  <!-- 6. Choose Your Path of Study -->
+  <section class="rr-education-section rr-education-paths" id="paths" aria-labelledby="rr-education-paths-title">
+    <div class="rr-education-container">
+      <div class="rr-education-section-heading">
+        <p class="rr-education-eyebrow">Pathways</p>
+        <h2 id="rr-education-paths-title">Choose Your Path of Study</h2>
+        <p>The programmes are rooted in the knowledge of the classical Shastras and in my own practical experience. You may study either discipline independently or explore both.</p>
       </div>
+      <div class="rr-education-path-grid">
+        <article class="rr-education-path">
+          <h3>Jyotish Courses</h3>
+          <p>A structured study of Vedic astrology, from fundamental principles and birth chart interpretation to predictive astrology and specialised methods.</p>
+          <a class="rr-education-button rr-education-button--light" href="<?php echo esc_url(home_url('/education/jyotish-courses/')); ?>" data-cta="edu_jyotish">Explore Jyotish Courses <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="rr-education-path">
+          <h3>Vaastu Courses</h3>
+          <p>Study the classical principles of Vaastu Shastra and their practical application in residential, commercial, corporate and industrial spaces.</p>
+          <a class="rr-education-button rr-education-button--light" href="<?php echo esc_url(home_url('/education/vaastu-courses/')); ?>" data-cta="edu_vaastu">Explore Vaastu Courses <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="rr-education-path">
+          <h3>Workshops &amp; Seminars</h3>
+          <p>Focused educational programmes for deepening your understanding of Jyotish and Vaastu, exploring specialised subjects and developing practical skills.</p>
+          <a class="rr-education-button rr-education-button--light" href="<?php echo esc_url(home_url('/education/workshops-seminars/')); ?>" data-cta="edu_workshops">Explore Workshops &amp; Seminars <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+      <p class="rr-education-closing"><a class="rr-education-text-link" href="<?php echo esc_url(home_url('/about-us/about-dr-ravi-rao/')); ?>">About Dr. Ravi Rao <span aria-hidden="true">→</span></a></p>
     </div>
   </section>
-</main>
+
+</div>
 <?php get_footer(); ?>

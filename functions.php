@@ -134,6 +134,9 @@ add_action('wp_enqueue_scripts', function () {
         wp_enqueue_script('leadconnector-form-embed');
     } elseif (is_page_template('templates/education.php') || is_singular('education')) {
         ravirao_theme_style('ravirao-theme-education', '/assets/css/education.css', ['ravirao-theme-base']);
+        if (is_page_template('templates/education.php')) {
+            ravirao_theme_style('ravirao-theme-education-hub', '/assets/css/education-hub.css', ['ravirao-theme-education']);
+        }
         if (is_singular('education') && get_post_field('post_name', get_queried_object_id()) === 'jyotish-courses') {
             wp_enqueue_style(
                 'ravirao-theme-jyotisha-fonts',

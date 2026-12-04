@@ -93,7 +93,7 @@ $homepage_upcoming_events = get_posts([
         <div aria-hidden="true" class="hero-overlay-layer"></div>
         <div class="wrap hero-grid">
             <div class="hero-copy">
-                <div class="eyebrow">DR. RAVI RAO &middot; ASTRO-VAASTU RESEARCH CENTRE</div>
+                <div class="eyebrow">DR. RAVI RAO &middot; </div>
                 <h1 class="serif">Strategic Astro-Vaastu for Enterprises, Developers and Leaders Worldwide</h1>
                 <p class="hero-intro">For over 35 years, Dr. Ravi Rao has advised industrial groups, developers and
                     business families on site, layout and timing &mdash; combining Vaastu Shastra, India&rsquo;s
@@ -138,11 +138,11 @@ $homepage_upcoming_events = get_posts([
                 <h2 class="serif">A legacy of wisdom, vision &amp; Astro-Vaastu excellence</h2>
                 <p class="lead">For more than 35 years, Dr. Ravi Rao has advised corporate leaders, industrialists,
                     entrepreneurs and private clients in Astro-Vaastu, Vedic astrology and strategic consulting.</p>
-                <p class="lead">He is the founder of Astro-Vaastu Research Centre and an author and teacher of Vaastu
+                <p class="lead">He is the founder of  and an author and teacher of Vaastu
                     Shastra and Jyotisha.</p>
                 <div class="facts">
                     <div><b>35+</b><span>years of practice</span></div>
-                    <div><b>Founder</b><span>Astro-Vaastu Research Centre</span></div>
+                    <div><b>Founder</b><span></span></div>
                     <div><b>Author</b><span>Vaastu Shastra &amp; Jyotisha</span></div>
                 </div>
                 <div class="about-links"><a class="text-link"
@@ -548,7 +548,7 @@ $homepage_upcoming_events = get_posts([
                     <p class="eyebrow">08 / Research &amp; Teaching</p>
                     <h2 class="serif" id="research-title">A practice that also trains the next generation</h2>
                 </div>
-                <p class="research__lead">Through Astro-Vaastu Research Centre, Dr. Rao teaches the methodology behind his consultations to students, architects and designers worldwide.</p>
+                <p class="research__lead">Through , Dr. Rao teaches the methodology behind his consultations to students, architects and designers worldwide.</p>
             </header>
             <div class="research-grid">
                 <article class="research-card research-card--featured">
