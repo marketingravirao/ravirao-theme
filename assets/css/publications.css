@@ -212,7 +212,7 @@
   text-decoration-thickness: 2px;
 }
 .rr-pub-page .rr-pub-related {
-  margin: 1.75rem 0 0;
+  margin: 1.75rem 0 0 !important;
 }
 .rr-pub-page .rr-pub-related--list {
   padding: 0;
