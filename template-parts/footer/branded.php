@@ -266,7 +266,7 @@ $rr_privacy_policy_url = get_privacy_policy_url();
     </div>
 
     <div class="rr-site-footer__bottom">
-      <span>&copy; <?php echo esc_html(date_i18n('Y')); ?> Dr. Ravi Rao &middot; Astro-Vaastu Research Centre</span>
+      <span>&copy; <?php echo esc_html(date_i18n('Y')); ?> Dr. Ravi Rao</span>
       <div class="rr-site-footer__legal">
         <?php if ($rr_privacy_policy_url) : ?>
           <a href="<?php echo esc_url($rr_privacy_policy_url); ?>">Privacy Policy</a>
