@@ -478,7 +478,8 @@ $homepage_upcoming_events = get_posts([
                 </ul>
             </div>
         </div>
-        <div class="recognition-press" id="media">
+    </section>
+    <section class="recognition-press" id="media">
         <div class="wrap">
             <div class="media-feature-layout">
                 <div class="media-collage" aria-label="Dr. Ravi Rao in the press">
@@ -517,7 +518,6 @@ $homepage_upcoming_events = get_posts([
             'compact' => true,
             'caption' => 'India’s industrial growth and Vaastu · Dr Ravi Rao - Vaastu Consultant, 2024.',
         ]); ?>
-        </div>
     </section>
     <section class="section research" id="research" aria-labelledby="research-title">
         <div class="wrap research__wrap">
