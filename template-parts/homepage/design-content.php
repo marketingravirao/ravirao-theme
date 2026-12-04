@@ -648,6 +648,18 @@ $homepage_upcoming_events = get_posts([
         </div>
     </section>
 
+    <section class="section travel" id="travel-calendar" aria-labelledby="travel-calendar-title">
+        <div class="wrap">
+            <div class="section-heading">
+                <div>
+                    <div class="eyebrow">10 / Travel Calendar</div>
+                    <h2 class="serif" id="travel-calendar-title">Travel Calendar</h2>
+                </div>
+            </div>
+            <?php get_template_part('template-parts/travel-calendar', null, ['anchor' => 'travel-calendar']); ?>
+        </div>
+    </section>
+
     <a class="wa-float"
         href="https://wa.me/919099608886?text=Hello%20Dr.%20Ravi%20Rao%2C%20I%20would%20like%20to%20request%20a%20consultation."
         target="_blank" rel="noopener noreferrer" aria-label="Message Dr. Ravi Rao's office on WhatsApp"
