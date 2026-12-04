@@ -68,7 +68,7 @@ $publication_schema = [
 
 get_header();
 ?>
-<div class="rr-pub-page">
+<div class="rr-pub-page rr-about-dr-page">
   <section class="ab-hero" id="top" aria-labelledby="rr-pub-title">
     <figure class="ab-hero-bg">
       <img src="<?php echo esc_url(get_theme_file_uri('/assets/images/homepage-design/books-author.jpg')); ?>" alt="Dr. Ravi Rao with his books A Nation's Prophecy and Sports Astrology" width="1280" height="853" fetchpriority="high">

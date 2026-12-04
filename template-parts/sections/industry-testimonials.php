@@ -126,7 +126,7 @@ if ($section_args['variant'] === 'homepage-design') :
     <section class="section testi" id="testimonials" aria-labelledby="testimonials-heading">
       <div class="wrap section-heading">
         <div>
-          <div class="eyebrow">04 / Clients &amp; architects</div>
+          <div class="eyebrow">06 / Clients &amp; architects</div>
           <h2 class="serif" id="testimonials-heading">Clients &amp; architects on working with Dr. Rao</h2>
         </div>
       </div>

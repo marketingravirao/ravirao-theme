@@ -112,11 +112,35 @@ $homepage_upcoming_events = get_posts([
             </div>
         </div>
     </section>
+    <section class="section about" id="about">
+        <div class="wrap about-grid">
+            <div class="about-visual"><img alt="Dr. Ravi Rao, Astro-Vaastu expert and Vedic astrologer" width="1000"
+                    height="1000" loading="lazy"
+                    src="<?php echo esc_url($homepage_design_assets . '/ravi-rao-portrait-2.jpg'); ?>" /><span
+                    class="portrait-name">Dr. Ravi Rao</span></div>
+            <div>
+                <div class="eyebrow">01 / DR. RAVI RAO</div>
+                <h2 class="serif">A legacy of wisdom, vision &amp; Astro-Vaastu excellence</h2>
+                <p class="lead">For more than 35 years, Dr. Ravi Rao has advised corporate leaders, industrialists,
+                    entrepreneurs and private clients in Astro-Vaastu, Vedic astrology and strategic consulting.</p>
+                <p class="lead">He is the founder of Astro-Vaastu Research Centre and an author and teacher of Vaastu
+                    Shastra and Jyotisha.</p>
+                <div class="facts">
+                    <div><b>35+</b><span>years of practice</span></div>
+                    <div><b>Founder</b><span>Astro-Vaastu Research Centre</span></div>
+                    <div><b>Author</b><span>Vaastu Shastra &amp; Jyotisha</span></div>
+                </div>
+                <div class="about-links"><a class="text-link"
+                        href="<?php echo esc_url(home_url('/about-us/about-dr-ravi-rao')); ?>" data-cta="about_profile">Read
+                        About Dr. Ravi Rao →</a></div>
+            </div>
+        </div>
+    </section>
     <section class="section" id="services">
         <div class="wrap">
             <div class="section-heading">
                 <div>
-                    <div class="eyebrow">01 / Advisory</div>
+                    <div class="eyebrow">02 / Advisory</div>
                     <h2 class="serif">Advisory for every scale of decision</h2>
                 </div>
                 <p class="lead">From an executive office to an industrial campus or a township master plan, each
@@ -194,7 +218,7 @@ $homepage_upcoming_events = get_posts([
     <section class="section method">
         <div class="wrap method-grid">
             <div>
-                <div class="eyebrow">02 / Method</div>
+                <div class="eyebrow">03 / Method</div>
                 <h2 class="serif">Space and timing, in one advisory process</h2>
                 <p class="lead">Vaastu Shastra addresses where and how a space is planned. Jyotisha (Vedic astrology)
                     addresses when key steps are taken. Dr. Rao brings both into one practical set of recommendations.</p>
@@ -235,6 +259,93 @@ $homepage_upcoming_events = get_posts([
                     class="mi-tag">Reviewing plans with a client</span></div>
         </div>
     </section>
+    <section class="section philosophy" id="philosophy">
+        <div class="wrap philosophy-grid">
+            <div>
+                <div class="eyebrow">04 / Philosophy</div>
+                <h2 class="serif">The timeless wisdom of Vaastu Shastra</h2>
+                <p class="lead">Vaastu Shastra considers the relationship between the built environment, natural
+                    elements and the organization of space. Its traditional principles offer a framework for planning
+                    spaces with greater awareness and harmony.</p>
+                <div class="elements">
+                    <div class="element el-fire">
+                        <svg class="el-ic" viewBox="0 0 64 64" aria-hidden="true">
+                            <g class="f-out"><path d="M32 5c2 9 13 14 13 30a13 13 0 0 1-26 0c0-7 4-11 7-16 1 4 3 6 5 7 1-7 0-14 1-21z" /></g>
+                            <g class="f-in"><path class="fl" d="M32 33c2 4 6 6 6 11a6 6 0 0 1-12 0c0-3 2-5 3-8 1 2 2 3 3 3z" /></g>
+                            <circle class="sp sp1" cx="19" cy="22" r="1.7" /><circle class="sp sp2" cx="47" cy="26" r="1.5" /><circle class="sp sp3" cx="40" cy="12" r="1.3" />
+                        </svg>
+                        <b>Fire</b><small>Agni · SE</small>
+                    </div>
+                    <div class="element el-air">
+                        <svg class="el-ic" viewBox="0 0 64 64" aria-hidden="true">
+                            <g class="a-base"><path pathLength="100" d="M6 22h30a6 6 0 1 0-6-6" /><path pathLength="100" d="M6 34h40a7 7 0 1 1-7 7" /><path pathLength="100" d="M6 46h20a5 5 0 1 1-5 5" /></g>
+                            <path class="a-fl a1" pathLength="100" d="M6 22h30a6 6 0 1 0-6-6" /><path class="a-fl a2" pathLength="100" d="M6 34h40a7 7 0 1 1-7 7" /><path class="a-fl a3" pathLength="100" d="M6 46h20a5 5 0 1 1-5 5" />
+                        </svg>
+                        <b>Air</b><small>Vayu · NW</small>
+                    </div>
+                    <div class="element el-earth">
+                        <svg class="el-ic" viewBox="0 0 64 64" aria-hidden="true">
+                            <rect class="e-base" x="11" y="11" width="42" height="42" rx="3" /><rect class="e-trace" pathLength="100" x="11" y="11" width="42" height="42" rx="3" />
+                            <path d="M11 43l11-12 8 8 9-14 14 18" /><circle class="e-sun" cx="44" cy="22" r="3.4" />
+                        </svg>
+                        <b>Earth</b><small>Prithvi · SW</small>
+                    </div>
+                    <div class="element el-water">
+                        <svg class="el-ic" viewBox="0 0 64 64" aria-hidden="true">
+                            <defs><clipPath id="el-wclip"><circle cx="32" cy="32" r="20" /></clipPath></defs>
+                            <circle cx="32" cy="32" r="21" /><circle class="w-ring" cx="32" cy="32" r="21" />
+                            <g clip-path="url(#el-wclip)"><path class="wv wv1" d="M-32 33q8-7 16 0t16 0t16 0t16 0t16 0t16 0t16 0t16 0" /><path class="wv wv2" d="M-32 42q8-7 16 0t16 0t16 0t16 0t16 0t16 0t16 0t16 0" /></g>
+                        </svg>
+                        <b>Water</b><small>Jala · NE</small>
+                    </div>
+                    <div class="element el-space">
+                        <svg class="el-ic" viewBox="0 0 64 64" aria-hidden="true">
+                            <circle class="sp-r" cx="32" cy="32" r="22" /><circle class="sp-r" cx="32" cy="32" r="14" /><circle class="s-ping" cx="32" cy="32" r="8" />
+                            <g class="orb orb1"><circle cx="32" cy="10" r="2.8" /></g><g class="orb orb2"><circle cx="32" cy="18" r="2.2" /></g>
+                            <path class="star" d="M32 24l2.6 5.4L40 32l-5.4 2.6L32 40l-2.6-5.4L24 32l5.4-2.6z" />
+                        </svg>
+                        <b>Space</b><small>Akasha · Centre</small>
+                    </div>
+                </div>
+                <p class="elements-note">Each of the five elements is traditionally linked to a direction of the
+                    compass — the logic behind every plan reviewed in a consultation.</p>
+                <a class="text-link" href="<?php echo esc_url(home_url('/about-vaastu-alina/')); ?>"
+                    data-cta="philosophy_vaastu">Explore About Vaastu →</a>
+            </div>
+            <div class="vp-art" role="img" aria-label="Animated Vaastu compass over a home floor plan">
+                <div class="ring" role="img" aria-label="Animated Vaastu compass over a floor plan">
+                    <div class="ring__disk"></div>
+                    <div class="ring__photo"></div>
+                    <svg viewBox="0 0 500 500" aria-hidden="true">
+                        <g class="rt" fill="none" stroke="#fff">
+                            <circle cx="250" cy="250" r="244" stroke-opacity=".6" />
+                            <circle cx="250" cy="250" r="224" stroke-opacity=".3" />
+                            <path d="M250 6v40M250 454v40M6 250h40M454 250h40M78 78l28 28M394 394l28 28M422 78l-28 28M106 394l-28 28" stroke-opacity=".6" />
+                            <path d="M250 68v-38M319 82l15-35M379 121l27-27M418 180l35-14M432 250h38M418 320l35 14M379 379l27 27M320 418l14 35M250 432v38M180 418l-14 35M121 379l-27 27M82 320l-35 14M68 250H30M82 180l-35-14M121 121 94 94M180 82l-14-35" stroke-opacity=".4" />
+                        </g>
+                        <circle class="rc" cx="250" cy="250" r="212" fill="none" stroke="#fff" stroke-opacity=".5" stroke-dasharray="2 9" />
+                        <circle class="pg" cx="250" cy="250" r="180" fill="none" stroke="#fff" stroke-width="1.5" />
+                        <g font-family="DM Sans,Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle" dominant-baseline="middle">
+                            <text class="lbn" x="250" y="47" fill="#ff8a78">N</text>
+                            <text class="lb" x="393" y="107" fill="#fff">NE</text>
+                            <text class="lb" x="453" y="250" fill="#fff">E</text>
+                            <text class="lb" x="393" y="393" fill="#fff">SE</text>
+                            <text class="lb" x="250" y="453" fill="#fff">S</text>
+                            <text class="lb" x="107" y="393" fill="#fff">SW</text>
+                            <text class="lb" x="47" y="250" fill="#fff">W</text>
+                            <text class="lb" x="107" y="107" fill="#fff">NW</text>
+                        </g>
+                        <g class="nd">
+                            <path d="M250 250V100l8 150-8 12-8-12z" fill="#e45b47" />
+                            <path d="M250 400l8-150-8-12-8 12z" fill="#fff" fill-opacity=".85" />
+                        </g>
+                        <g><circle cx="250" cy="250" r="7" fill="#fff" /><circle cx="250" cy="250" r="3" fill="#e45b47" /></g>
+                    </svg>
+                </div>
+                <span class="vp-tag">PLAN · COMPASS · ELEMENTS</span>
+            </div>
+        </div>
+    </section>
     <section class="red-statement">
         <div class="wrap red-statement-inner">
             <h2>Every project deserves a thoughtful beginning</h2>
@@ -253,7 +364,7 @@ $homepage_upcoming_events = get_posts([
             <div class="wrap">
                 <div class="section-heading home-gallery__heading">
                     <div>
-                        <div class="eyebrow">03 / Selected engagements</div>
+                        <div class="eyebrow">05 / Selected engagements</div>
                         <h2 class="serif" id="selected-engagements-title">Selected engagements</h2>
                     </div>
                     <p class="lead">Selected projects, gatherings and milestones from Dr. Ravi Rao’s work.</p>
@@ -288,38 +399,13 @@ $homepage_upcoming_events = get_posts([
         <?php wp_reset_postdata(); ?>
     <?php endif; ?>
 
-    <section class="section about" id="about">
-        <div class="wrap about-grid">
-            <div class="about-visual"><img alt="Dr. Ravi Rao, Astro-Vaastu expert and Vedic astrologer" width="1000"
-                    height="1000" loading="lazy"
-                    src="<?php echo esc_url($homepage_design_assets . '/ravi-rao-portrait-2.jpg'); ?>" /><span
-                    class="portrait-name">Dr. Ravi Rao</span></div>
-            <div>
-                <div class="eyebrow">03 / DR. RAVI RAO</div>
-                <h2 class="serif">A legacy of wisdom, vision &amp; Astro-Vaastu excellence</h2>
-                <p class="lead">For more than 35 years, Dr. Ravi Rao has advised corporate leaders, industrialists,
-                    entrepreneurs and private clients in Astro-Vaastu, Vedic astrology and strategic consulting.</p>
-                <p class="lead">He is the founder of Astro-Vaastu Research Centre and an author and teacher of Vaastu
-                    Shastra and Jyotisha.</p>
-                <div class="facts">
-                    <div><b>35+</b><span>years of practice</span></div>
-                    <div><b>Founder</b><span>Astro-Vaastu Research Centre</span></div>
-                    <div><b>Author</b><span>Vaastu Shastra &amp; Jyotisha</span></div>
-                </div>
-                <div class="about-links"><a class="text-link"
-                        href="<?php echo esc_url(home_url('/about-us/about-dr-ravi-rao')); ?>" data-cta="about_profile">Read
-                        About Dr. Ravi Rao →</a></div>
-            </div>
-        </div>
-    </section>
-
     <?php get_template_part('template-parts/sections/industry-testimonials', null, ['variant' => 'homepage-design']); ?>
 
     <section class="section books" id="recognition">
         <div class="wrap">
             <div class="section-heading">
                 <div>
-                    <div class="eyebrow">06 / Recognition</div>
+                    <div class="eyebrow">07 / Recognition</div>
                     <h2 class="serif">Author, researcher and a voice in the press</h2>
                 </div>
                 <p class="lead">Three books on Vaastu Shastra, mundane and sports astrology, and features in leading
@@ -437,7 +523,7 @@ $homepage_upcoming_events = get_posts([
         <div class="wrap research__wrap">
             <header class="research__heading">
                 <div class="research__heading-copy">
-                    <p class="eyebrow">07 / Research &amp; Teaching</p>
+                    <p class="eyebrow">08 / Research &amp; Teaching</p>
                     <h2 class="serif" id="research-title">A practice that also trains the next generation</h2>
                 </div>
                 <p class="research__lead">Through Astro-Vaastu Research Centre, Dr. Rao teaches the methodology behind his consultations to students, architects and designers worldwide.</p>
@@ -466,7 +552,7 @@ $homepage_upcoming_events = get_posts([
         <div class="wrap">
             <div class="section-heading">
                 <div>
-                    <div class="eyebrow">08 / Journal</div>
+                    <div class="eyebrow">09 / Journal</div>
                     <h2 class="serif" id="journal-title">Latest articles &amp; upcoming events</h2>
                 </div>
             </div>
