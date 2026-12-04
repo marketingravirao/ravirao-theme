@@ -1,0 +1,560 @@
+/* ==========================================================================
+   Publications & Press: /about-us/page-publications/
+   Load after about-page.css, about-subpages.css and shared-typography.css.
+   Only new rules, all scoped to .rr-pub-page and prefixed rr-pub-*.
+   Layout, section colours, container, eyebrow and H2 come from the theme
+   (ab-hero, ab-explore, ab-sec be / nv, ab-wrap, ab-grid, ab-tx, eyebrow, serif).
+   The values after each var() are fallbacks for a missing variable only.
+   ========================================================================== */
+
+/* Visually hidden text (WP convention; repeated here in case the theme does not ship it) */
+.rr-pub-page .screen-reader-text {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* --- Placeholders from the Copy doc: [confirm], [scan] … stay visible until filled --- */
+.rr-pub-page .rr-pub-todo {
+  display: inline;
+  padding: 0 .3em;
+  border-radius: 2px;
+  background: color-mix(in srgb, var(--rr-coral, #e94e3c) 16%, transparent);
+  color: inherit;
+  font-size: .875em;
+  font-weight: 500;
+}
+.rr-pub-page .rr-pub-todo--block {
+  display: block;
+  width: fit-content;
+  margin: .625rem 0 0;
+}
+
+/* --- 1. Breadcrumbs in the top section (About pages print none; markup follows the Journal / Industrial crumbs) --- */
+.rr-pub-page .rr-pub-crumbs {
+  margin: 0 0 1.25rem;
+  font-size: .8125rem;
+  line-height: 1.5;
+  letter-spacing: .02em;
+  color: rgba(255, 255, 255, .72);
+}
+.rr-pub-page .rr-pub-crumbs a {
+  color: inherit;
+  text-decoration: none;
+}
+.rr-pub-page .rr-pub-crumbs a:hover {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+.rr-pub-page .rr-pub-crumbs span[aria-hidden] {
+  margin: 0 .35em;
+  opacity: .6;
+}
+.rr-pub-page .rr-pub-crumbs [aria-current] {
+  color: #fff;
+}
+
+/* --- 3. Book sections: text column + cover, inside the theme's ab-grid --- */
+.rr-pub-page .ab-grid.rr-pub-book {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  grid-template-areas: none;
+  grid-auto-flow: row;
+  direction: ltr;
+  gap: clamp(2.5rem, 6vw, 6rem);
+  align-items: start;
+}
+.rr-pub-page .rev .ab-grid.rr-pub-book {
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+}
+.rr-pub-page .rev .rr-pub-book > .rr-pub-cover {
+  order: -1;
+}
+.rr-pub-page .rr-pub-book__tx > h2 {
+  margin-bottom: .75rem;
+}
+
+.rr-pub-page .rr-pub-sub {
+  margin: 0 0 1.5rem;
+  font-family: var(--font-serif, Georgia, "Times New Roman", serif);
+  font-size: clamp(1.125rem, 1.4vw, 1.3125rem);
+  font-style: italic;
+  line-height: 1.4;
+}
+.rr-pub-page .rr-pub-lead {
+  margin: 0 0 1.25rem;
+  font-size: 1.125rem;
+  line-height: 1.6;
+  color: inherit;
+}
+.rr-pub-page .be .rr-pub-lead,
+.rr-pub-page .be .rr-pub-sub {
+  color: var(--rr-navy, #0f1b36);
+}
+
+/* Quote (book 1) */
+.rr-pub-page .rr-pub-quote {
+  margin: 1.75rem 0;
+  padding: .25rem 0 .25rem 1.25rem;
+  border-left: 2px solid var(--rr-coral, #e94e3c);
+}
+.rr-pub-page .rr-pub-quote blockquote {
+  margin: 0;
+}
+.rr-pub-page .rr-pub-quote blockquote p {
+  margin: 0;
+  font-family: var(--font-serif, Georgia, "Times New Roman", serif);
+  font-size: 1.25rem;
+  font-style: italic;
+  line-height: 1.45;
+}
+.rr-pub-page .be .rr-pub-quote blockquote p {
+  color: var(--rr-navy, #0f1b36);
+}
+.rr-pub-page .rr-pub-quote figcaption {
+  margin-top: .5rem;
+  font-size: .8125rem;
+  line-height: 1.5;
+  color: var(--rr-muted, #6b6f7b);
+}
+
+.rr-pub-page .rr-pub-who {
+  margin-top: 1.25rem;
+}
+.rr-pub-page .rr-pub-who strong {
+  font-weight: 600;
+}
+
+/* Details: hairline list, label | value */
+.rr-pub-page .rr-pub-details {
+  margin: 1.75rem 0 0;
+  padding: 0;
+  border-top: 1px solid var(--rr-line, rgba(15, 27, 54, .14));
+}
+.rr-pub-page .rr-pub-details > div {
+  display: grid;
+  grid-template-columns: 8.5rem minmax(0, 1fr);
+  gap: 1rem;
+  padding: .7rem 0;
+  border-bottom: 1px solid var(--rr-line, rgba(15, 27, 54, .14));
+}
+.rr-pub-page .rr-pub-details dt {
+  margin: 0;
+  padding-top: .15em;
+  font-size: .75rem;
+  font-weight: 600;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--rr-muted, #6b6f7b);
+}
+.rr-pub-page .rr-pub-details dd {
+  margin: 0;
+  font-size: .9375rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+/* Buttons: primary in the theme CTA style (coral), secondary outlined */
+.rr-pub-page .rr-pub-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin-top: 2rem;
+}
+.rr-pub-page .rr-pub-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .45em;
+  min-height: 2.875rem;
+  padding: .75rem 1.375rem;
+  border: 1px solid var(--rr-coral, #e94e3c);
+  border-radius: 2px;
+  background: var(--rr-coral, #e94e3c);
+  color: #fff;
+  font-size: .875rem;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: .02em;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color .2s ease, border-color .2s ease, color .2s ease;
+}
+.rr-pub-page .rr-pub-btn:hover {
+  border-color: var(--rr-navy-deep, #0a1428);
+  background: var(--rr-navy-deep, #0a1428);
+  color: #fff;
+}
+.rr-pub-page .rr-pub-btn--ghost {
+  border-color: currentColor;
+  background: transparent;
+  color: var(--rr-navy, #0f1b36);
+}
+.rr-pub-page .rr-pub-btn--ghost:hover {
+  border-color: var(--rr-navy, #0f1b36);
+  background: var(--rr-navy, #0f1b36);
+  color: #fff;
+}
+/* An international link without href (store not confirmed yet) is not clickable */
+.rr-pub-page a.rr-pub-btn:not([href]) {
+  cursor: default;
+  opacity: .55;
+}
+.rr-pub-page a.rr-pub-btn:not([href]):hover {
+  border-color: currentColor;
+  background: transparent;
+  color: inherit;
+}
+
+/* Text links (homepage text-link look: text colour, coral underline) */
+.rr-pub-page .rr-pub-link {
+  color: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--rr-coral, #e94e3c);
+  text-decoration-thickness: 1px;
+  text-underline-offset: .35em;
+  transition: text-decoration-thickness .2s ease;
+}
+.rr-pub-page .rr-pub-link:hover {
+  text-decoration-thickness: 2px;
+}
+.rr-pub-page .rr-pub-related {
+  margin: 1.75rem 0 0;
+}
+.rr-pub-page .rr-pub-related--list {
+  padding: 0;
+  list-style: none;
+}
+.rr-pub-page .rr-pub-related--list li {
+  margin: 0 0 .625rem;
+  line-height: 1.6;
+}
+
+/* Cover: natural proportions, soft shadow on one side */
+.rr-pub-page .rr-pub-cover {
+  justify-self: center;
+  width: 100%;
+  max-width: 22rem;
+  margin: 0;
+}
+.rr-pub-page .rr-pub-cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  aspect-ratio: auto;
+  object-fit: contain;
+  border: 0;
+  border-radius: 0;
+  box-shadow: 1.25rem 1.5rem 2.5rem -1rem rgba(10, 20, 40, .45);
+}
+.rr-pub-page .nv .rr-pub-cover img {
+  box-shadow: 1.25rem 1.5rem 2.75rem -1rem rgba(0, 0, 0, .6);
+}
+
+/* Navy section colours for the book parts */
+.rr-pub-page .nv .rr-pub-details,
+.rr-pub-page .nv .rr-pub-details > div {
+  border-color: rgba(255, 255, 255, .18);
+}
+.rr-pub-page .nv .rr-pub-details dt,
+.rr-pub-page .nv .rr-pub-quote figcaption {
+  color: rgba(255, 255, 255, .68);
+}
+.rr-pub-page .nv .rr-pub-btn:hover {
+  border-color: #fff;
+  background: #fff;
+  color: var(--rr-navy, #0f1b36);
+}
+.rr-pub-page .nv .rr-pub-btn--ghost {
+  color: #fff;
+}
+.rr-pub-page .nv .rr-pub-btn--ghost:hover {
+  border-color: #fff;
+  background: #fff;
+  color: var(--rr-navy, #0f1b36);
+}
+
+/* --- 4. In the Press --- */
+.rr-pub-page .rr-pub-press .rr-pub-lead {
+  max-width: 44rem;
+}
+
+/* "As featured in" strip (homepage trust-strip idea; text until the logos arrive) */
+.rr-pub-page .rr-pub-outlets {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .75rem 1.75rem;
+  margin: 2.5rem 0 3rem;
+  padding: 1.25rem 0;
+  border-top: 1px solid rgba(255, 255, 255, .18);
+  border-bottom: 1px solid rgba(255, 255, 255, .18);
+}
+.rr-pub-page .rr-pub-outlets b {
+  font-size: .75rem;
+  font-weight: 600;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--rr-coral, #e94e3c);
+}
+.rr-pub-page .rr-pub-outlets ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.rr-pub-page .rr-pub-outlets li {
+  font-family: var(--font-serif, Georgia, "Times New Roman", serif);
+  font-size: 1.125rem;
+  color: rgba(255, 255, 255, .88);
+}
+
+/* Featured cards (Journal rrj-press-card look) */
+.rr-pub-page .rr-pub-press-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 2.5rem 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.rr-pub-page .rr-pub-press-grid > li {
+  display: flex;
+  margin: 0;
+}
+.rr-pub-page .rr-pub-press-card {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  width: 100%;
+  color: inherit;
+  text-decoration: none;
+}
+.rr-pub-page .rr-pub-press-card__image {
+  display: block;
+  aspect-ratio: 4 / 3;
+  margin-bottom: .5rem;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, .22);
+  background: var(--rr-navy-deep, #0a1428);
+}
+.rr-pub-page .rr-pub-press-card__image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 25%;
+  transition: transform .5s ease;
+}
+.rr-pub-page .rr-pub-press-card__title {
+  margin: .25rem 0 0;
+  font-family: var(--font-serif, Georgia, "Times New Roman", serif);
+  font-size: 1.25rem;
+  font-weight: 400;
+  line-height: 1.25;
+  color: #fff;
+}
+.rr-pub-page .rr-pub-press-card__meta {
+  font-size: .75rem;
+  font-weight: 600;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, .68);
+}
+.rr-pub-page .rr-pub-press-card__excerpt {
+  font-size: .9375rem;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, .76);
+}
+.rr-pub-page .rr-pub-press-card__more,
+.rr-pub-page .rr-pub-press-card .rr-pub-todo {
+  align-self: flex-start;
+  margin-top: auto;
+}
+.rr-pub-page .rr-pub-press-card__more {
+  padding-top: .5rem;
+  font-size: .875rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--rr-coral, #e94e3c);
+  text-decoration-thickness: 1px;
+  text-underline-offset: .35em;
+}
+.rr-pub-page a.rr-pub-press-card:hover .rr-pub-press-card__image img {
+  transform: scale(1.03);
+}
+.rr-pub-page a.rr-pub-press-card:hover .rr-pub-press-card__more {
+  text-decoration-thickness: 2px;
+}
+
+/* Archive table: rows on wide screens, stacked on phones */
+.rr-pub-page .rr-pub-archive-title {
+  margin: 4.5rem 0 1.25rem;
+  font-size: clamp(1.375rem, 2vw, 1.625rem);
+  font-weight: 400;
+  line-height: 1.3;
+  color: #fff;
+}
+.rr-pub-page .rr-pub-archive {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .9375rem;
+  line-height: 1.5;
+}
+.rr-pub-page .rr-pub-archive th {
+  padding: .75rem 1.25rem .75rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, .32);
+  font-size: .75rem;
+  font-weight: 600;
+  letter-spacing: .12em;
+  text-align: left;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, .68);
+}
+.rr-pub-page .rr-pub-archive td {
+  padding: .9rem 1.25rem .9rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, .14);
+  vertical-align: top;
+}
+.rr-pub-page .rr-pub-archive th:first-child {
+  width: 6rem;
+}
+.rr-pub-page .rr-pub-archive th:nth-child(2) {
+  width: 13rem;
+}
+.rr-pub-page .rr-pub-archive th:last-child {
+  width: 7rem;
+}
+.rr-pub-page .rr-pub-archive td:first-child {
+  font-variant-numeric: tabular-nums;
+}
+.rr-pub-page .rr-pub-archive td:nth-child(2) {
+  font-weight: 600;
+}
+
+.rr-pub-page .rr-pub-closing {
+  margin: 2.75rem 0 0;
+}
+
+/* --- Focus states --- */
+.rr-pub-page .rr-pub-crumbs a:focus-visible,
+.rr-pub-page .rr-pub-btn:focus-visible,
+.rr-pub-page .rr-pub-link:focus-visible,
+.rr-pub-page .rr-pub-press-card:focus-visible {
+  outline: 2px solid var(--rr-coral, #e94e3c);
+  outline-offset: 4px;
+}
+
+/* --- Responsive --- */
+@media (min-width: 901px) {
+  .rr-pub-page .rr-pub-cover {
+    position: sticky;
+    top: 8rem;
+  }
+}
+
+@media (max-width: 1100px) {
+  .rr-pub-page .rr-pub-press-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .rr-pub-page .ab-grid.rr-pub-book,
+  .rr-pub-page .rev .ab-grid.rr-pub-book {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.25rem;
+  }
+  .rr-pub-page .rr-pub-book > .rr-pub-cover {
+    order: -1;
+    justify-self: start;
+    max-width: 15rem;
+  }
+}
+
+@media (max-width: 680px) {
+  .rr-pub-page .rr-pub-archive,
+  .rr-pub-page .rr-pub-archive tbody,
+  .rr-pub-page .rr-pub-archive tr,
+  .rr-pub-page .rr-pub-archive td {
+    display: block;
+    width: 100%;
+  }
+  .rr-pub-page .rr-pub-archive thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .rr-pub-page .rr-pub-archive tr {
+    padding: 1rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, .18);
+  }
+  .rr-pub-page .rr-pub-archive tbody tr:first-child {
+    border-top: 1px solid rgba(255, 255, 255, .32);
+  }
+  .rr-pub-page .rr-pub-archive td {
+    display: grid;
+    grid-template-columns: 6.5rem minmax(0, 1fr);
+    gap: .75rem;
+    padding: .25rem 0;
+    border: 0;
+  }
+  .rr-pub-page .rr-pub-archive td > * {
+    justify-self: start;
+  }
+  .rr-pub-page .rr-pub-archive td::before {
+    content: attr(data-label);
+    padding-top: .2em;
+    font-size: .6875rem;
+    font-weight: 600;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, .68);
+  }
+  .rr-pub-page .rr-pub-archive__pending td {
+    display: block;
+  }
+  .rr-pub-page .rr-pub-archive__pending td::before {
+    content: none;
+  }
+}
+
+@media (max-width: 599px) {
+  .rr-pub-page .rr-pub-press-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .rr-pub-page .rr-pub-details > div {
+    grid-template-columns: 6.5rem minmax(0, 1fr);
+  }
+  .rr-pub-page .rr-pub-btn {
+    flex: 1 1 100%;
+  }
+}
+
+/* --- Reduced motion: the theme handles rr-reveal; only the hover transitions here --- */
+@media (prefers-reduced-motion: reduce) {
+  .rr-pub-page .rr-pub-btn,
+  .rr-pub-page .rr-pub-link,
+  .rr-pub-page .rr-pub-press-card__image img {
+    transition: none;
+  }
+  .rr-pub-page a.rr-pub-press-card:hover .rr-pub-press-card__image img {
+    transform: none;
+  }
+}
