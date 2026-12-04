@@ -3297,56 +3297,68 @@ html {
 }
 .hero .eyebrow {
   color: var(--rr-coral-pale);
-  margin-bottom: 18px;
-}
-.hero .eyebrow:before {
-  content: "";
-  display: inline-block;
-  width: 32px;
-  height: 2px;
-  background: var(--rr-coral);
-  vertical-align: middle;
-  margin-right: 12px;
+  margin-bottom: 22px;
+  font:
+    700 12px/1.5 "DM Sans",
+    sans-serif;
+  letter-spacing: 0.14em;
 }
 .hero.hero--full-background h1 {
   font:
-    400 clamp(46px, 5.6vw, 84px)/1.02 Georgia,
+    400 clamp(42px, 4.2vw, 68px)/1.08 Georgia,
     serif;
   letter-spacing: -0.035em;
   margin: 6px 0 24px;
-  max-width: min(880px, 58vw);
+  max-width: min(880px, 62vw);
 }
-.hero.hero--full-background p {
+.hero.hero--full-background .hero-intro {
   font:
-    400 clamp(18px, 1.75vw, 24px)/1.5 "Satoshi",
+    400 clamp(18px, 1.35vw, 22px)/1.6 "Satoshi",
     sans-serif;
   color: var(--rr-cream);
-  max-width: min(720px, 56vw);
-  margin-bottom: 30px;
+  max-width: 760px;
+  margin: 0 0 20px;
+}
+.hero.hero--full-background .hero-regions {
+  max-width: 900px;
+  margin: 0 0 38px;
+  color: var(--rr-mist);
+  font:
+    400 14px/1.6 "Satoshi",
+    sans-serif;
+}
+.hero.hero--full-background .hero-assurance {
+  max-width: 900px;
+  margin: 30px 0 0;
+  color: var(--rr-mist);
+  font:
+    400 14px/1.6 "Satoshi",
+    sans-serif;
 }
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 28px;
+  gap: 32px;
 }
 .hero.hero--full-background .hero-actions .btn {
   background: var(--rr-coral);
   color: var(--rr-white);
   border-radius: 8px;
-  padding: 17px 26px;
-  font-size: 14px;
+  padding: 19px 30px;
+  font-size: 16px;
+  line-height: 1.5;
   font-weight: 700;
   font-family: "Satoshi", sans-serif;
 }
 .hero-text-link {
   color: var(--rr-white);
-  font-size: 15px;
+  font-size: 18px;
   font-weight: 700;
   text-decoration: underline;
-  text-decoration-color: var(--rr-coral);
-  text-decoration-thickness: 2px;
-  text-underline-offset: 7px;
+  text-decoration-color: var(--rr-coral-light);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 10px;
   transition: text-decoration-color 0.2s;
 }
 .hero-text-link:hover {
@@ -3372,7 +3384,7 @@ html {
   .hero.hero--full-background h1 {
     max-width: 900px;
   }
-  .hero.hero--full-background p {
+  .hero.hero--full-background .hero-intro {
     max-width: 720px;
   }
 }
@@ -3386,6 +3398,12 @@ html {
   }
   .hero.hero--full-background h1 {
     font-size: clamp(38px, 10.5vw, 56px);
+  }
+  .hero.hero--full-background .hero-regions {
+    margin-bottom: 30px;
+  }
+  .hero.hero--full-background .hero-assurance {
+    margin-top: 24px;
   }
 }
 

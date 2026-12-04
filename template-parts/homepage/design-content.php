@@ -93,14 +93,18 @@ $homepage_upcoming_events = get_posts([
         <div aria-hidden="true" class="hero-overlay-layer"></div>
         <div class="wrap hero-grid">
             <div class="hero-copy">
-                <div class="eyebrow">DR. RAVI RAO</div>
-                <h1 class="serif">Strategic Astro-Vaastu Consulting for Business &amp; Industry</h1>
-                <p>With over 35 years of experience, Dr. Ravi Rao provides specialized Astro-Vaastu guidance for
-                    corporate offices, industrial facilities, commercial developments, temples, townships, and business
-                    leaders.</p>
-                <div class="hero-actions"><a class="btn" href="#business-enquiry" data-cta="hero_primary">Request a
-                        Consultation</a><a class="hero-text-link" href="#services" data-cta="hero_services">Explore
-                        Services</a></div>
+                <div class="eyebrow">DR. RAVI RAO &middot; ASTRO-VAASTU RESEARCH CENTRE</div>
+                <h1 class="serif">Strategic Astro-Vaastu for Enterprises, Developers and Leaders Worldwide</h1>
+                <p class="hero-intro">For over 35 years, Dr. Ravi Rao has advised industrial groups, developers and
+                    business families on site, layout and timing &mdash; combining Vaastu Shastra, India&rsquo;s
+                    classical science of space, with the timing discipline of Jyotisha.</p>
+                <p class="hero-regions">Advising clients in India, the UAE, the UK, the USA, Canada, Australia, Africa
+                    and South-East Asia.</p>
+                <div class="hero-actions">
+                    <a class="btn" href="#business-enquiry" data-cta="hero_primary">Request a Private Consultation</a>
+                    <a class="hero-text-link" href="#method" data-cta="hero_method">See How We Work <span aria-hidden="true">&rarr;</span></a>
+                </div>
+                <p class="hero-assurance">Confidential &middot; On site or remote &middot; Works alongside your architects</p>
             </div>
         </div>
     </header>
@@ -226,7 +230,7 @@ $homepage_upcoming_events = get_posts([
                 logistics</p>
         </div>
     </section>
-    <section class="section method">
+    <section class="section method" id="method">
         <div class="wrap method-grid">
             <div>
                 <div class="eyebrow">03 / Method</div>
