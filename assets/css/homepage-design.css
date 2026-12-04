@@ -1898,8 +1898,12 @@ html {
 
 /* --- books --- */
 .books {
+  background: var(--rr-beige);
+}
+.books#recognition {
   background: var(--rr-navy);
 }
+
 .books-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
