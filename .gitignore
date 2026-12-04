@@ -1,2 +1,8 @@
 design/
-assets/
+assets/*
+!assets/css/
+!assets/js/
+assets/css/*
+!assets/css/education.css
+assets/js/*
+!assets/js/education.js

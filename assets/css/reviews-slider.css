@@ -26,10 +26,13 @@
   align-items: stretch;
 }
 
+.rr-reviews-slider .swiper-wrapper.has-expanded-review {
+  align-items: flex-start;
+}
+
 /* Equal-height cards in a row. */
 .rr-reviews-slider .swiper-slide {
   display: flex;
-  align-self: stretch;
   height: auto;
   text-align: left;
 }

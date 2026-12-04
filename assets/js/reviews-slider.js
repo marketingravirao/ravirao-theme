@@ -5,6 +5,7 @@
   const init = () => {
     document.querySelectorAll('[data-rr-reviews-slider]').forEach((slider) => {
       const readMoreUpdates = [];
+      const wrapper = slider.querySelector('.swiper-wrapper');
       slider.querySelectorAll('.rr-review-read-more').forEach((button) => {
         const quote = button.closest('blockquote')?.querySelector('[data-review-quote]');
         if (!quote) {
@@ -29,12 +30,76 @@
 
         updateReadMore();
         readMoreUpdates.push(updateReadMore);
-        window.addEventListener('resize', () => window.requestAnimationFrame(updateReadMore));
         button.addEventListener('click', () => {
           const expanded = button.getAttribute('aria-expanded') !== 'true';
-          quote.classList.toggle('is-collapsed', !expanded);
+
+          if (wrapper) {
+            if (expanded) {
+              slider.querySelectorAll('.rr-review-read-more[aria-expanded="true"]').forEach((openButton) => {
+                const openQuote = openButton.closest('blockquote')?.querySelector('[data-review-quote]');
+                openQuote?.classList.add('is-collapsed');
+                openButton.setAttribute('aria-expanded', 'false');
+                openButton.textContent = 'Read more';
+              });
+              wrapper.classList.remove('has-expanded-review');
+              wrapper.querySelectorAll('.swiper-slide').forEach((slide) => {
+                slide.style.height = '';
+              });
+              wrapper.querySelectorAll('.swiper-slide').forEach((slide) => {
+                slide.style.height = `${slide.getBoundingClientRect().height}px`;
+              });
+              wrapper.classList.add('has-expanded-review');
+              const currentSlide = quote.closest('.swiper-slide');
+              if (currentSlide) {
+                currentSlide.style.height = 'auto';
+              }
+              quote.classList.remove('is-collapsed');
+            } else {
+              quote.classList.add('is-collapsed');
+              wrapper.classList.remove('has-expanded-review');
+              wrapper.querySelectorAll('.swiper-slide').forEach((slide) => {
+                slide.style.height = '';
+              });
+            }
+          } else {
+            quote.classList.toggle('is-collapsed', !expanded);
+          }
+
           button.setAttribute('aria-expanded', String(expanded));
           button.textContent = expanded ? 'Read less' : 'Read more';
+        });
+      });
+
+      window.addEventListener('resize', () => {
+        window.requestAnimationFrame(() => {
+          readMoreUpdates.forEach((update) => update());
+
+          if (!wrapper || !wrapper.classList.contains('has-expanded-review')) {
+            return;
+          }
+
+          const openButton = slider.querySelector('.rr-review-read-more[aria-expanded="true"]');
+          const openQuote = openButton?.closest('blockquote')?.querySelector('[data-review-quote]');
+          const currentSlide = openQuote?.closest('.swiper-slide');
+          if (!openButton || !openQuote || !currentSlide) {
+            wrapper.classList.remove('has-expanded-review');
+            wrapper.querySelectorAll('.swiper-slide').forEach((slide) => {
+              slide.style.height = '';
+            });
+            return;
+          }
+
+          openQuote.classList.add('is-collapsed');
+          wrapper.classList.remove('has-expanded-review');
+          wrapper.querySelectorAll('.swiper-slide').forEach((slide) => {
+            slide.style.height = '';
+          });
+          wrapper.querySelectorAll('.swiper-slide').forEach((slide) => {
+            slide.style.height = `${slide.getBoundingClientRect().height}px`;
+          });
+          wrapper.classList.add('has-expanded-review');
+          currentSlide.style.height = 'auto';
+          openQuote.classList.remove('is-collapsed');
         });
       });
 

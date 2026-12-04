@@ -1249,6 +1249,12 @@ footer#site-footer .rr-site-footer__column h2.rr-site-footer__heading {
     transition: color 0.2s, background 0.2s, border-color 0.2s;
 }
 
+.rr-site-footer__contact-icon--whatsapp {
+    border-color: rgba(37, 211, 102, 0.45);
+    background: rgba(37, 211, 102, 0.1);
+    color: #25d366;
+}
+
 .rr-site-footer__contact-icon svg {
     width: 16px;
     height: 16px;
@@ -1257,6 +1263,13 @@ footer#site-footer .rr-site-footer__column h2.rr-site-footer__heading {
     stroke-width: 1.6;
     stroke-linecap: round;
     stroke-linejoin: round;
+}
+
+.rr-site-footer__contact-icon--whatsapp svg {
+    width: 19px;
+    height: 19px;
+    fill: currentColor;
+    stroke: none;
 }
 
 .rr-site-footer__contact-label {

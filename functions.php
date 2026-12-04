@@ -4,6 +4,7 @@ if (!defined('ABSPATH')) { exit; }
 if (!function_exists('ravirao_journal_register_content_types')) {
     require_once get_template_directory() . '/inc/journal-content.php';
 }
+require_once get_template_directory() . '/inc/education-content.php';
 
 define('RAVIRAO_THEME_VERSION', wp_get_theme()->get('Version'));
 
@@ -123,6 +124,9 @@ add_action('wp_enqueue_scripts', function () {
         ravirao_theme_style('ravirao-theme-travel-calendar', '/assets/css/travel-calendar.css', ['ravirao-theme-homepage']);
         ravirao_theme_script('ravirao-theme-homepage', '/assets/js/homepage-design.js');
         wp_enqueue_script('leadconnector-form-embed');
+    } elseif (is_page_template('templates/education.php') || is_singular('education')) {
+        ravirao_theme_style('ravirao-theme-education', '/assets/css/education.css', ['ravirao-theme-base']);
+        ravirao_theme_script('ravirao-theme-education', '/assets/js/education.js');
     } elseif (
         is_post_type_archive(['journal', 'gallery']) ||
         is_singular(['journal', 'gallery']) ||
@@ -191,7 +195,12 @@ add_action('wp_enqueue_scripts', function () {
             ['ravirao-theme-base', 'ravirao-theme-temple-fonts']
         );
         ravirao_theme_script('ravirao-theme-temple-vaastu', '/assets/js/temple-vaastu.js');
-    } elseif (is_page_template('templates/residential-vaastu.php')) {
+    } elseif (ravirao_theme_is_template([
+        'templates/residential-vaastu.php',
+        'templates/corporate-vaastu.php',
+        'templates/commercial-vaastu.php',
+        'templates/township-public-vaastu.php',
+    ])) {
         ravirao_theme_style('ravirao-theme-residential-vaastu', '/assets/css/residential-vaastu.css', ['ravirao-theme-base']);
     } elseif (ravirao_theme_is_template(['templates/about-us.php', 'templates/services.php'])) {
         ravirao_theme_style('ravirao-theme-page-directory', '/assets/css/page-directory.css', ['ravirao-theme-base']);
@@ -204,9 +213,14 @@ add_action('wp_enqueue_scripts', function () {
 
 add_filter('body_class', function ($classes) {
     if (is_page_template('templates/muhurat-calendar.php')) { $classes[] = 'rr-muhurat-calendar-page'; }
+    if (is_page_template('templates/education.php')) { $classes[] = 'rr-education-overview-page'; }
+    if (is_singular('education')) { $classes[] = 'rr-education-subpage'; }
     // Adds the page scope for the Temple Vaastu enquiry-section treatment.
     if (is_page_template('templates/temple-vaastu.php')) { $classes[] = 'rr-temple-vaastu-page'; }
     if (is_page_template('templates/residential-vaastu.php')) { $classes[] = 'rr-residential-vaastu-page'; }
+    if (is_page_template('templates/corporate-vaastu.php')) { $classes[] = 'rr-corporate-vaastu-page'; }
+    if (is_page_template('templates/commercial-vaastu.php')) { $classes[] = 'rr-commercial-vaastu-page'; }
+    if (is_page_template('templates/township-public-vaastu.php')) { $classes[] = 'rr-township-public-vaastu-page'; }
     if (is_post_type_archive(['journal', 'gallery']) || is_singular(['journal', 'gallery']) || is_tax('journal_type')) {
         $classes[] = 'rr-journal-page';
     }
