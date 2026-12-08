@@ -17,7 +17,7 @@ html {
   background: var(--rr-coral);
   color: var(--rr-white);
   font-family: var(--font-body);
-  font-weight: 600;
+  font-weight: 800;
 }
 
 .top-header-branded,
@@ -45,7 +45,7 @@ html {
 
 .top-header-branded .header-contact a {
   color: var(--rr-white);
-  font-weight: 700;
+  font-weight: 800;
   text-decoration: none;
   transition: opacity 0.18s ease;
 }
@@ -198,7 +198,7 @@ html {
   color: var(--rr-blue);
   font-family: var(--font-body) !important;
   font-size: 1rem;
-  font-weight: 700;
+  font-weight: 800;
 }
 
 .primary-navigation a {
@@ -335,7 +335,7 @@ html {
   background: var(--rr-white);
   color: var(--rr-blue);
   font: inherit;
-  font-weight: 700;
+  font-weight: 800;
   cursor: pointer;
 }
 
@@ -636,6 +636,7 @@ html {
   display: inline-flex;
   align-items: center;
   padding: 9px 14px;
+  border: 1px solid #d5a677;
   border-radius: 2px;
   background: #f6f0e4;
 }
@@ -643,7 +644,7 @@ html {
 .site-brand-logo img {
   display: block;
   width: auto;
-  height: clamp(28px, 7vw, 36px);
+  height: calc(2.8rem - 20px);
   object-fit: contain;
 }
 
@@ -757,7 +758,7 @@ html {
   }
 
   .site-brand-logo img {
-    height: 28px;
+    height: calc(2.8rem - 16px);
   }
 
   .primary-navigation .header-consultation-cta {

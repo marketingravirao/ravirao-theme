@@ -3,11 +3,11 @@
  position:relative;overflow:hidden;color:var(--jh-cream);
  --jh-stage-h:calc(min(100vw,620px) * .9037);
  background:radial-gradient(62% 56% at 74% 46%,rgba(255,206,150,.20),rgba(255,206,150,0) 70%),radial-gradient(80% 70% at 10% 14%,rgba(104,96,190,.38),rgba(104,96,190,0) 70%),linear-gradient(180deg,#151d45 0%,#202b5e 24%,#333b78 48%,#4c457f 66%,#7b5585 80%,#a56280 86%,#6b4474 94%,#2b1b4a 100%);
- font-family:'Source Serif 4','Source Serif Pro',"Instrument Serif",'Times New Roman',serif}
+ font-family:"Instrument Serif",serif}
 .jyotisha-hero *{box-sizing:border-box}
 .jyotisha-hero__inner{position:relative;z-index:2;max-width:1320px;margin:0 auto;padding:72px clamp(20px,5vw,56px) 62px;min-height:680px;display:flex;flex-direction:column;justify-content:center}
 .jyotisha-hero__copy{max-width:min(46%,640px)}
-.jyotisha-hero__crumbs{margin:0 0 clamp(18px,2vw,30px);font:500 clamp(14px,1.05vw,16px)/1.4 Inter,'DM Sans',system-ui,sans-serif;color:#fff}
+.jyotisha-hero__crumbs{margin:0 0 clamp(18px,2vw,30px);font:500 clamp(14px,1.05vw,16px)/1.4 "Satoshi",sans-serif;color:#fff}
 .jyotisha-hero__crumbs a{color:inherit;text-decoration:none}.jyotisha-hero__crumbs a:hover{text-decoration:underline}
 .jyotisha-hero__eyebrow{margin:0;font-weight:600;font-size:clamp(11px,.95vw,14px);letter-spacing:.2em;text-transform:uppercase;color:var(--jh-gold)}
 .jyotisha-hero__title{margin:clamp(10px,1.2vw,18px) 0 0;font-weight:500;font-size:clamp(40px,4.9vw,68px);line-height:1.03;letter-spacing:-.012em;color:var(--jh-cream)}
@@ -27,7 +27,7 @@
 .jyotisha-hero__globe{position:absolute;inset:0;overflow:visible}
 .jh-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 /* readout under the chart */
-.jyotisha-hero__readout{position:absolute;z-index:3;left:25%;right:3%;bottom:3.4%;padding:11px 16px 10px;border:1px solid rgba(230,182,115,.34);border-radius:12px;background:rgba(24,16,56,.42);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);font:500 12.5px/1.35 Inter,'DM Sans',system-ui,sans-serif;color:var(--jh-cream);animation:jhShow 1.2s ease 6.4s both}
+.jyotisha-hero__readout{position:absolute;z-index:3;left:25%;right:3%;bottom:3.4%;padding:11px 16px 10px;border:1px solid rgba(230,182,115,.34);border-radius:12px;background:rgba(24,16,56,.42);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);font:500 12.5px/1.35 "Satoshi",sans-serif;color:var(--jh-cream);animation:jhShow 1.2s ease 6.4s both}
 .jh-ro-row{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 12px;margin:0 0 4px}
 .jh-ro-sym{font-size:17px;line-height:1}.jh-ro-sym--sun,.jh-ro-who--sun{color:#f6c667}.jh-ro-sym--moon,.jh-ro-who--moon{color:#dfe8ff}
 .jh-ro-who{font-weight:700;letter-spacing:.14em;font-size:11px}
@@ -151,7 +151,7 @@
 }
 
 .rr-education-page .jyotisha-hero__title {
-  font-family: "Source Serif 4", "Instrument Serif", "Times New Roman", serif !important;
+  font-family: "Instrument Serif",serif !important;
   font-size: clamp(40px, 4.9vw, 100px) !important;
   line-height: 1.03 !important;
 }

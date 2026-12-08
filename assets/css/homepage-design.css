@@ -8,11 +8,15 @@ body {
   margin: 0;
   background: var(--rr-white);
 }
+body.home,
+body.front-page {
+  --font-body: "Satoshi", sans-serif;
+}
 .ravirao-homepage {
   color: var(--rr-navy);
-  font-family: "DM Sans", sans-serif;
-  --font-body: "DM Sans", sans-serif;
-  --font-serif: "Instrument Serif", serif;
+  font-family: "Satoshi", sans-serif;
+  --font-body: "Satoshi", sans-serif;
+  --font-serif: "Instrument Serif",serif;
   --rr-section-space: 88px;
 }
 :where(.ravirao-homepage) a {
@@ -49,17 +53,25 @@ body {
 .eyebrow {
   text-transform: uppercase;
   letter-spacing: 0.19em;
-  font-size: 11px;
   font-weight: 800;
   color: var(--rr-coral);
   margin: 0 0 16px;
 }
 .serif {
-  font-family: "Instrument Serif", serif;
+  font-family: "Instrument Serif",serif;
   letter-spacing: -0.045em;
   font-weight: 400;
-  --font-body: "Instrument Serif", serif;
-  --font-serif: "Instrument Serif", serif;
+  --font-body: "Instrument Serif",serif;
+  --font-serif: "Instrument Serif",serif;
+}
+body .ravirao-homepage h2:not(.serif),
+body .ravirao-homepage h3:not(.serif) {
+  font-family: "Satoshi", sans-serif !important;
+}
+body .ravirao-homepage h1.serif,
+body .ravirao-homepage h2.serif,
+body .ravirao-homepage h3.serif {
+  font-family: "Instrument Serif",serif !important;
 }
 .section,
 .trust,
@@ -70,8 +82,6 @@ body {
   padding: var(--rr-section-space) 0;
 }
 .section h2 {
-  font-size: clamp(36px, 4.2vw, 58px);
-  line-height: 1.08;
   margin: 0 0 22px;
 }
 .lead {
@@ -117,7 +127,7 @@ body {
 }
 .trust-press__name {
   color: var(--rr-navy);
-  font: 600 15px "Instrument Serif", "Times New Roman", serif;
+  font: 600 15px "Instrument Serif",serif;
 }
 :where(.ravirao-homepage) .about {
   background: var(--rr-beige);
@@ -174,7 +184,7 @@ body {
   margin: 0;
 }
 #services {
-  background: #d6c3a3;
+  background: #d5a677;
   color: var(--rr-navy);
 }
 #services .section-heading .eyebrow,
@@ -185,7 +195,7 @@ body {
 #services .services-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
+  gap: 20px;
   align-items: stretch;
 }
 #services .service {
@@ -193,10 +203,11 @@ body {
   min-width: 0;
   flex-direction: column;
   overflow: hidden;
-  border-radius: 6px;
+  border: 1px solid var(--rr-line);
+  border-top: 3px solid transparent;
+  border-radius: 0;
   background: var(--rr-white);
-  box-shadow: 0 10px 28px rgba(var(--rr-navy-rgb), 0.12);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
 #services .service .pic {
   position: relative;
@@ -217,41 +228,41 @@ body {
   display: flex;
   flex: 1;
   flex-direction: column;
-  padding: 24px;
+  padding: 25px;
 }
 #services .service-audience {
   margin-bottom: 10px;
-  color: var(--rr-navy);
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.12em;
+  color: var(--rr-coral);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
   line-height: 1.3;
   text-transform: uppercase;
 }
 #services .service h3 {
   margin: 0 0 12px;
   color: var(--rr-navy);
-  font: 400 22px/1.2 "Instrument Serif", "Times New Roman", serif;
-  font-size: 22px !important;
   letter-spacing: -0.02em;
 }
 #services .service p {
   margin: 0 0 20px;
-  color: var(--rr-navy);
-  font-size: 16px;
-  line-height: 1.5;
+  color: var(--rr-blue-deep);
+  font-size: 1.05rem;
+  line-height: 1.65;
 }
 #services .service-link {
   margin-top: auto;
-  color: var(--rr-navy);
-  font-size: 14px;
-  font-weight: 700;
-  text-decoration: underline;
-  text-underline-offset: 0.2em;
+  width: max-content;
+  padding-bottom: 4px;
+  border-bottom: 1px solid currentColor;
+  color: var(--rr-coral);
+  font-size: 13px;
+  font-weight: 800;
 }
 #services .service:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 18px 38px rgba(var(--rr-navy-rgb), 0.18);
+  transform: translateY(-4px);
+  border-top-color: var(--rr-coral);
+  box-shadow: 0 18px 38px rgba(14, 32, 56, 0.14);
 }
 #services .services-sectors {
   display: flex;
@@ -263,6 +274,7 @@ body {
 }
 #services .services-sectors strong {
   font-size: 14px;
+  font-weight: 800;
 }
 #services .services-sectors__list {
   display: flex;
@@ -324,7 +336,6 @@ body {
 }
 .step h3 {
   margin: 0 0 5px;
-  font-size: 15px;
 }
 .step p {
   margin: 0;
@@ -340,7 +351,7 @@ body {
 }
 .method-confidentiality span {
   color: var(--rr-navy);
-  font-weight: 700;
+  font-weight: 800;
 }
 .philosophy {
   background: var(--rr-beige);
@@ -419,11 +430,6 @@ body {
   background: var(--rr-coral);
 }
 
-.service a {
-  border-bottom: 1px solid currentColor;
-  width: max-content;
-  padding-bottom: 4px;
-}
 .method-image {
   border-left: 5px solid var(--rr-coral);
 }
@@ -462,13 +468,8 @@ body {
   gap: 55px;
 }
 .red-statement h2 {
-  font:
-    normal clamp(28px, 3.5vw, 45px)/1.15 "Instrument Serif",
-    serif;
   letter-spacing: -0.035em;
   margin: 0;
-  --font-body: "Instrument Serif", serif;
-  --font-serif: "Instrument Serif", serif;
 }
 .red-statement p {
   font-size: 14px;
@@ -510,7 +511,6 @@ body {
 .home-film__heading h2 {
   margin: 0;
   color: var(--rr-white);
-  font: 400 clamp(35px, 4.5vw, 57px)/1.12 "Instrument Serif", serif;
   letter-spacing: -0.035em;
 }
 .home-film__frame {
@@ -603,7 +603,7 @@ body {
   position: absolute;
   bottom: 20px;
   left: 24px;
-  font: 600 13px "DM Sans", sans-serif;
+  font: 800 13px "Satoshi", sans-serif;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
@@ -626,22 +626,16 @@ body {
   margin: 0 auto 32px;
 }
 .video-feature h2 {
-  font:
-    400 clamp(35px, 4.5vw, 57px)/1.12 "Instrument Serif",
-    serif;
-  letter-spacing: -0.035em;
   color: var(--rr-navy);
   margin: 0 0 15px;
-  --font-body: "Instrument Serif", serif;
-  --font-serif: "Instrument Serif", serif;
 }
 .video-feature .video-heading p {
   font:
-    15px/1.7 "DM Sans",
+    15px/1.7 "Satoshi",
     sans-serif;
   color: var(--rr-slate);
-  --font-body: "DM Sans", sans-serif;
-  --font-serif: "DM Sans", sans-serif;
+  --font-body: "Satoshi", sans-serif;
+  --font-serif: "Satoshi", sans-serif;
 }
 .video-feature .video-frame {
   position: relative;
@@ -711,7 +705,6 @@ body {
   font-weight: 400;
   font-style: normal;
   letter-spacing: -0.035em;
-  font-size: clamp(35px, 3.65vw, 57px);
   --font-body: "Instrument Serif", serif;
   --font-serif: "Instrument Serif", serif;
 }
@@ -747,7 +740,7 @@ body {
   background: rgba(var(--rr-navy-rgb), 0.91);
   color: var(--rr-white);
   padding: 17px 28px;
-  font-family: "Instrument Serif", "Times New Roman", serif;
+  font-family: "Instrument Serif",serif;
   font-size: clamp(24px, 2.8vw, 35px);
   font-weight: 400;
   letter-spacing: -0.02em;
@@ -788,7 +781,6 @@ body {
 .video-feature--compact .video-heading h3 {
   margin: 0;
   color: var(--rr-white);
-  font: 500 18px/1.35 "DM Sans", sans-serif;
   letter-spacing: 0;
 }
 .video-feature--compact .video-frame {
@@ -824,8 +816,6 @@ body {
   max-width: 560px;
 }
 #media .media-feature-copy h3 {
-  font-size: clamp(34px, 3.7vw, 58px);
-  line-height: 1.12;
   color: var(--rr-navy);
   font-weight: 400;
   margin: 22px 0 28px;
@@ -876,13 +866,13 @@ body {
 }
 #journal .blog-kicker {
   font:
-    700 12px/1.5 "DM Sans",
+    700 12px/1.5 "Satoshi",
     sans-serif;
   letter-spacing: 0.14em;
   color: var(--rr-coral);
   margin-bottom: 19px;
-  --font-body: "DM Sans", sans-serif;
-  --font-serif: "DM Sans", sans-serif;
+  --font-body: "Satoshi", sans-serif;
+  --font-serif: "Satoshi", sans-serif;
 }
 #journal .blog-feature--no-image {
   grid-template-columns: 1fr;
@@ -892,8 +882,6 @@ body {
 }
 #journal .blog-feature-body h2,
 #journal .blog-feature-body h3 {
-  font-size: clamp(30px, 3.5vw, 50px);
-  line-height: 1.13;
   color: var(--rr-navy);
   margin: 0 0 22px;
 }
@@ -913,7 +901,7 @@ body {
   color: var(--rr-blue);
   border-bottom: 1px solid var(--rr-blue);
   text-decoration: none;
-  font-weight: 700;
+  font-weight: 800;
   padding-bottom: 6px;
 }
 @media (max-width: 800px) {
@@ -1077,12 +1065,12 @@ html {
   bottom: 20px;
   color: var(--rr-white);
   font:
-    600 13px "DM Sans",
+    800 13px "Satoshi",
     sans-serif;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  --font-body: "DM Sans", sans-serif;
-  --font-serif: "DM Sans", sans-serif;
+  --font-body: "Satoshi", sans-serif;
+  --font-serif: "Satoshi", sans-serif;
 }
 @keyframes vping {
   0% {
@@ -1149,12 +1137,12 @@ html {
   background: var(--rr-coral);
   color: var(--rr-white);
   font:
-    800 10px "DM Sans",
+    800 10px "Satoshi",
     sans-serif;
   letter-spacing: 0.15em;
   padding: 12px 18px;
-  --font-body: "DM Sans", sans-serif;
-  --font-serif: "DM Sans", sans-serif;
+  --font-body: "Satoshi", sans-serif;
+  --font-serif: "Satoshi", sans-serif;
 }
 .philosophy-grid {
   align-items: center;
@@ -1586,7 +1574,7 @@ html {
   padding: 34px 16px 13px;
   color: var(--rr-white);
   font:
-    700 10.5px "DM Sans",
+    700 10.5px "Satoshi",
     sans-serif;
   letter-spacing: 0.13em;
   text-transform: uppercase;
@@ -1595,8 +1583,8 @@ html {
     transparent,
     rgba(var(--rr-navy-deep-rgb), 0.8)
   );
-  --font-body: "DM Sans", sans-serif;
-  --font-serif: "DM Sans", sans-serif;
+  --font-body: "Satoshi", sans-serif;
+  --font-serif: "Satoshi", sans-serif;
 }
 #media .media-feature-copy {
   display: grid;
@@ -1670,13 +1658,13 @@ html {
   background: var(--rr-coral);
   color: var(--rr-white);
   font:
-    800 10px "DM Sans",
+    800 10px "Satoshi",
     sans-serif;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   padding: 11px 16px;
-  --font-body: "DM Sans", sans-serif;
-  --font-serif: "DM Sans", sans-serif;
+  --font-body: "Satoshi", sans-serif;
+  --font-serif: "Satoshi", sans-serif;
 }
 @media (max-width: 900px) {
   .method-image {
@@ -1720,18 +1708,29 @@ html {
   min-width: 0;
   flex-direction: column;
   gap: 20px;
-  padding: 24px;
+  padding: 25px;
   border: 1px solid var(--rr-beige-border);
-  border-radius: 8px;
+  border-top: 3px solid transparent;
+  border-radius: 0;
   background: var(--rr-white);
   color: inherit;
   transition:
     transform 0.25s ease,
-    box-shadow 0.25s ease;
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
 }
 .book:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 16px 36px rgba(var(--rr-navy-rgb), 0.12);
+  transform: translateY(-4px);
+  border-top-color: var(--rr-coral);
+  box-shadow: 0 18px 38px rgba(14, 32, 56, 0.14);
+}
+.book-cover-panel {
+  display: flex;
+  min-height: 280px;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: var(--rr-beige);
 }
 .cover {
   position: relative;
@@ -1778,14 +1777,8 @@ html {
 }
 .book-title {
   min-height: 2.4em;
-  margin: 0;
-  font:
-    400 clamp(20px, 2vw, 25px)/1.2 "Instrument Serif",
-    serif;
-  letter-spacing: -0.02em;
+  margin: 0 0 12px;
   color: var(--rr-navy);
-  --font-body: "Instrument Serif", serif;
-  --font-serif: "Instrument Serif", serif;
 }
 .book-title a {
   color: inherit;
@@ -1800,23 +1793,22 @@ html {
   min-height: 2.4em;
   margin: 8px 0 0;
   font-style: italic;
-  font-family: "Instrument Serif", serif;
+  font-family: "Instrument Serif",serif;
   font-size: 15px;
   line-height: 1.25;
   color: var(--rr-muted);
-  --font-body: "Instrument Serif", serif;
-  --font-serif: "Instrument Serif", serif;
 }
 .book-description {
   min-height: 4.8em;
   margin: 0;
-  font-size: 14px;
-  line-height: 1.6;
-  color: var(--rr-slate);
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: var(--rr-blue-deep);
 }
 .book-actions {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 10px;
   margin-top: auto;
   padding-top: 20px;
@@ -1826,7 +1818,7 @@ html {
   align-items: center;
   justify-content: center;
   gap: 8px;
-  min-height: 44px;
+  min-height: 38px;
   padding: 8px 12px;
   border: 1px solid var(--rr-line);
   color: var(--rr-navy);
@@ -1839,20 +1831,25 @@ html {
     border-color 0.2s,
     color 0.2s;
 }
+.book-action--about {
+  border-color: var(--rr-navy);
+  background: var(--rr-navy);
+  color: var(--rr-white);
+}
 .book-action--about:hover {
   border-color: var(--rr-navy);
   background: var(--rr-navy);
   color: var(--rr-white);
 }
 .book-action--amazon {
-  border-color: var(--rr-coral-dark);
-  background: var(--rr-coral-dark);
-  color: var(--rr-white);
+  min-height: 0;
+  padding: 0 0 4px;
+  border: 0;
+  border-bottom: 1px solid currentColor;
+  color: var(--rr-coral);
 }
 .book-action--amazon:hover {
-  border-color: var(--rr-navy);
-  background: var(--rr-navy);
-  color: var(--rr-white);
+  color: var(--rr-coral-dark);
 }
 .book-action:focus-visible,
 .book-title a:focus-visible,
@@ -1915,15 +1912,10 @@ html {
   stroke-linejoin: round;
 }
 .sector h3 {
-  font:
-    400 clamp(21px, 1.9vw, 25px)/1.2 "Instrument Serif",
-    serif;
   letter-spacing: -0.025em;
   color: var(--rr-navy);
   margin: 6px 0 0;
   min-height: 60px;
-  --font-body: "Instrument Serif", serif;
-  --font-serif: "Instrument Serif", serif;
 }
 .sector > span {
   margin-top: auto;
@@ -1968,7 +1960,7 @@ html {
   position: relative;
   display: block;
   overflow: hidden;
-  aspect-ratio: 3 / 2;
+  aspect-ratio: 4 / 3;
   background: var(--rr-beige);
 }
 .home-gallery__image {
@@ -1990,7 +1982,7 @@ html {
 }
 .home-gallery__title {
   color: var(--rr-navy);
-  font: 400 clamp(18px, 1.5vw, 22px)/1.25 "Instrument Serif", "Times New Roman", serif;
+  font: 400 clamp(18px, 1.5vw, 22px)/1.25 "Instrument Serif",serif;
 }
 .home-gallery__date {
   color: var(--rr-muted);
@@ -2208,14 +2200,14 @@ html {
 }
 .tq-title {
   font:
-    800 11px "DM Sans",
+    800 11px "Satoshi",
     sans-serif;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--rr-coral-pale);
   margin: 18px 0 14px;
-  --font-body: "DM Sans", sans-serif;
-  --font-serif: "DM Sans", sans-serif;
+  --font-body: "Satoshi", sans-serif;
+  --font-serif: "Satoshi", sans-serif;
 }
 .tq blockquote {
   margin: 0 0 26px;
@@ -2259,8 +2251,7 @@ html {
   max-width: 1120px;
   margin-inline: auto;
 }
-.book-list,
-.book {
+.book-list {
   border-color: var(--rr-beige-border);
 }
 .book-list {
@@ -2279,13 +2270,10 @@ html {
 }
 .research__heading-copy .eyebrow {
   margin-bottom: 14px;
-  font-size: 12px;
   letter-spacing: 0.16em;
 }
 .research__heading-copy h2 {
   margin: 0;
-  font-size: clamp(30px, 3.4vw, 44px);
-  line-height: 1.15;
 }
 .research__lead {
   flex: 1 1 360px;
@@ -2330,7 +2318,6 @@ html {
 }
 .research-card h3 {
   margin: 0 0 14px;
-  font: 400 26px/1.2 "Instrument Serif", "Times New Roman", serif;
   color: var(--rr-navy);
 }
 .research-card--featured h3 {
@@ -2364,7 +2351,7 @@ html {
   border-top: 1px solid rgba(var(--rr-navy-rgb), 0.14);
   color: var(--rr-coral);
   font-size: 14px;
-  font-weight: 700;
+  font-weight: 800;
 }
 .research-card--featured .research-card__link {
   border-top-color: rgba(var(--rr-white-rgb), 0.18);
@@ -2390,7 +2377,7 @@ html {
   padding-bottom: 2px;
   border-bottom: 1px solid var(--rr-coral);
   color: var(--rr-navy);
-  font-weight: 700;
+  font-weight: 800;
   text-decoration: none;
   transition:
     color 0.2s ease,
@@ -2424,7 +2411,6 @@ html {
 .journal-subheading {
   margin: 0 0 20px;
   color: var(--rr-navy);
-  font: 400 26px/1.2 "Instrument Serif", "Times New Roman", serif;
 }
 .journal-card {
   display: flex;
@@ -2473,7 +2459,7 @@ html {
 .journal-card h4 {
   margin: 0 0 12px;
   color: var(--rr-navy);
-  font: 400 21px/1.25 "Instrument Serif", "Times New Roman", serif;
+  font: 400 21px/1.25 "Instrument Serif",serif;
 }
 .journal-card__content p {
   margin: 0 0 18px;
@@ -2488,7 +2474,7 @@ html {
   border-bottom: 1px solid currentColor;
   color: var(--rr-blue);
   font-size: 13px;
-  font-weight: 700;
+  font-weight: 800;
 }
 .journal-card__link span {
   transition: transform 0.2s ease;
@@ -2522,7 +2508,7 @@ html {
   line-height: 1.5;
 }
 .journal-events li a {
-  font-weight: 700;
+  font-weight: 800;
 }
 @media (max-width: 800px) {
   .journal-lower {
@@ -2610,7 +2596,7 @@ html {
   padding: 34px 18px 13px;
   color: var(--rr-white);
   font:
-    700 10.5px "DM Sans",
+    700 10.5px "Satoshi",
     sans-serif;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -2619,8 +2605,8 @@ html {
     transparent,
     rgba(var(--rr-navy-deep-rgb), 0.8)
   );
-  --font-body: "DM Sans", sans-serif;
-  --font-serif: "DM Sans", sans-serif;
+  --font-body: "Satoshi", sans-serif;
+  --font-serif: "Satoshi", sans-serif;
 }
 .mh-copy h2 {
   max-width: 560px;
@@ -2797,14 +2783,18 @@ html {
   display: flex;
   align-items: center;
   height: 60px;
+  padding: 4px 14px;
+  border: 1px solid var(--rr-line);
+  border-radius: 0;
+  background: var(--rr-white);
   font:
-    700 13px "DM Sans",
+    700 13px "Satoshi",
     sans-serif;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--rr-muted);
-  --font-body: "DM Sans", sans-serif;
-  --font-serif: "DM Sans", sans-serif;
+  --font-body: "Satoshi", sans-serif;
+  --font-serif: "Satoshi", sans-serif;
 }
 .lm-set img {
   width: auto;
@@ -3055,14 +3045,11 @@ html {
   font-family: "Satoshi", sans-serif;
 }
 .hero.hero--full-background .hero-copy :is(h1, h2, h3, h4, h5, h6) {
-  font-family: "Instrument Serif", "Times New Roman", serif !important;
+  font-family: "Instrument Serif",serif !important;
 }
 .hero .eyebrow {
   color: var(--rr-coral-pale);
   margin-bottom: 22px;
-  font:
-    700 12px/1.5 "DM Sans",
-    sans-serif;
   letter-spacing: 0.14em;
 }
 .hero.hero--full-background h1 {
@@ -3110,13 +3097,13 @@ html {
   padding: 19px 30px;
   font-size: 16px;
   line-height: 1.5;
-  font-weight: 700;
+  font-weight: 800;
   font-family: "Satoshi", sans-serif;
 }
 .hero-text-link {
   color: var(--rr-white);
   font-size: 18px;
-  font-weight: 700;
+  font-weight: 800;
   text-decoration: underline;
   text-decoration-color: var(--rr-coral-light);
   text-decoration-thickness: 1px;
@@ -3457,13 +3444,11 @@ html {
 }
 #media .cio-section-heading .eyebrow {
   margin-bottom: 14px;
-  color: #d6c3a3;
+  color: var(--rr-coral-light);
 }
 #media .cio-section-heading h2 {
   margin: 0;
   color: var(--rr-white);
-  font: 400 clamp(36px, 4.2vw, 58px)/1.08 "Instrument Serif", serif;
-  letter-spacing: -0.045em;
 }
 #media .cio-card {
   display: grid;
@@ -3479,7 +3464,7 @@ html {
   display: flex;
   justify-content: center;
   padding: 30px;
-  background: rgba(var(--rr-black-rgb), 0.14);
+  background: rgba(0, 0, 0, 0.2);
 }
 #media .cio-card__cover {
   display: block;
@@ -3499,8 +3484,7 @@ html {
   padding: clamp(24px, 5vw, 65px);
 }
 #media .cio-card__eyebrow {
-  color: #d6c3a3;
-  font-size: 12px;
+  color: var(--rr-coral-light);
   font-weight: 800;
   letter-spacing: 0.16em;
   line-height: 1.4;
@@ -3514,7 +3498,7 @@ html {
 }
 #media .cio-card__meta {
   margin: 14px 0 0;
-  color: #d6c3a3;
+  color: var(--rr-coral-light);
   font-size: 12px;
   letter-spacing: 1px;
   line-height: 1.6;
@@ -3522,13 +3506,11 @@ html {
 #media .cio-card h2 {
   margin: 18px 0 0;
   color: var(--rr-white);
-  font: 400 clamp(34px, 4vw, 52px)/1.12 "Instrument Serif", serif;
-  letter-spacing: -0.035em;
 }
 #media .cio-card__description {
   max-width: 48ch;
   margin: 22px 0 28px;
-  color: #e0e4eb;
+  color: var(--rr-beige);
   font-size: 16px;
   line-height: 1.65;
 }
@@ -3537,13 +3519,13 @@ html {
   align-items: center;
   justify-content: center;
   gap: 10px;
-  min-height: 46px;
-  padding: 13px 22px;
+  min-height: 38px;
+  padding: 10px 22px;
   border-radius: 4px;
   background: var(--rr-beige);
   color: var(--rr-navy);
-  font-size: 14px;
-  font-weight: 600;
+  font-size: 13px;
+  font-weight: 800;
   line-height: 1.35;
   transition: background-color 0.2s ease, transform 0.2s ease;
 }
@@ -3557,9 +3539,9 @@ html {
   text-align: right;
 }
 #media .cio-card__all a {
-  color: #d6c3a3;
-  font-size: 14px;
-  font-weight: 600;
+  color: var(--rr-coral-light);
+  font-size: 13px;
+  font-weight: 800;
   text-decoration: none;
 }
 #media .cio-card__all a:hover {
@@ -3569,7 +3551,7 @@ html {
 #media .cio-card__cover:focus-visible,
 #media .cio-card__button:focus-visible,
 #media .cio-card__all a:focus-visible {
-  outline: 2px solid #d6c3a3;
+  outline: 2px solid var(--rr-coral-light);
   outline-offset: 4px;
 }
 #media > .video-feature--compact {

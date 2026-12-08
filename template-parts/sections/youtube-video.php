@@ -31,9 +31,9 @@ $poster_url = $args['poster_url'] ?: 'https://i.ytimg.com/vi/' . rawurlencode($a
                 <?php if ($args['eyebrow']) : ?><div class="eyebrow"><?php echo esc_html($args['eyebrow']); ?></div><?php endif; ?>
                 <?php if ($args['title']) : ?>
                     <?php if ($args['compact']) : ?>
-                        <h3 id="<?php echo esc_attr($args['heading_id']); ?>"><?php echo esc_html($args['title']); ?></h3>
+                        <h3 class="serif" id="<?php echo esc_attr($args['heading_id']); ?>"><?php echo esc_html($args['title']); ?></h3>
                     <?php else : ?>
-                        <h2 id="<?php echo esc_attr($args['heading_id']); ?>"><?php echo esc_html($args['title']); ?></h2>
+                        <h2 class="serif" id="<?php echo esc_attr($args['heading_id']); ?>"><?php echo esc_html($args['title']); ?></h2>
                     <?php endif; ?>
                 <?php endif; ?>
                 <?php if ($args['description']) : ?>

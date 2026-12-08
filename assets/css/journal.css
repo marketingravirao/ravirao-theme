@@ -12,7 +12,7 @@
   --rrj-copy: #4a5670;
   color: var(--rrj-copy);
   background: var(--rrj-paper);
-  font-family: "DM Sans", var(--font-body) !important;
+  font-family: "Satoshi", var(--font-body) !important;
 }
 
 .rr-journal *,
@@ -182,7 +182,7 @@
   border-radius: 8px;
   background: var(--rrj-red);
   color: var(--rr-white) !important;
-  font-family: "DM Sans", var(--font-body) !important;
+  font-family: "Satoshi", var(--font-body) !important;
   font-size: 15px;
   font-weight: 700;
   line-height: 1.3;

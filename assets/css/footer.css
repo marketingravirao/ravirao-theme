@@ -839,7 +839,7 @@
 .business-enquiry-section--standard .business-enquiry-section__heading .rr-section-title {
     margin: 0;
     color: #f6f0e4;
-    font-family: "Instrument Serif", "Times New Roman", serif !important;
+    font-family: "Instrument Serif",serif !important;
     font-size: clamp(36px, 4.2vw, 58px) !important;
     font-weight: 400;
     line-height: 1.08;
@@ -930,7 +930,7 @@
 
 .business-enquiry-section--standard .business-enquiry-section__form-title {
     color: #0e2038;
-    font-family: "Instrument Serif", "Times New Roman", serif !important;
+    font-family: "Instrument Serif",serif !important;
 }
 
 .ravirao-site-footer {

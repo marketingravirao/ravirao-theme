@@ -53,7 +53,7 @@
   border-radius: 4px;
   background: transparent;
   color: var(--rr-white);
-  font: 700 12px 'DM Sans', sans-serif;
+  font: 700 12px "Satoshi", sans-serif;
   text-decoration: none;
   transition: background .2s;
 }
@@ -79,7 +79,7 @@
   border-radius: 99px;
   background: var(--rr-white);
   color: var(--rr-navy);
-  font: 700 11px 'DM Sans', sans-serif;
+  font: 700 11px "Satoshi", sans-serif;
   letter-spacing: .04em;
   text-decoration: none;
   transition: background .2s, border-color .2s, color .2s;
@@ -137,7 +137,7 @@
 .tc-wk span {
   padding: 8px 0;
   color: var(--rr-muted-light);
-  font: 800 10px 'DM Sans', sans-serif;
+  font: 800 10px "Satoshi", sans-serif;
   letter-spacing: .12em;
   text-align: center;
   text-transform: uppercase;
@@ -247,7 +247,7 @@
 
 .tc-ev time {
   color: var(--rr-navy);
-  font: 800 12px 'DM Sans', sans-serif;
+  font: 800 12px "Satoshi", sans-serif;
   letter-spacing: .04em;
 }
 
@@ -280,7 +280,7 @@
   border-radius: 99px;
   background: var(--tc-category-color, var(--rr-coral));
   color: var(--rr-white);
-  font: 800 9.5px 'DM Sans', sans-serif;
+  font: 800 9.5px "Satoshi", sans-serif;
   font-style: normal;
   letter-spacing: .12em;
   text-transform: uppercase;

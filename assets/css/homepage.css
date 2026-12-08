@@ -1745,7 +1745,7 @@
 
 body.home,
 body.page-template-front-page {
-  --font-body: "DM Sans", "Satoshi", sans-serif;
+  --font-body: "Satoshi",sans-serif;
   --font-serif: "Instrument Serif", serif;
   --rr-blue: #3663ab;
   --rr-navy: #172d47;

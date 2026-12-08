@@ -177,7 +177,7 @@ $homepage_upcoming_events = get_posts([
                             src="<?php echo esc_url($homepage_design_assets . '/svc-corporate-img.jpg'); ?>"></div>
                     <div class="service-content">
                         <span class="service-audience">For corporations</span>
-                        <h3>Corporate Astro-Vaastu</h3>
+                        <h3 class="serif">Corporate Astro-Vaastu</h3>
                         <p>Headquarters, executive floors, expansion and brand identity — aligned in space and in
                             time.</p>
                         <span class="service-link">Corporate Astro-Vaastu →</span>
@@ -189,7 +189,7 @@ $homepage_upcoming_events = get_posts([
                             src="<?php echo esc_url($homepage_design_assets . '/svc-industrial.jpg'); ?>"></div>
                     <div class="service-content">
                         <span class="service-audience">For manufacturers</span>
-                        <h3>Industrial Vaastu</h3>
+                        <h3 class="serif">Industrial Vaastu</h3>
                         <p>Site selection, plant layout, machinery and utilities, planned with your engineers from
                             master plan to commissioning.</p>
                         <span class="service-link">Industrial Vaastu →</span>
@@ -201,7 +201,7 @@ $homepage_upcoming_events = get_posts([
                             src="<?php echo esc_url($homepage_design_assets . '/svc-townships.jpg'); ?>"></div>
                     <div class="service-content">
                         <span class="service-audience">For developers</span>
-                        <h3>Real Estate &amp; Townships</h3>
+                        <h3 class="serif">Real Estate &amp; Townships</h3>
                         <p>Land evaluation, master planning and launch timing for developers and public projects.</p>
                         <span class="service-link">Vaastu for Townships &amp; Public Places →</span>
                     </div>
@@ -212,7 +212,7 @@ $homepage_upcoming_events = get_posts([
                             src="<?php echo esc_url($homepage_design_assets . '/svc-commercial.jpg'); ?>"></div>
                     <div class="service-content">
                         <span class="service-audience">For retail &amp; hotels</span>
-                        <h3>Commercial &amp; Hospitality</h3>
+                        <h3 class="serif">Commercial &amp; Hospitality</h3>
                         <p>Retail, hospitality and mixed-use developments, planned around orientation and the flow of
                             people.</p>
                         <span class="service-link">Commercial Vaastu →</span>
@@ -224,7 +224,7 @@ $homepage_upcoming_events = get_posts([
                             src="<?php echo esc_url($homepage_design_assets . '/svc-residential.jpg'); ?>"></div>
                     <div class="service-content">
                         <span class="service-audience">For families</span>
-                        <h3>Private Clients</h3>
+                        <h3 class="serif">Private Clients</h3>
                         <p>Homes, villas and family offices: site, layout and the timing of the move, handled with
                             complete discretion.</p>
                         <span class="service-link">Residential Vaastu →</span>
@@ -236,7 +236,7 @@ $homepage_upcoming_events = get_posts([
                             src="<?php echo esc_url($homepage_design_assets . '/temple-space-card.JPG'); ?>"></div>
                     <div class="service-content">
                         <span class="service-audience">For temple trusts</span>
-                        <h3>Temples &amp; Institutions</h3>
+                        <h3 class="serif">Temples &amp; Institutions</h3>
                         <p>Temples and sacred complexes, from land selection to consecration, with architects and
                             sthapatis.</p>
                         <span class="service-link">Vaastu for Temples →</span>
@@ -269,27 +269,27 @@ $homepage_upcoming_events = get_posts([
                 <div class="steps">
                     <div class="step"><b>01</b>
                         <div>
-                            <h3>Brief</h3>
+                            <h3 class="serif">Brief</h3>
                             <p>Share plans, site coordinates, key dates and business objectives — on site or remotely.</p>
                         </div>
                     </div>
                     <div class="step"><b>02</b>
                         <div>
-                            <h3>Analysis</h3>
+                            <h3 class="serif">Analysis</h3>
                             <p>Orientation, zoning and flows are reviewed against Vaastu principles; key dates are
                                 assessed through Jyotisha.</p>
                         </div>
                     </div>
                     <div class="step"><b>03</b>
                         <div>
-                            <h3>Recommendations</h3>
+                            <h3 class="serif">Recommendations</h3>
                             <p>A prioritised, written set of recommendations that works within your architecture,
                                 engineering and budget.</p>
                         </div>
                     </div>
                     <div class="step"><b>04</b>
                         <div>
-                            <h3>Implementation &amp; timing</h3>
+                            <h3 class="serif">Implementation &amp; timing</h3>
                             <p>Coordination with your architects and project team, with auspicious timing (Muhurat)
                                 for groundbreaking, launches and moves.</p>
                         </div>
@@ -369,7 +369,7 @@ $homepage_upcoming_events = get_posts([
                         </g>
                         <circle class="rc" cx="250" cy="250" r="212" fill="none" stroke="#fff" stroke-opacity=".5" stroke-dasharray="2 9" />
                         <circle class="pg" cx="250" cy="250" r="180" fill="none" stroke="#fff" stroke-width="1.5" />
-                        <g font-family="DM Sans,Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle" dominant-baseline="middle">
+                        <g font-family="Satoshi,sans-serif" font-size="15" font-weight="700" text-anchor="middle" dominant-baseline="middle">
                             <text class="lbn" x="250" y="47" fill="#ff8a78">N</text>
                             <text class="lb" x="393" y="107" fill="#fff">NE</text>
                             <text class="lb" x="453" y="250" fill="#fff">E</text>
@@ -392,7 +392,7 @@ $homepage_upcoming_events = get_posts([
     </section>
     <section class="red-statement">
         <div class="wrap red-statement-inner">
-            <h2>Every project deserves a thoughtful beginning</h2>
+            <h2 class="serif">Every project deserves a thoughtful beginning</h2>
             <div>
                 <p>From the first site plan to the final layout, Dr. Rao's guidance is fitted to the nature and scale
                     of your development.</p>
@@ -458,14 +458,16 @@ $homepage_upcoming_events = get_posts([
             <ul class="books-grid book-list">
                 <li>
                     <article class="book">
-                        <a class="cover" href="<?php echo esc_url($homepage_publications_url . '#nations-prophecy'); ?>"
-                            aria-label="About the book: A Nation’s Prophecy"><img
+                        <div class="book-cover-panel">
+                            <a class="cover" href="<?php echo esc_url($homepage_publications_url . '#nations-prophecy'); ?>"
+                                aria-label="About the book: A Nation’s Prophecy"><img
                                 src="<?php echo esc_url($homepage_design_assets . '/book-nations-prophecy.jpg'); ?>"
                                 alt="Cover of A Nation's Prophecy" width="429" height="570" loading="lazy"
                                 decoding="async" /></a>
+                        </div>
                         <div class="bk-tx">
                             <div class="book-heading">
-                                <h3 class="book-title"><a href="<?php echo esc_url($homepage_publications_url . '#nations-prophecy'); ?>">A Nation’s Prophecy</a></h3>
+                                <h3 class="book-title serif"><a href="<?php echo esc_url($homepage_publications_url . '#nations-prophecy'); ?>">A Nation’s Prophecy</a></h3>
                                 <p class="book-subtitle">Inclusive Methodology of Mundane Astrology</p>
                             </div>
                             <p class="book-description">A method for reading the astrology of nations and world events.</p>
@@ -479,14 +481,16 @@ $homepage_upcoming_events = get_posts([
                 </li>
                 <li>
                     <article class="book">
-                        <a class="cover" href="<?php echo esc_url($homepage_publications_url . '#sports-astrology'); ?>"
-                            aria-label="About the book: Sports Astrology"><img
+                        <div class="book-cover-panel">
+                            <a class="cover" href="<?php echo esc_url($homepage_publications_url . '#sports-astrology'); ?>"
+                                aria-label="About the book: Sports Astrology"><img
                                 src="<?php echo esc_url($homepage_design_assets . '/book-sports-astrology.jpg'); ?>"
                                 alt="Cover of Sports Astrology" width="435" height="573" loading="lazy"
                                 decoding="async" /></a>
+                        </div>
                         <div class="bk-tx">
                             <div class="book-heading">
-                                <h3 class="book-title"><a href="<?php echo esc_url($homepage_publications_url . '#sports-astrology'); ?>">Sports Astrology</a></h3>
+                                <h3 class="book-title serif"><a href="<?php echo esc_url($homepage_publications_url . '#sports-astrology'); ?>">Sports Astrology</a></h3>
                                 <p class="book-subtitle">The Inclusive Methodology of Game Analysis</p>
                             </div>
                             <p class="book-description">An astrological approach to analysing games and tournaments such as the World Cup, T-20 and IPL.</p>
@@ -500,14 +504,16 @@ $homepage_upcoming_events = get_posts([
                 </li>
                 <li>
                     <article class="book">
-                        <a class="cover" href="<?php echo esc_url($homepage_publications_url . '#vaastu-for-everyone'); ?>"
-                            aria-label="About the book: Vaastu Shastra for Everyone"><img
+                        <div class="book-cover-panel">
+                            <a class="cover" href="<?php echo esc_url($homepage_publications_url . '#vaastu-for-everyone'); ?>"
+                                aria-label="About the book: Vaastu Shastra for Everyone"><img
                                 src="<?php echo esc_url($homepage_design_assets . '/book-vaastu-everyone.jpg'); ?>"
                                 alt="Cover of Vaastu Shastra for Everyone" width="435" height="552" loading="lazy"
                                 decoding="async" /></a>
+                        </div>
                         <div class="bk-tx">
                             <div class="book-heading">
-                                <h3 class="book-title"><a href="<?php echo esc_url($homepage_publications_url . '#vaastu-for-everyone'); ?>">Vaastu Shastra for Everyone</a></h3>
+                                <h3 class="book-title serif"><a href="<?php echo esc_url($homepage_publications_url . '#vaastu-for-everyone'); ?>">Vaastu Shastra for Everyone</a></h3>
                             </div>
                             <p class="book-description">Vaastu Shastra presented for every reader, not only for specialists.</p>
                             <div class="book-actions">
@@ -523,7 +529,7 @@ $homepage_upcoming_events = get_posts([
     </section>
     <section class="recognition-press" id="media">
         <div class="wrap">
-            <header class="cio-section-heading" aria-labelledby="cio-section-title">
+            <header class="section-heading cio-section-heading" aria-labelledby="cio-section-title">
                 <p class="eyebrow">Press &amp; Publications</p>
                 <h2 class="serif" id="cio-section-title">In the Media</h2>
             </header>
@@ -537,10 +543,10 @@ $homepage_upcoming_events = get_posts([
                     </a>
                 </div>
                 <div class="cio-card__content">
-                    <div class="cio-card__eyebrow">Cover Feature</div>
+                    <div class="eyebrow cio-card__eyebrow">Cover Feature</div>
                     <p class="cio-card__issue">The Impact Leaders 2026</p>
                     <div class="cio-card__meta">THE CIO WORLD · MARCH 2026 · ISSUE 09</div>
-                    <h2>Dr. Ravi Rao: The Cosmic Architect</h2>
+                    <h2 class="serif">Dr. Ravi Rao: The Cosmic Architect</h2>
                     <p class="cio-card__description">Featured on the cover of The CIO World’s March 2026 edition, highlighting his professional journey, work in Astro-Vaastu and vision for the future of traditional knowledge.</p>
                     <a class="cio-card__button" href="<?php echo esc_url($cio_story_url); ?>"
                         data-cta="home_cio_read">Read the Cover Story <span aria-hidden="true">→</span></a>
@@ -577,17 +583,17 @@ $homepage_upcoming_events = get_posts([
             </header>
             <div class="research-grid">
                 <article class="research-card research-card--featured">
-                    <h3>Vaastu Courses</h3>
+                    <h3 class="serif">Vaastu Courses</h3>
                     <p>For architects, designers, developers and homeowners who want to apply Vaastu principles with rigour.</p>
                     <a class="research-card__link" href="<?php echo esc_url(home_url('/education/')); ?>" data-cta="home_edu_vaastu">Register your interest <span aria-hidden="true">→</span></a>
                 </article>
                 <article class="research-card research-card--featured">
-                    <h3>Jyotish Courses</h3>
+                    <h3 class="serif">Jyotish Courses</h3>
                     <p>Structured, multilingual programmes in Vedic astrology, from foundations to predictive methods.</p>
                     <a class="research-card__link" href="<?php echo esc_url(home_url('/education/jyotish-courses/')); ?>" data-cta="home_edu_jyotish">Explore Jyotish Courses <span aria-hidden="true">→</span></a>
                 </article>
                 <article class="research-card research-card--featured">
-                    <h3>Workshops &amp; Seminars</h3>
+                    <h3 class="serif">Workshops &amp; Seminars</h3>
                     <p>Focused workshops on Jyotish and Vaastu, led by Dr. Rao. Tell us what you would like to learn, and we will let you know when the next one opens.</p>
                     <a class="research-card__link" href="<?php echo esc_url(home_url('/education/')); ?>" data-cta="home_edu_workshops">Suggest a topic <span aria-hidden="true">→</span></a>
                 </article>
@@ -631,7 +637,7 @@ $homepage_upcoming_events = get_posts([
                 <div class="journal-lower<?php echo $homepage_journal_has_more ? '' : ' journal-lower--events-only'; ?>">
                     <?php if ($homepage_journal_has_more) : ?>
                         <div class="journal-more">
-                            <h3 class="journal-subheading">More articles</h3>
+                            <h3 class="journal-subheading serif">More articles</h3>
                             <div class="journal-more-grid journal-more-grid--<?php echo esc_attr((string) min(3, $homepage_journal_query->post_count - 1)); ?>">
                                 <?php while ($homepage_journal_query->have_posts()) : $homepage_journal_query->the_post(); ?>
                                     <?php
@@ -661,7 +667,7 @@ $homepage_upcoming_events = get_posts([
                     <?php endif; ?>
                     <?php if (!empty($homepage_upcoming_events)) : ?>
                         <aside class="journal-events" aria-labelledby="journal-events-title">
-                            <h3 class="journal-subheading" id="journal-events-title">Upcoming events</h3>
+                            <h3 class="journal-subheading serif" id="journal-events-title">Upcoming events</h3>
                             <ul>
                                 <?php foreach ($homepage_upcoming_events as $event) :
                                     $event_date = get_post_meta($event->ID, '_education_item_date', true);

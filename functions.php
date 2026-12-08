@@ -116,12 +116,6 @@ add_action('wp_enqueue_scripts', function () {
     wp_register_script('leadconnector-form-embed', 'https://link.msgsndr.com/js/form_embed.js', [], null, true);
 
     if (is_front_page() || is_page_template('front-page.php')) {
-        wp_enqueue_style(
-            'ravirao-theme-homepage-fonts',
-            'https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&display=swap',
-            [],
-            null
-        );
         ravirao_theme_style('ravirao-theme-homepage', '/assets/css/homepage-design.css', ['ravirao-theme-base']);
         wp_enqueue_style(
             'ravirao-videojs-global',
@@ -138,12 +132,6 @@ add_action('wp_enqueue_scripts', function () {
             ravirao_theme_style('ravirao-theme-education-hub', '/assets/css/education-hub.css', ['ravirao-theme-education']);
         }
         if (is_singular('education') && get_post_field('post_name', get_queried_object_id()) === 'jyotish-courses') {
-            wp_enqueue_style(
-                'ravirao-theme-jyotisha-fonts',
-                'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,wght@0,400;0,500;1,400;1,500&display=swap',
-                [],
-                null
-            );
             ravirao_theme_style('ravirao-theme-jyotisha-hero', '/assets/css/jyotisha-hero.css', ['ravirao-theme-education']);
         }
         ravirao_theme_script('ravirao-theme-education', '/assets/js/education.js');
@@ -157,12 +145,6 @@ add_action('wp_enqueue_scripts', function () {
             ravirao_theme_style('ravirao-theme-travel-calendar', '/assets/css/travel-calendar.css', ['ravirao-theme-journal']);
         }
         ravirao_theme_script('ravirao-theme-journal', '/assets/js/journal.js');
-        wp_enqueue_style(
-            'ravirao-theme-journal-fonts',
-            'https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&display=swap',
-            [],
-            null
-        );
     } elseif (is_home() || is_archive() || is_singular('post')) {
         ravirao_theme_style('ravirao-theme-blog', '/assets/css/blog.css', ['ravirao-theme-base']);
     } elseif (ravirao_theme_is_template($about_subpages)) {
@@ -215,16 +197,10 @@ add_action('wp_enqueue_scripts', function () {
         ravirao_theme_script('ravirao-theme-industrial-vaastu-interactions', '/assets/js/industrial-vaastu.js');
         ravirao_theme_script('ravirao-theme-generic-animations', '/assets/js/generic-animations.js', [ravirao_theme_enqueue_gsap()]);
     } elseif (is_page_template('templates/temple-vaastu.php')) {
-        wp_enqueue_style(
-            'ravirao-theme-temple-fonts',
-            'https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&display=swap',
-            [],
-            null
-        );
         ravirao_theme_style(
             'ravirao-theme-temple-vaastu',
             '/assets/css/temple-vaastu.css',
-            ['ravirao-theme-base', 'ravirao-theme-temple-fonts']
+            ['ravirao-theme-base']
         );
         ravirao_theme_script('ravirao-theme-temple-vaastu', '/assets/js/temple-vaastu.js');
     } elseif (ravirao_theme_is_template([
