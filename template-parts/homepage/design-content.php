@@ -123,7 +123,7 @@ $homepage_upcoming_events = get_posts([
                 </button>
             </div>
             <div class="home-film__action">
-                <a class="btn" href="#business-enquiry" data-cta="home_film_consult">Request a Consultation</a>
+                <a class="btn" href="#business-enquiry" data-cta="home_film_consult">Request a Private Consultation</a>
             </div>
         </div>
     </section>

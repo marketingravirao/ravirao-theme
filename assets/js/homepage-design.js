@@ -26,8 +26,44 @@ document.querySelectorAll('.video-frame[data-youtube-id]').forEach(function (fra
 
 document.querySelectorAll('.home-film__frame[data-playback-id]').forEach(function (frame) {
   var playButton = frame.querySelector('.home-film__play');
+  var cover = frame.querySelector('.home-film__cover');
   var playbackId = frame.getAttribute('data-playback-id');
   if (!playButton || !playbackId) return;
+  var streamUrl = 'https://stream.mux.com/' + encodeURIComponent(playbackId) + '.m3u8';
+
+  function showStreamLink(message) {
+    var status = document.createElement('p');
+    status.className = 'home-film__error';
+    status.setAttribute('role', 'alert');
+    status.appendChild(document.createTextNode(message + ' '));
+    var link = document.createElement('a');
+    link.href = streamUrl;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.textContent = 'Open the video stream';
+    status.appendChild(link);
+    frame.replaceChildren(status);
+  }
+
+  function showNativeFallback(message) {
+    var fallbackVideo = document.createElement('video');
+    fallbackVideo.className = 'home-film__fallback-video';
+    fallbackVideo.controls = true;
+    fallbackVideo.playsInline = true;
+    fallbackVideo.preload = 'metadata';
+    if (cover) fallbackVideo.poster = cover.currentSrc || cover.src;
+    fallbackVideo.addEventListener('error', function () {
+      showStreamLink('This browser could not play the video.');
+    }, { once: true });
+
+    if (fallbackVideo.canPlayType('application/vnd.apple.mpegurl')) {
+      fallbackVideo.src = streamUrl;
+      frame.replaceChildren(fallbackVideo);
+    } else {
+      showStreamLink(message);
+    }
+  }
+
   playButton.disabled = false;
   var playerModulesPromise;
   playButton.addEventListener('click', function () {
@@ -66,7 +102,10 @@ document.querySelectorAll('.home-film__frame[data-playback-id]').forEach(functio
 
       player.setAttribute('aria-label', 'Dr. Ravi Rao — film');
       skin.className = 'home-film__skin';
-      video.setAttribute('src', 'https://stream.mux.com/' + encodeURIComponent(playbackId) + '.m3u8');
+      video.addEventListener('error', function () {
+        showNativeFallback('The video player could not be loaded.');
+      }, { once: true });
+      video.setAttribute('src', streamUrl);
       video.setAttribute('playsinline', '');
       video.setAttribute('crossorigin', 'anonymous');
       video.setAttribute('autoplay', '');
@@ -75,16 +114,7 @@ document.querySelectorAll('.home-film__frame[data-playback-id]').forEach(functio
       player.appendChild(skin);
       frame.replaceChildren(player);
     }).catch(function (error) {
-      playButton.disabled = false;
-      playButton.removeAttribute('aria-busy');
-      var status = frame.querySelector('.home-film__error');
-      if (!status) {
-        status = document.createElement('span');
-        status.className = 'home-film__error';
-        status.setAttribute('role', 'alert');
-        frame.appendChild(status);
-      }
-      status.textContent = 'The video player could not be loaded. Please try again.';
+      showNativeFallback('The video player could not be loaded.');
       window.console.error(error);
     });
   });
