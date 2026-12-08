@@ -162,72 +162,92 @@ $homepage_upcoming_events = get_posts([
                     engagement is scoped to your site, your timeline and your team.</p>
             </div>
             <div class="services-grid">
-                <article class="service service--uniform service--featured">
+                <a class="service" href="<?php echo esc_url(home_url('/services/corporate-astro-vaastu/')); ?>"
+                    aria-label="Corporate Astro-Vaastu for corporations" data-cta="svc_corporate">
                     <div class="pic"><img alt="Corporate office" decoding="async" loading="lazy"
-                            src="<?php echo esc_url($homepage_design_assets . '/svc-corporate-img.jpg'); ?>" /></div>
+                            src="<?php echo esc_url($homepage_design_assets . '/svc-corporate-img.jpg'); ?>"></div>
                     <div class="service-content">
-                        <div class="eyebrow">Featured specialization</div>
+                        <span class="service-audience">For corporations</span>
                         <h3>Corporate Astro-Vaastu</h3>
                         <p>Headquarters, executive floors, expansion and brand identity — aligned in space and in
-                            time.</p><a href="<?php echo esc_url(home_url('/services/corporate-astro-vaastu/')); ?>"
-                            data-cta="svc_corporate">Corporate advisory →</a>
+                            time.</p>
+                        <span class="service-link">Corporate Astro-Vaastu →</span>
                     </div>
-                </article>
-                <article class="service service--uniform">
+                </a>
+                <a class="service" href="<?php echo esc_url(home_url('/services/industrial-vaastu/')); ?>"
+                    aria-label="Industrial Vaastu for manufacturers" data-cta="svc_industrial">
                     <div class="pic"><img alt="Industrial facility" decoding="async" loading="lazy"
-                            src="<?php echo esc_url($homepage_design_assets . '/svc-industrial.jpg'); ?>" /></div>
+                            src="<?php echo esc_url($homepage_design_assets . '/svc-industrial.jpg'); ?>"></div>
                     <div class="service-content">
+                        <span class="service-audience">For manufacturers</span>
                         <h3>Industrial Vaastu</h3>
                         <p>Site selection, plant layout, machinery and utilities, planned with your engineers from
-                            master plan to commissioning.</p><a
-                            href="<?php echo esc_url(home_url('/services/industrial-vaastu/')); ?>"
-                            data-cta="svc_industrial">Industrial advisory →</a>
+                            master plan to commissioning.</p>
+                        <span class="service-link">Industrial Vaastu →</span>
                     </div>
-                </article>
-                <article class="service service--uniform">
+                </a>
+                <a class="service" href="<?php echo esc_url(home_url('/services/township-public-places-vaastu/')); ?>"
+                    aria-label="Vaastu for Townships and Public Places for developers" data-cta="svc_townships">
                     <div class="pic"><img alt="Large-scale architecture" decoding="async" loading="lazy"
-                            src="<?php echo esc_url($homepage_design_assets . '/svc-townships.jpg'); ?>" /></div>
+                            src="<?php echo esc_url($homepage_design_assets . '/svc-townships.jpg'); ?>"></div>
                     <div class="service-content">
+                        <span class="service-audience">For developers</span>
                         <h3>Real Estate &amp; Townships</h3>
                         <p>Land evaluation, master planning and launch timing for developers and public projects.</p>
-                        <a href="<?php echo esc_url(home_url('/services/township-public-places-vaastu/')); ?>"
-                            data-cta="svc_townships">For developers →</a>
+                        <span class="service-link">Vaastu for Townships &amp; Public Places →</span>
                     </div>
-                </article>
-                <article class="service service--uniform">
+                </a>
+                <a class="service" href="<?php echo esc_url(home_url('/services/commercial-vaastu/')); ?>"
+                    aria-label="Commercial Vaastu for retail and hotels" data-cta="svc_commercial">
                     <div class="pic"><img alt="Commercial architecture" decoding="async" loading="lazy"
-                            src="<?php echo esc_url($homepage_design_assets . '/svc-commercial.jpg'); ?>" /></div>
+                            src="<?php echo esc_url($homepage_design_assets . '/svc-commercial.jpg'); ?>"></div>
                     <div class="service-content">
+                        <span class="service-audience">For retail &amp; hotels</span>
                         <h3>Commercial &amp; Hospitality</h3>
                         <p>Retail, hospitality and mixed-use developments, planned around orientation and the flow of
-                            people.</p><a href="<?php echo esc_url(home_url('/services/commercial-vaastu/')); ?>"
-                            data-cta="svc_commercial">Commercial advisory →</a>
+                            people.</p>
+                        <span class="service-link">Commercial Vaastu →</span>
                     </div>
-                </article>
-                <article class="service service--uniform">
+                </a>
+                <a class="service" href="<?php echo esc_url(home_url('/services/residential-vaastu/')); ?>"
+                    aria-label="Residential Vaastu for families" data-cta="svc_residential">
                     <div class="pic"><img alt="Modern residence" decoding="async" loading="lazy"
-                            src="<?php echo esc_url($homepage_design_assets . '/svc-residential.jpg'); ?>" /></div>
+                            src="<?php echo esc_url($homepage_design_assets . '/svc-residential.jpg'); ?>"></div>
                     <div class="service-content">
+                        <span class="service-audience">For families</span>
                         <h3>Private Clients</h3>
-                        <p>Residences and family offices, handled with complete discretion.</p><a
-                            href="<?php echo esc_url(home_url('/services/residential-vaastu/')); ?>"
-                            data-cta="svc_residential">Residential Vaastu →</a>
+                        <p>Homes, villas and family offices: site, layout and the timing of the move, handled with
+                            complete discretion.</p>
+                        <span class="service-link">Residential Vaastu →</span>
                     </div>
-                </article>
-                <article class="service service--uniform">
+                </a>
+                <a class="service" href="<?php echo esc_url(home_url('/services/temple-vaastu/')); ?>"
+                    aria-label="Vaastu for Temples for temple trusts" data-cta="svc_temples">
                     <div class="pic"><img alt="Illustrative temple architecture" decoding="async" loading="lazy"
-                            src="<?php echo esc_url($homepage_design_assets . '/temple-space-card.JPG'); ?>" /></div>
+                            src="<?php echo esc_url($homepage_design_assets . '/temple-space-card.JPG'); ?>"></div>
                     <div class="service-content">
+                        <span class="service-audience">For temple trusts</span>
                         <h3>Temples &amp; Institutions</h3>
                         <p>Temples and sacred complexes, from land selection to consecration, with architects and
-                            sthapatis.</p><a href="<?php echo esc_url(home_url('/services/temple-vaastu/')); ?>"
-                            data-cta="svc_temples">Temple Vaastu →</a>
+                            sthapatis.</p>
+                        <span class="service-link">Vaastu for Temples →</span>
                     </div>
-                </article>
+                </a>
             </div>
-            <p class="services-sectors"><strong>Sectors served:</strong> manufacturing · power · textiles · chemicals
-                · pharmaceuticals · construction &amp; real estate · hospitality &amp; retail · IT &amp; finance ·
-                logistics</p>
+            <div class="services-sectors">
+                <strong>Sectors served:</strong>
+                <ul class="services-sectors__list">
+                    <li>Manufacturing</li>
+                    <li>Power</li>
+                    <li>Textiles</li>
+                    <li>Chemicals</li>
+                    <li>Pharmaceuticals</li>
+                    <li>Construction &amp; Real Estate</li>
+                    <li>Hospitality &amp; Retail</li>
+                    <li>IT &amp; Finance</li>
+                    <li>Logistics</li>
+                </ul>
+            </div>
         </div>
     </section>
     <section class="section method" id="method">

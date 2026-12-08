@@ -46,8 +46,8 @@
   text-align: left;
 }
 
-.rr-reviews-slider .testimonial-card-sketch > *,
-.rr-reviews-slider .tq > * {
+.rr-reviews-slider .testimonial-card-sketch>*,
+.rr-reviews-slider .tq>* {
   width: 100%;
   margin-inline: auto;
   text-align: left;
@@ -125,8 +125,8 @@
 .rr-reviews-slider__arrow {
   display: grid;
   place-items: center;
-  width: 46px;
-  height: 46px;
+  width: 52px;
+  height: 44px;
   padding: 0;
   border: 1px solid currentColor;
   border-radius: 50%;
