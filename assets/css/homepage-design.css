@@ -3441,20 +3441,24 @@ html {
 }
 #media .cio-card {
   display: grid;
-  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
-  align-items: center;
-  gap: clamp(32px, 6vw, 80px);
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
   max-width: 1080px;
   margin: 0 auto;
-  padding: clamp(28px, 5vw, 56px);
+  overflow: hidden;
   border: 1px solid rgba(216, 203, 180, 0.55);
-  background: rgba(var(--rr-white-rgb), 0.035);
+  background: var(--rr-navy);
   box-shadow: 0 24px 60px rgba(var(--rr-black-rgb), 0.25);
+}
+#media .cio-card__visual {
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+  background: rgba(var(--rr-black-rgb), 0.14);
 }
 #media .cio-card__cover {
   display: block;
-  width: min(100%, 300px);
-  margin-inline: auto;
+  width: 100%;
+  max-width: 350px;
 }
 #media .cio-card__cover img {
   display: block;
@@ -3464,105 +3468,83 @@ html {
   box-shadow: 0 20px 44px rgba(var(--rr-black-rgb), 0.35);
 }
 #media .cio-card__content {
+  align-self: center;
   min-width: 0;
+  padding: clamp(24px, 5vw, 65px);
+}
+#media .cio-card__eyebrow {
+  color: #d6c3a3;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+#media .cio-card__issue {
+  margin: 18px 0 0;
+  color: #e6d5b8;
+  font-size: 19px;
+  line-height: 1.4;
 }
 #media .cio-card__meta {
-  margin: 0 0 16px;
+  margin: 14px 0 0;
   color: #d6c3a3;
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  line-height: 1.5;
+  font-size: 12px;
+  letter-spacing: 1px;
+  line-height: 1.6;
 }
-#media .cio-card h3 {
-  margin: 0 0 18px;
+#media .cio-card h2 {
+  margin: 18px 0 0;
   color: var(--rr-white);
   font: 400 clamp(34px, 4vw, 52px)/1.12 Georgia, "Times New Roman", serif;
   letter-spacing: -0.035em;
 }
 #media .cio-card__description {
-  margin: 0;
-  color: var(--rr-mist);
-  font-size: 17px;
-  line-height: 1.7;
-}
-#media .cio-card__actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 16px 24px;
-  margin-top: 30px;
+  max-width: 48ch;
+  margin: 22px 0 28px;
+  color: #e0e4eb;
+  font-size: 16px;
+  line-height: 1.65;
 }
 #media .cio-card__button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 10px;
-  min-height: 48px;
-  padding: 13px 20px;
+  min-height: 46px;
+  padding: 13px 22px;
   border-radius: 4px;
   background: var(--rr-beige);
   color: var(--rr-navy);
   font-size: 14px;
-  font-weight: 800;
+  font-weight: 600;
   line-height: 1.35;
   transition: background-color 0.2s ease, transform 0.2s ease;
 }
 #media .cio-card__button:hover {
   transform: translateY(-2px);
-  background: #d6c3a3;
+  background: var(--rr-white);
   color: var(--rr-navy);
 }
 #media .cio-card__all {
-  color: var(--rr-mist);
-  font-size: 14px;
-  font-weight: 700;
-  text-underline-offset: 4px;
+  margin-top: 24px;
+  text-align: right;
 }
-#media .cio-card__all:hover {
-  color: var(--rr-white);
+#media .cio-card__all a {
+  color: #d6c3a3;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+#media .cio-card__all a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
 #media .cio-card__cover:focus-visible,
 #media .cio-card__button:focus-visible,
-#media .cio-card__all:focus-visible {
+#media .cio-card__all a:focus-visible {
   outline: 2px solid #d6c3a3;
   outline-offset: 4px;
-}
-#media .recognition-flipbook {
-  display: grid;
-  grid-template-columns: minmax(0, 400px) minmax(160px, 220px);
-  align-items: center;
-  justify-content: center;
-  gap: 28px;
-  margin-top: 48px;
-}
-#media .recognition-flipbook__viewer {
-  min-width: 0;
-  justify-self: center;
-}
-#media .recognition-flipbook ._df_thumb {
-  width: 400px;
-  max-width: 100%;
-}
-#media .recognition-flipbook__hint {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 8px;
-  color: #d6c3a3;
-  font: italic 22px/1.2 Georgia, "Times New Roman", serif;
-  transform: rotate(-3deg);
-}
-#media .recognition-flipbook__hint svg {
-  display: block;
-  width: 150px;
-  height: auto;
-  margin-left: -10px;
-  fill: none;
-  stroke: currentColor;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  stroke-width: 3;
 }
 #media > .video-feature--compact {
   padding-top: 48px;
@@ -3571,25 +3553,18 @@ html {
 @media (max-width: 700px) {
   #media .cio-card {
     grid-template-columns: 1fr;
-    gap: 28px;
+  }
+  #media .cio-card__visual {
     padding: 24px;
   }
-  #media .recognition-flipbook {
-    grid-template-columns: minmax(0, 400px);
-    gap: 12px;
+  #media .cio-card__cover {
+    max-width: 280px;
   }
-  #media .recognition-flipbook__hint {
-    flex-direction: row;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    font-size: 19px;
-    transform: none;
+  #media .cio-card__content {
+    padding: 26px;
   }
-  #media .recognition-flipbook__hint svg {
-    width: 110px;
-    margin: 0;
-    transform: rotate(90deg);
+  #media .cio-card__all {
+    text-align: left;
   }
   #media > .video-feature--compact {
     padding-top: 40px;
