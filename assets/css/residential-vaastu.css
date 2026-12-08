@@ -273,6 +273,12 @@
   background-image: url("../images/corporate-astro-vaastu/Hero.jpg");
 }
 
+.township-public-vaastu-page .residential-vaastu__compass-photo {
+  background-image: url("../images/township-vaastu/hero-section-township.jpg");
+  background-position: 50% 50%;
+  background-size: cover;
+}
+
 .residential-vaastu__compass-svg {
   position: absolute;
   inset: 0;
