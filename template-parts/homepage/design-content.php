@@ -3,6 +3,9 @@ if (!defined('ABSPATH')) {
     exit;
 }
 $homepage_design_assets = get_theme_file_uri('/assets/images/homepage-design');
+$homepage_publications_url = home_url('/about-us/page-publications/');
+$cio_story = get_page_by_path('the-cio-world-cover-story', OBJECT, 'journal');
+$cio_story_url = $cio_story ? get_permalink($cio_story) : home_url('/journal/the-cio-world-cover-story/');
 $homepage_gallery_query = new WP_Query([
     'post_type' => 'gallery',
     'post_status' => 'publish',
@@ -440,103 +443,101 @@ $homepage_upcoming_events = get_posts([
             <div class="section-heading">
                 <div>
                     <div class="eyebrow">07 / Recognition</div>
-                    <h2 class="serif">Author, researcher and a voice in the press</h2>
+                    <h2 class="serif">Author and a voice in the press</h2>
                 </div>
                 <p class="lead">Three books on Vaastu Shastra, mundane and sports astrology, and features in leading
                     Indian business and news publications.
                 </p>
             </div>
-            <div class="books-grid">
-                <figure class="books-photo"><img
-                        src="<?php echo esc_url($homepage_design_assets . '/books-ravirao-section.png'); ?>"
-                        alt="Dr. Ravi Rao seated in front of a bookshelf" width="2449"
-                        height="1417" loading="lazy" decoding="async" /></figure>
-                <ul class="book-list">
-                    <li>
-                        <article class="book">
-                            <a class="cover" href="<?php echo esc_url(home_url('/about-us/about-dr-ravi-rao/#books')); ?>"
-                                aria-label="About the book: A Nation’s Prophecy"><img
-                                    src="<?php echo esc_url($homepage_design_assets . '/book-nations-prophecy.jpg'); ?>"
-                                    alt="Cover of A Nation's Prophecy" width="429" height="570" loading="lazy"
-                                    decoding="async" /></a>
-                            <div class="bk-tx">
-                                <b><a class="book-title" href="<?php echo esc_url(home_url('/about-us/about-dr-ravi-rao/#books')); ?>">A Nation’s Prophecy</a></b>
-                                <em>Inclusive Methodology of Mundane Astrology</em>
-                                <span>A method for reading the astrology of nations and world events.</span>
-                                <div class="book-actions">
-                                    <a class="book-action book-action--about" href="<?php echo esc_url(home_url('/about-us/press-and-publications/')); ?>">About the book <span aria-hidden="true">→</span></a>
-                                    <a class="book-action book-action--amazon" href="https://www.amazon.in/dp/8192304965"
-                                        target="_blank" rel="noopener noreferrer" data-cta="book_nations_prophecy">Buy on Amazon <span aria-hidden="true">↗</span></a>
-                                </div>
+            <ul class="books-grid book-list">
+                <li>
+                    <article class="book">
+                        <a class="cover" href="<?php echo esc_url($homepage_publications_url . '#nations-prophecy'); ?>"
+                            aria-label="About the book: A Nation’s Prophecy"><img
+                                src="<?php echo esc_url($homepage_design_assets . '/book-nations-prophecy.jpg'); ?>"
+                                alt="Cover of A Nation's Prophecy" width="429" height="570" loading="lazy"
+                                decoding="async" /></a>
+                        <div class="bk-tx">
+                            <div class="book-heading">
+                                <h3 class="book-title"><a href="<?php echo esc_url($homepage_publications_url . '#nations-prophecy'); ?>">A Nation’s Prophecy</a></h3>
+                                <p class="book-subtitle">Inclusive Methodology of Mundane Astrology</p>
                             </div>
-                        </article>
-                    </li>
-                    <li>
-                        <article class="book">
-                            <a class="cover" href="<?php echo esc_url(home_url('/about-us/about-dr-ravi-rao/#books')); ?>"
-                                aria-label="About the book: Sports Astrology"><img
-                                    src="<?php echo esc_url($homepage_design_assets . '/book-sports-astrology.jpg'); ?>"
-                                    alt="Cover of Sports Astrology" width="435" height="573" loading="lazy"
-                                    decoding="async" /></a>
-                            <div class="bk-tx">
-                                <b><a class="book-title" href="<?php echo esc_url(home_url('/about-us/about-dr-ravi-rao/#books')); ?>">Sports Astrology</a></b>
-                                <em>The Inclusive Methodology of Game Analysis</em>
-                                <span>An astrological approach to analysing games and tournaments such as the World Cup, T-20 and IPL.</span>
-                                <div class="book-actions">
-                                    <a class="book-action book-action--about" href="<?php echo esc_url(home_url('/about-us/press-and-publications/')); ?>">About the book <span aria-hidden="true">→</span></a>
-                                    <a class="book-action book-action--amazon" href="https://www.amazon.in/dp/B0DTY7TDTY"
-                                        target="_blank" rel="noopener noreferrer" data-cta="book_sports_astrology">Buy on Amazon <span aria-hidden="true">↗</span></a>
-                                </div>
+                            <p class="book-description">A method for reading the astrology of nations and world events.</p>
+                            <div class="book-actions">
+                                <a class="book-action book-action--about" href="<?php echo esc_url($homepage_publications_url . '#nations-prophecy'); ?>">About the book <span aria-hidden="true">→</span></a>
+                                <a class="book-action book-action--amazon" href="https://www.amazon.in/dp/8192304965"
+                                    target="_blank" rel="noopener noreferrer" data-cta="book_nations_prophecy">Buy on Amazon <span aria-hidden="true">↗</span></a>
                             </div>
-                        </article>
-                    </li>
-                    <li>
-                        <article class="book">
-                            <a class="cover" href="<?php echo esc_url(home_url('/about-us/about-dr-ravi-rao/#books')); ?>"
-                                aria-label="About the book: Vaastu Shastra for Everyone"><img
-                                    src="<?php echo esc_url($homepage_design_assets . '/book-vaastu-everyone.jpg'); ?>"
-                                    alt="Cover of Vaastu Shastra for Everyone" width="435" height="552" loading="lazy"
-                                    decoding="async" /></a>
-                            <div class="bk-tx">
-                                <b><a class="book-title" href="<?php echo esc_url(home_url('/about-us/about-dr-ravi-rao/#books')); ?>">Vaastu Shastra for Everyone</a></b>
-                                <em>Dr. Ravi Rao’s</em>
-                                <span>Vaastu Shastra presented for every reader, not only for specialists.</span>
-                                <div class="book-actions">
-                                    <a class="book-action book-action--about" href="<?php echo esc_url(home_url('/about-us/press-and-publications/')); ?>">About the book <span aria-hidden="true">→</span></a>
-                                    <a class="book-action book-action--amazon" href="https://www.amazon.in/dp/8196245521"
-                                        target="_blank" rel="noopener noreferrer" data-cta="book_vaastu_everyone">Buy on Amazon <span aria-hidden="true">↗</span></a>
-                                </div>
+                        </div>
+                    </article>
+                </li>
+                <li>
+                    <article class="book">
+                        <a class="cover" href="<?php echo esc_url($homepage_publications_url . '#sports-astrology'); ?>"
+                            aria-label="About the book: Sports Astrology"><img
+                                src="<?php echo esc_url($homepage_design_assets . '/book-sports-astrology.jpg'); ?>"
+                                alt="Cover of Sports Astrology" width="435" height="573" loading="lazy"
+                                decoding="async" /></a>
+                        <div class="bk-tx">
+                            <div class="book-heading">
+                                <h3 class="book-title"><a href="<?php echo esc_url($homepage_publications_url . '#sports-astrology'); ?>">Sports Astrology</a></h3>
+                                <p class="book-subtitle">The Inclusive Methodology of Game Analysis</p>
                             </div>
-                        </article>
-                    </li>
-                </ul>
-            </div>
+                            <p class="book-description">An astrological approach to analysing games and tournaments such as the World Cup, T-20 and IPL.</p>
+                            <div class="book-actions">
+                                <a class="book-action book-action--about" href="<?php echo esc_url($homepage_publications_url . '#sports-astrology'); ?>">About the book <span aria-hidden="true">→</span></a>
+                                <a class="book-action book-action--amazon" href="https://www.amazon.in/dp/B0DTY7TDTY"
+                                    target="_blank" rel="noopener noreferrer" data-cta="book_sports_astrology">Buy on Amazon <span aria-hidden="true">↗</span></a>
+                            </div>
+                        </div>
+                    </article>
+                </li>
+                <li>
+                    <article class="book">
+                        <a class="cover" href="<?php echo esc_url($homepage_publications_url . '#vaastu-for-everyone'); ?>"
+                            aria-label="About the book: Vaastu Shastra for Everyone"><img
+                                src="<?php echo esc_url($homepage_design_assets . '/book-vaastu-everyone.jpg'); ?>"
+                                alt="Cover of Vaastu Shastra for Everyone" width="435" height="552" loading="lazy"
+                                decoding="async" /></a>
+                        <div class="bk-tx">
+                            <div class="book-heading">
+                                <h3 class="book-title"><a href="<?php echo esc_url($homepage_publications_url . '#vaastu-for-everyone'); ?>">Vaastu Shastra for Everyone</a></h3>
+                            </div>
+                            <p class="book-description">Vaastu Shastra presented for every reader, not only for specialists.</p>
+                            <div class="book-actions">
+                                <a class="book-action book-action--about" href="<?php echo esc_url($homepage_publications_url . '#vaastu-for-everyone'); ?>">About the book <span aria-hidden="true">→</span></a>
+                                <a class="book-action book-action--amazon" href="https://www.amazon.in/dp/8196245521"
+                                    target="_blank" rel="noopener noreferrer" data-cta="book_vaastu_everyone">Buy on Amazon <span aria-hidden="true">↗</span></a>
+                            </div>
+                        </div>
+                    </article>
+                </li>
+            </ul>
         </div>
     </section>
     <section class="recognition-press" id="media">
         <div class="wrap">
-            <div class="media-feature-layout">
-                <div class="media-collage" aria-label="Dr. Ravi Rao in the press">
-                    <figure class="mc mc-cover"><img
-                            src="<?php echo esc_url($homepage_design_assets . '/media-passion-cover.jpg'); ?>"
-                            alt="Passion Vista, Collector's Edition, December 2020: Dr. Ravi Rao on the cover"
-                            width="1000" height="978" loading="lazy" decoding="async" />
-                        <figcaption>Passion Vista · Cover story</figcaption>
-                    </figure>
-                    <figure class="mc mc-spread"><img
-                            src="<?php echo esc_url($homepage_design_assets . '/media-passion-spread.jpg'); ?>"
-                            alt="Passion Vista feature spread: The Most Admired Global Indians 2020" width="1000"
-                            height="800" loading="lazy" decoding="async" />
-                        <figcaption>The Most Admired Global Indians 2020</figcaption>
-                    </figure>
-                    <figure class="mc mc-book"><img
-                            src="<?php echo esc_url($homepage_design_assets . '/media-whoswho-book.jpg'); ?>"
-                            alt="Who's Who of the Industries coffee-table book featuring Dr. Ravi Rao" width="1000"
-                            height="958" loading="lazy" decoding="async" />
-                        <figcaption>Who’s Who of the Industries</figcaption>
-                    </figure>
+            <article class="cio-card">
+                <a class="cio-card__cover" href="<?php echo esc_url($cio_story_url); ?>"
+                    data-cta="home_cio_cover">
+                    <img src="<?php echo esc_url(content_url('/uploads/2026/11/mag-cio.png')); ?>"
+                        alt="The CIO World, 2026" width="700" height="901" loading="lazy" decoding="async" />
+                </a>
+                <div class="cio-card__content">
+                    <p class="cio-card__meta">Cover Story · The CIO World · March 2026</p>
+                    <h3>Dr. Ravi Rao: The Cosmic Architect</h3>
+                    <p class="cio-card__description">Cover story, The Impact Leaders 2026.</p>
+                    <div class="cio-card__actions">
+                        <a class="cio-card__button" href="<?php echo esc_url($cio_story_url); ?>"
+                            data-cta="home_cio_read">Read the Cover Story <span aria-hidden="true">→</span></a>
+                        <a class="cio-card__all" href="<?php echo esc_url($homepage_publications_url); ?>"
+                            data-cta="home_press_all">All press &amp; publications <span aria-hidden="true">→</span></a>
+                    </div>
                 </div>
-            </div>
+            </article>
+        </div>
+        <div class="wrap recognition-flipbook">
+            <?php echo do_shortcode('[dflip id="8564"][/dflip]'); ?>
         </div>
         <?php get_template_part('template-parts/sections/youtube-video', null, [
             'id' => 'featured-video',
@@ -550,7 +551,7 @@ $homepage_upcoming_events = get_posts([
             'cta_label' => 'home_youtube_play',
             'section_class' => 'video-feature video-feature--compact',
             'compact' => true,
-            'caption' => 'India’s industrial growth and Vaastu · Dr Ravi Rao - Vaastu Consultant, 2024.',
+            'caption' => 'India’s industrial growth and Vaastu · Dr. Ravi Rao – Vaastu Consultant, 2024.',
         ]); ?>
     </section>
     <section class="section research" id="research" aria-labelledby="research-title">
