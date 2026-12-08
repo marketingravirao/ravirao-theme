@@ -29,7 +29,7 @@ if (preg_match('~(?:youtube(?:-nocookie)?\.com/(?:watch\?(?:.*&)?v=|embed/|short
 }
 $rr_rv_is_video_file = (bool) preg_match('~\.(mp4|webm)(\?.*)?$~i', $rr_rv_video_url);
 $rr_rv_image = static function ($file) {
-  return get_theme_file_uri('/assets/images/residential-vaastu/' . $file);
+  return get_theme_file_uri('/assets/images/corporate-astro-vaastu/' . $file);
 };
 
 get_header();
@@ -135,7 +135,7 @@ get_header();
         <p class="residential-vaastu__text">Corporate Astro-Vaastu brings together Vaastu Shastra, Vedic Astrology and Numerology. It extends beyond the physical premises to encompass the enterprise, its activities, development cycles and strategic direction. Dr. Ravi Rao provides specialized solutions to revive struggling enterprises, strengthen established businesses, increase productivity and create favourable conditions for sustained profitability and corporate growth.</p>
       </div>
       <figure class="residential-vaastu__feature">
-        <img src="<?php echo esc_url($rr_rv_image('house-construction.jpg')); ?>" alt="<?php esc_attr_e('Corporate development reflecting the harmony of time and space', 'ravirao-theme'); ?>" loading="lazy" width="1500" height="1000">
+        <img src="<?php echo esc_url($rr_rv_image('01  The perspective.jpg')); ?>" alt="<?php esc_attr_e('Modern corporate building viewed from below', 'ravirao-theme'); ?>" loading="lazy" width="4000" height="6000">
         <figcaption>TIME <span aria-hidden="true">/</span> SPACE <span aria-hidden="true">/</span> ENTERPRISE</figcaption>
       </figure>
     </div>
@@ -156,11 +156,11 @@ get_header();
         </div>
       <?php elseif ($rr_rv_is_video_file) : ?>
         <div class="residential-vaastu__video">
-          <video src="<?php echo esc_url($rr_rv_video_url); ?>" poster="<?php echo esc_url($rr_rv_image('house-yellow.jpg')); ?>" controls playsinline preload="metadata"></video>
+          <video src="<?php echo esc_url($rr_rv_video_url); ?>" poster="<?php echo esc_url($rr_rv_image('Hero.jpg')); ?>" controls playsinline preload="metadata"></video>
         </div>
       <?php else : ?>
         <div class="residential-vaastu__video residential-vaastu__video--placeholder">
-          <img src="<?php echo esc_url($rr_rv_image('house-yellow.jpg')); ?>" alt="" loading="lazy" width="1500" height="997">
+          <img src="<?php echo esc_url($rr_rv_image('Hero.jpg')); ?>" alt="" loading="lazy" width="4833" height="3222">
           <p><?php esc_html_e('Video coming soon', 'ravirao-theme'); ?></p>
         </div>
       <?php endif; ?>
@@ -217,15 +217,15 @@ get_header();
       </div>
       <div class="residential-vaastu__space-grid">
         <article class="residential-vaastu__space-card">
-          <img src="<?php echo esc_url($rr_rv_image('villa-lawn.jpg')); ?>" alt="<?php esc_attr_e('New enterprise supported by a strong corporate foundation', 'ravirao-theme'); ?>" loading="lazy" width="1900" height="1263">
+          <img src="<?php echo esc_url($rr_rv_image('New Enterprises & Business Ventures.png')); ?>" alt="<?php esc_attr_e('Modern business office interior prepared for a new enterprise', 'ravirao-theme'); ?>" loading="lazy" width="1672" height="941">
           <div><h3 class="residential-vaastu__space-title">New Enterprises &amp; Business Ventures</h3><p class="residential-vaastu__space-description">Establishing new businesses on a sound Astro-Vaastu foundation, supporting successful operations and future development.</p></div>
         </article>
         <article class="residential-vaastu__space-card">
-          <img src="<?php echo esc_url($rr_rv_image('house-construction.jpg')); ?>" alt="<?php esc_attr_e('Established corporate group strengthening business performance', 'ravirao-theme'); ?>" loading="lazy" width="1500" height="1000">
+          <img src="<?php echo esc_url($rr_rv_image('Established Businesses & Corporate Groups.jpg')); ?>" alt="<?php esc_attr_e('Exterior of a modern corporate office building', 'ravirao-theme'); ?>" loading="lazy" width="4396" height="3412">
           <div><h3 class="residential-vaastu__space-title">Established Businesses &amp; Corporate Groups</h3><p class="residential-vaastu__space-description">Strengthening existing enterprises, enhancing productivity, improving performance and supporting sustained corporate growth.</p></div>
         </article>
         <article class="residential-vaastu__space-card">
-          <img src="<?php echo esc_url($rr_rv_image('house-yellow.jpg')); ?>" alt="<?php esc_attr_e('Enterprise recovering from operational challenges', 'ravirao-theme'); ?>" loading="lazy" width="1500" height="997">
+          <img src="<?php echo esc_url($rr_rv_image('Enterprises Facing Business Challenges.png')); ?>" alt="<?php esc_attr_e('Business professionals reviewing plans together', 'ravirao-theme'); ?>" loading="lazy" width="1774" height="887">
           <div><h3 class="residential-vaastu__space-title">Enterprises Facing Business Challenges</h3><p class="residential-vaastu__space-description">Specialized Astro-Vaastu solutions for operational difficulties, declining profitability, stagnation or significant transformation.</p></div>
         </article>
       </div>
@@ -260,7 +260,7 @@ get_header();
         </div>
       </div>
       <figure class="residential-vaastu__approach-visual">
-        <img src="<?php echo esc_url($rr_rv_image('villa-lawn.jpg')); ?>" alt="<?php esc_attr_e('Corporate environment reflecting integrated Astro-Vaastu guidance', 'ravirao-theme'); ?>" loading="lazy" width="1900" height="1263">
+        <img src="<?php echo esc_url($rr_rv_image('Dr. Ravi Rao’s Approach.png')); ?>" alt="<?php esc_attr_e('Dr. Ravi Rao reviewing a site plan during a consultation', 'ravirao-theme'); ?>" loading="lazy" width="807" height="1008">
         <figcaption>Integrated solutions for corporate stability and prosperity.</figcaption>
       </figure>
     </div>
