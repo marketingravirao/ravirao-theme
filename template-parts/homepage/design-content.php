@@ -136,14 +136,14 @@ $homepage_upcoming_events = get_posts([
             <div>
                 <div class="eyebrow">01 / DR. RAVI RAO</div>
                 <h2 class="serif">A legacy of wisdom, vision &amp; Astro-Vaastu excellence</h2>
-                <p class="lead">For more than 35 years, Dr. Ravi Rao has advised corporate leaders, industrialists,
-                    entrepreneurs and private clients in Astro-Vaastu, Vedic astrology and strategic consulting.</p>
-                <p class="lead">He is the founder of  and an author and teacher of Vaastu
-                    Shastra and Jyotisha.</p>
+                <p class="lead">Dr. Ravi Rao advises corporate leaders, industrialists, entrepreneurs and private
+                    clients in India and abroad on Astro-Vaastu, Vedic astrology and strategic decisions. He founded
+                    the Astro-Vaastu Research Centre in Ahmedabad, has written three books on Vaastu Shastra and
+                    Jyotisha, and teaches both disciplines to students and professionals.</p>
                 <div class="facts">
                     <div><b>35+</b><span>years of practice</span></div>
-                    <div><b>Founder</b><span></span></div>
-                    <div><b>Author</b><span>Vaastu Shastra &amp; Jyotisha</span></div>
+                    <div><b>Founder</b><span>Astro-Vaastu Research Centre</span></div>
+                    <div><b>3 books</b><span>on Vaastu Shastra and Jyotisha</span></div>
                 </div>
                 <div class="about-links"><a class="text-link"
                         href="<?php echo esc_url(home_url('/about-us/about-dr-ravi-rao/')); ?>" data-cta="about_profile">Read
