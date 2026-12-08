@@ -8,21 +8,21 @@ $homepage_gallery_query = new WP_Query([
     'post_status' => 'publish',
     'posts_per_page' => 3,
     'no_found_rows' => true,
-    'meta_query' => [
+    'tax_query' => [
         [
-            'key' => 'gallery_featured',
-            'value' => '1',
-            'compare' => '=',
+            'taxonomy' => 'journal_type',
+            'field' => 'slug',
+            'terms' => ['photo-album'],
         ],
+    ],
+    'meta_query' => [
         [
             'key' => '_thumbnail_id',
             'compare' => 'EXISTS',
         ],
     ],
-    'orderby' => [
-        'menu_order' => 'ASC',
-        'date' => 'DESC',
-    ],
+    'orderby' => 'date',
+    'order' => 'DESC',
 ]);
 $homepage_journal_query = new WP_Query([
     'post_type' => 'journal',
@@ -397,39 +397,36 @@ $homepage_upcoming_events = get_posts([
     </section>
 
     <?php if ($homepage_gallery_query->have_posts()) : ?>
-        <section class="section home-gallery" id="selected-engagements" hidden aria-labelledby="selected-engagements-title">
+        <section class="section home-gallery" id="selected-engagements" aria-labelledby="selected-engagements-title">
             <div class="wrap">
                 <div class="section-heading home-gallery__heading">
                     <div>
-                        <div class="eyebrow">05 / Selected engagements</div>
-                        <h2 class="serif" id="selected-engagements-title">Selected engagements</h2>
+                        <div class="eyebrow">05 / Gallery</div>
+                        <h2 class="serif" id="selected-engagements-title">In pictures</h2>
                     </div>
-                    <p class="lead">Selected projects, gatherings and milestones from Dr. Ravi Rao’s work.</p>
+                    <p class="lead">Recent moments from Dr. Rao's work, travels and life.</p>
                 </div>
                 <div class="home-gallery__grid">
                     <?php while ($homepage_gallery_query->have_posts()) : $homepage_gallery_query->the_post(); ?>
-                        <?php
-                        $homepage_gallery_types = get_the_terms(get_the_ID(), 'journal_type');
-                        $homepage_gallery_type = is_array($homepage_gallery_types) && !empty($homepage_gallery_types)
-                            ? $homepage_gallery_types[0]->name
-                            : __('Featured', 'ravirao-theme');
-                        ?>
                         <a class="home-gallery__card" href="<?php echo esc_url(get_permalink()); ?>">
                             <span class="home-gallery__media">
                                 <?php echo get_the_post_thumbnail(get_the_ID(), 'large', [
                                     'class' => 'home-gallery__image',
-                                    'alt' => get_the_title(),
+                                    'alt' => '',
                                     'loading' => 'lazy',
                                     'decoding' => 'async',
                                 ]); ?>
                             </span>
                             <span class="home-gallery__copy">
-                                <span class="home-gallery__type"><?php echo esc_html($homepage_gallery_type); ?></span>
                                 <span class="home-gallery__title"><?php echo esc_html(get_the_title()); ?></span>
-                                <span class="home-gallery__arrow" aria-hidden="true">↗</span>
+                                <span class="home-gallery__date"><?php echo esc_html(get_the_date('F Y')); ?></span>
                             </span>
                         </a>
                     <?php endwhile; ?>
+                </div>
+                <div class="home-gallery__footer">
+                    <a class="home-gallery__link" href="<?php echo esc_url(home_url('/gallery/')); ?>"
+                        data-cta="home_gallery_all">View the gallery <span aria-hidden="true">→</span></a>
                 </div>
             </div>
         </section>
