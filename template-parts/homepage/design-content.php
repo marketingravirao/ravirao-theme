@@ -256,7 +256,7 @@ $homepage_upcoming_events = get_posts([
                 <div class="eyebrow">03 / Method</div>
                 <h2 class="serif">Space and timing, in one advisory process</h2>
                 <p class="lead">Vaastu Shastra addresses where and how a space is planned. Jyotisha (Vedic astrology)
-                    addresses when key steps are taken. Dr. Rao brings both into one practical set of recommendations.</p>
+                    addresses when key steps are taken. Dr. Rao brings both together in one practical plan.</p>
                 <div class="steps">
                     <div class="step"><b>01</b>
                         <div>
@@ -298,26 +298,11 @@ $homepage_upcoming_events = get_posts([
         <div class="wrap philosophy-grid">
             <div>
                 <div class="eyebrow">04 / Philosophy</div>
-                <h2 class="serif">The timeless wisdom of Vaastu Shastra</h2>
-                <p class="lead">Vaastu Shastra considers the relationship between the built environment, natural
-                    elements and the organization of space. Its traditional principles offer a framework for planning
-                    spaces with greater awareness and harmony.</p>
+                <h2 class="serif">The five elements at the heart of Vaastu</h2>
+                <p class="lead">Vaastu Shastra governs the relationship between a building, the five elements and the
+                    directions of space. A plan that follows its principles brings stability, prosperity and harmony
+                    to everyone who lives or works in it.</p>
                 <div class="elements">
-                    <div class="element el-fire">
-                        <svg class="el-ic" viewBox="0 0 64 64" aria-hidden="true">
-                            <g class="f-out"><path d="M32 5c2 9 13 14 13 30a13 13 0 0 1-26 0c0-7 4-11 7-16 1 4 3 6 5 7 1-7 0-14 1-21z" /></g>
-                            <g class="f-in"><path class="fl" d="M32 33c2 4 6 6 6 11a6 6 0 0 1-12 0c0-3 2-5 3-8 1 2 2 3 3 3z" /></g>
-                            <circle class="sp sp1" cx="19" cy="22" r="1.7" /><circle class="sp sp2" cx="47" cy="26" r="1.5" /><circle class="sp sp3" cx="40" cy="12" r="1.3" />
-                        </svg>
-                        <b>Fire</b><small>Agni · SE</small>
-                    </div>
-                    <div class="element el-air">
-                        <svg class="el-ic" viewBox="0 0 64 64" aria-hidden="true">
-                            <g class="a-base"><path pathLength="100" d="M6 22h30a6 6 0 1 0-6-6" /><path pathLength="100" d="M6 34h40a7 7 0 1 1-7 7" /><path pathLength="100" d="M6 46h20a5 5 0 1 1-5 5" /></g>
-                            <path class="a-fl a1" pathLength="100" d="M6 22h30a6 6 0 1 0-6-6" /><path class="a-fl a2" pathLength="100" d="M6 34h40a7 7 0 1 1-7 7" /><path class="a-fl a3" pathLength="100" d="M6 46h20a5 5 0 1 1-5 5" />
-                        </svg>
-                        <b>Air</b><small>Vayu · NW</small>
-                    </div>
                     <div class="element el-earth">
                         <svg class="el-ic" viewBox="0 0 64 64" aria-hidden="true">
                             <rect class="e-base" x="11" y="11" width="42" height="42" rx="3" /><rect class="e-trace" pathLength="100" x="11" y="11" width="42" height="42" rx="3" />
@@ -333,6 +318,21 @@ $homepage_upcoming_events = get_posts([
                         </svg>
                         <b>Water</b><small>Jala · NE</small>
                     </div>
+                    <div class="element el-fire">
+                        <svg class="el-ic" viewBox="0 0 64 64" aria-hidden="true">
+                            <g class="f-out"><path d="M32 5c2 9 13 14 13 30a13 13 0 0 1-26 0c0-7 4-11 7-16 1 4 3 6 5 7 1-7 0-14 1-21z" /></g>
+                            <g class="f-in"><path class="fl" d="M32 33c2 4 6 6 6 11a6 6 0 0 1-12 0c0-3 2-5 3-8 1 2 2 3 3 3z" /></g>
+                            <circle class="sp sp1" cx="19" cy="22" r="1.7" /><circle class="sp sp2" cx="47" cy="26" r="1.5" /><circle class="sp sp3" cx="40" cy="12" r="1.3" />
+                        </svg>
+                        <b>Fire</b><small>Agni · SE</small>
+                    </div>
+                    <div class="element el-air">
+                        <svg class="el-ic" viewBox="0 0 64 64" aria-hidden="true">
+                            <g class="a-base"><path pathLength="100" d="M6 22h30a6 6 0 1 0-6-6" /><path pathLength="100" d="M6 34h40a7 7 0 1 1-7 7" /><path pathLength="100" d="M6 46h20a5 5 0 1 1-5 5" /></g>
+                            <path class="a-fl a1" pathLength="100" d="M6 22h30a6 6 0 1 0-6-6" /><path class="a-fl a2" pathLength="100" d="M6 34h40a7 7 0 1 1-7 7" /><path class="a-fl a3" pathLength="100" d="M6 46h20a5 5 0 1 1-5 5" />
+                        </svg>
+                        <b>Air</b><small>Vayu · NW</small>
+                    </div>
                     <div class="element el-space">
                         <svg class="el-ic" viewBox="0 0 64 64" aria-hidden="true">
                             <circle class="sp-r" cx="32" cy="32" r="22" /><circle class="sp-r" cx="32" cy="32" r="14" /><circle class="s-ping" cx="32" cy="32" r="8" />
@@ -342,8 +342,8 @@ $homepage_upcoming_events = get_posts([
                         <b>Space</b><small>Akasha · Centre</small>
                     </div>
                 </div>
-                <p class="elements-note">Each of the five elements is traditionally linked to a direction of the
-                    compass — the logic behind every plan reviewed in a consultation.</p>
+                <p class="elements-note">Each of the five elements governs a direction of the compass: the logic
+                    behind every plan Dr. Rao reviews.</p>
                 <a class="text-link" href="<?php echo esc_url(home_url('/about-us/about-vaastu/')); ?>"
                     data-cta="philosophy_vaastu">Explore About Vaastu →</a>
             </div>
@@ -385,11 +385,13 @@ $homepage_upcoming_events = get_posts([
         <div class="wrap red-statement-inner">
             <h2>Every project deserves a thoughtful beginning</h2>
             <div>
-                <p>From the first site plan to the final layout, explore Vaastu guidance tailored to the nature and
-                    scale of your development.</p>
-                <p class="rs-help">Not sure which consultation fits your project? <a class="rs-link"
-                        href="#business-enquiry" data-cta="band_consult">Describe it in a few lines</a> and the team
-                    will guide you to the right starting point.</p>
+                <p>From the first site plan to the final layout, Dr. Rao's guidance is fitted to the nature and scale
+                    of your development.</p>
+                <p class="rs-help">Not sure which consultation fits? Describe your project in a few lines, and the
+                    team will suggest the right starting point.</p>
+                <a class="btn red-statement__button" href="#business-enquiry" data-cta="home_band_describe">
+                    Describe your project <span aria-hidden="true">→</span>
+                </a>
             </div>
         </div>
     </section>

@@ -328,7 +328,7 @@ body {
 }
 .step p {
   margin: 0;
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.65;
   color: var(--rr-slate);
 }
@@ -394,16 +394,13 @@ body {
     display: block;
   }
   .elements {
-    grid-template-columns: repeat(5, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .element {
     padding: 12px 2px;
   }
   .element span {
     font-size: 24px;
-  }
-  .element b {
-    font-size: 9px;
   }
   .about-visual {
     height: 380px;
@@ -1016,17 +1013,10 @@ html {
 .red-statement p {
   margin-bottom: 14px;
 }
-.rs-link {
-  display: inline-block;
-  color: var(--rr-white);
-  font-weight: 800;
-  font-size: 13px;
-  border-bottom: 1px solid rgba(var(--rr-white-rgb), 0.69);
-  padding-bottom: 3px;
-  transition: border-color 0.2s;
-}
-.rs-link:hover {
-  border-color: var(--rr-white);
+.red-statement .red-statement__button {
+  margin-top: 6px;
+  background: var(--rr-white);
+  color: var(--rr-navy);
 }
 
 /* --- video: poster + play button in the service-page style --- */
@@ -1326,12 +1316,13 @@ html {
   --t: color-mix(in srgb, var(--c) 9%, var(--rr-white));
 }
 .element b {
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: 0.06em;
   color: var(--rr-navy);
 }
 .element small {
-  font-size: 9.5px;
+  display: block;
+  font-size: 13px;
   letter-spacing: 0.04em;
   color: var(--rr-muted-light);
 }
@@ -2741,9 +2732,6 @@ html {
   }
 }
 @media (max-width: 640px) {
-  .element small {
-    display: none;
-  }
   .el-ic {
     width: 36px;
     height: 36px;
@@ -2752,7 +2740,7 @@ html {
     padding: 12px 2px;
   }
   .elements {
-    grid-template-columns: repeat(5, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
@@ -2773,13 +2761,6 @@ html {
   border-top: 1px solid rgba(var(--rr-white-rgb), 0.33);
   font-size: 15px;
   line-height: 1.65;
-}
-.red-statement .rs-help .rs-link {
-  display: inline;
-  font-size: inherit;
-  font-weight: 800;
-  border-bottom: 1px solid var(--rr-white);
-  padding-bottom: 1px;
 }
 /* --- client logo strip --- */
 .logo-marquee {
