@@ -34,6 +34,7 @@
 .rr-reviews-slider .swiper-slide {
   display: flex;
   height: auto;
+  align-self: stretch;
   text-align: left;
 }
 
@@ -72,8 +73,7 @@
   text-align: left;
 }
 
-.rr-reviews-slider .testimonial-card-profile,
-.rr-reviews-slider .tq-by {
+.rr-reviews-slider .testimonial-card-profile {
   margin-top: 18px;
 }
 

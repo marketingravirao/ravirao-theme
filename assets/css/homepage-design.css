@@ -2171,6 +2171,11 @@ html {
   color: var(--rr-white);
   max-width: 760px;
 }
+.testi-actions {
+  position: relative;
+  margin-top: 28px;
+  text-align: center;
+}
 .testi-grid {
   position: relative;
   display: grid;
