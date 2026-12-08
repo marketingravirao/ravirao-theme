@@ -3970,7 +3970,6 @@ html {
 
 #media .cio-section-heading {
   display: block;
-  max-width: 1080px;
   margin: 0 auto 34px;
 }
 
@@ -4064,12 +4063,14 @@ html {
   gap: 10px;
   min-height: 38px;
   padding: 10px 22px;
+  border: 0;
   border-radius: 4px;
   background: var(--rr-beige);
   color: var(--rr-navy);
   font-size: 13px;
   font-weight: 800;
   line-height: 1.35;
+  cursor: pointer;
   transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
