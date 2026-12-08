@@ -1,13 +1,11 @@
 'use strict';
-var cioFlipbookTrigger = document.querySelector('#cio-cover-story-button .cio-card__button');
-if (cioFlipbookTrigger) {
-  cioFlipbookTrigger.setAttribute('role', 'button');
-  cioFlipbookTrigger.setAttribute('tabindex', '0');
-  cioFlipbookTrigger.addEventListener('keydown', function (event) {
-    if (event.key === 'Enter' || event.key === ' ') {
-      event.preventDefault();
-      cioFlipbookTrigger.click();
-    }
+var cioCoverStoryButton = document.getElementById('cio-cover-story-button');
+var cioFlipbookTrigger = document.querySelector('.cio-card__flipbook-trigger');
+if (cioCoverStoryButton && cioFlipbookTrigger) {
+  cioFlipbookTrigger.setAttribute('tabindex', '-1');
+  cioFlipbookTrigger.setAttribute('aria-hidden', 'true');
+  cioCoverStoryButton.addEventListener('click', function () {
+    cioFlipbookTrigger.click();
   });
 }
 

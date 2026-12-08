@@ -549,8 +549,10 @@ $homepage_upcoming_events = get_posts([
                     <div class="cio-card__meta">THE CIO WORLD · MARCH 2026 · ISSUE 09</div>
                     <h2 class="serif">Dr. Ravi Rao: The Cosmic Architect</h2>
                     <p class="cio-card__description">Featured on the cover of The CIO World’s March 2026 edition, highlighting his professional journey, work in Astro-Vaastu and vision for the future of traditional knowledge.</p>
-                    <div id="cio-cover-story-button" data-cta="home_cio_read">
-                        <?php echo do_shortcode('[dflip id="8564" type="thumb" class="cio-card__button"]Read the Cover Story →[/dflip]'); ?>
+                    <button class="cio-card__button" id="cio-cover-story-button" type="button"
+                        data-cta="home_cio_read">Read the Cover Story <span aria-hidden="true">→</span></button>
+                    <div class="cio-card__flipbook" aria-hidden="true">
+                        <?php echo do_shortcode('[dflip id="8564" type="thumb" class="cio-card__flipbook-trigger"]Read the Cover Story[/dflip]'); ?>
                     </div>
                 </div>
             </article>

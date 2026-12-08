@@ -4057,6 +4057,7 @@ html {
 }
 
 #media .cio-card__button {
+  appearance: none;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -4067,11 +4068,21 @@ html {
   border-radius: 4px;
   background: var(--rr-beige);
   color: var(--rr-navy);
+  font-family: inherit;
   font-size: 13px;
   font-weight: 800;
   line-height: 1.35;
   cursor: pointer;
   transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+#media .cio-card__flipbook {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 #media .cio-card__button:hover {
