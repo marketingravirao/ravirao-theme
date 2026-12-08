@@ -537,7 +537,7 @@ $homepage_upcoming_events = get_posts([
             </article>
         </div>
         <div class="wrap recognition-flipbook">
-            <?php echo do_shortcode('[dflip id="8564"][/dflip]'); ?>
+            <?php echo do_shortcode('[dflip id="8564" type="thumb"][/dflip]'); ?>
         </div>
         <?php get_template_part('template-parts/sections/youtube-video', null, [
             'id' => 'featured-video',

@@ -3529,11 +3529,17 @@ html {
   outline-offset: 4px;
 }
 #media .recognition-flipbook {
+  display: flex;
+  justify-content: center;
   margin-top: 48px;
 }
 #media .recognition-flipbook > * {
   max-width: 1080px;
   margin-inline: auto;
+}
+#media .recognition-flipbook ._df_thumb {
+  width: 220px;
+  max-width: 100%;
 }
 #media > .video-feature--compact {
   padding-top: 48px;
