@@ -107,6 +107,11 @@
   background-image: url("../images/corporate-astro-vaastu/Hero.jpg");
 }
 
+.township-public-vaastu-page .residential-vaastu__hero {
+  background-image: url("../images/township-vaastu/hero-section-township.jpg");
+  background-position: 50% 44%;
+}
+
 .residential-vaastu__hero::before {
   position: absolute;
   z-index: 0;
