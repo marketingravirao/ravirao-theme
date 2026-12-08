@@ -1,11 +1,20 @@
 'use strict';
 var cioCoverStoryButton = document.getElementById('cio-cover-story-button');
-var cioFlipbookTrigger = document.querySelector('.cio-card__flipbook-trigger');
-if (cioCoverStoryButton && cioFlipbookTrigger) {
-  cioFlipbookTrigger.setAttribute('tabindex', '-1');
-  cioFlipbookTrigger.setAttribute('aria-hidden', 'true');
+var cioCoverStoryDialog = document.getElementById('cio-cover-story-dialog');
+if (cioCoverStoryButton && cioCoverStoryDialog) {
+  var cioCoverStoryClose = cioCoverStoryDialog.querySelector('.cio-story-dialog__close');
+  if (cioCoverStoryClose) {
+    cioCoverStoryClose.addEventListener('click', function () {
+      cioCoverStoryDialog.close();
+    });
+  }
+  cioCoverStoryDialog.addEventListener('click', function (event) {
+    if (event.target === cioCoverStoryDialog) {
+      cioCoverStoryDialog.close();
+    }
+  });
   cioCoverStoryButton.addEventListener('click', function () {
-    cioFlipbookTrigger.click();
+    cioCoverStoryDialog.showModal();
   });
 }
 

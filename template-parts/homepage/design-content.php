@@ -551,9 +551,16 @@ $homepage_upcoming_events = get_posts([
                     <p class="cio-card__description">Featured on the cover of The CIO World’s March 2026 edition, highlighting his professional journey, work in Astro-Vaastu and vision for the future of traditional knowledge.</p>
                     <button class="cio-card__button" id="cio-cover-story-button" type="button"
                         data-cta="home_cio_read">Read the Cover Story <span aria-hidden="true">→</span></button>
-                    <div class="cio-card__flipbook" aria-hidden="true">
-                        <?php echo do_shortcode('[dflip id="8564" type="thumb" class="cio-card__flipbook-trigger"]Read the Cover Story[/dflip]'); ?>
-                    </div>
+                    <dialog class="cio-story-dialog" id="cio-cover-story-dialog" aria-label="The CIO World cover story">
+                        <div class="cio-story-dialog__panel">
+                            <button class="cio-story-dialog__close" type="button" aria-label="Close cover story">&times;</button>
+                            <iframe
+                                src="https://magazine.thecioworldmedia.com/2026/the-impact-leaders-2026-march2026/"
+                                title="The Impact Leaders 2026, March 2026"
+                                width="400" height="300" frameborder="0" scrolling="no"
+                                marginwidth="0" marginheight="0" allowfullscreen loading="lazy"></iframe>
+                        </div>
+                    </dialog>
                 </div>
             </article>
             <div class="cio-card__all">
