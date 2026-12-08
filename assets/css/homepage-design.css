@@ -390,9 +390,7 @@ body .ravirao-homepage h3.serif {
 .element b {
   font-size: 10px;
 }
-.journal {
-  background: var(--rr-surface);
-}
+
 @media (max-width: 1000px) {
   .about-grid,
   .method-grid,
@@ -1943,9 +1941,15 @@ html {
   min-width: 0;
   flex-direction: column;
   overflow: hidden;
-  background: var(--rr-white);
+  width: 100%;
+  padding: 0;
   border: 1px solid rgba(var(--rr-navy-rgb), 0.1);
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  background: var(--rr-white);
   box-shadow: 0 8px 24px rgba(var(--rr-navy-rgb), 0.06);
+  cursor: pointer;
   transition:
     transform 0.25s,
     box-shadow 0.25s;
@@ -2833,9 +2837,6 @@ html {
   background: var(--rr-navy);
 }
 .about {
-  background: var(--rr-white);
-}
-.philosophy {
   background: var(--rr-white);
 }
 .method {

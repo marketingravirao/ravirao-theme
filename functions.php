@@ -117,6 +117,7 @@ add_action('wp_enqueue_scripts', function () {
 
     if (is_front_page() || is_page_template('front-page.php')) {
         ravirao_theme_style('ravirao-theme-homepage', '/assets/css/homepage-design.css', ['ravirao-theme-base']);
+        ravirao_theme_style('ravirao-theme-journal', '/assets/css/journal.css', ['ravirao-theme-homepage']);
         wp_enqueue_style(
             'ravirao-videojs-global',
             'https://cdn.jsdelivr.net/npm/@videojs/cdn@10.7.1/global.css',
@@ -125,6 +126,7 @@ add_action('wp_enqueue_scripts', function () {
         );
         ravirao_theme_style('ravirao-theme-travel-calendar', '/assets/css/travel-calendar.css', ['ravirao-theme-homepage']);
         ravirao_theme_script('ravirao-theme-homepage', '/assets/js/homepage-design.js');
+        ravirao_theme_script('ravirao-theme-journal', '/assets/js/journal.js');
         wp_enqueue_script('leadconnector-form-embed');
     } elseif (is_page_template('templates/education.php') || is_singular('education')) {
         ravirao_theme_style('ravirao-theme-education', '/assets/css/education.css', ['ravirao-theme-base']);

@@ -415,7 +415,10 @@ $homepage_upcoming_events = get_posts([
                 </div>
                 <div class="home-gallery__grid">
                     <?php while ($homepage_gallery_query->have_posts()) : $homepage_gallery_query->the_post(); ?>
-                        <a class="home-gallery__card" href="<?php echo esc_url(get_permalink()); ?>">
+                        <button class="home-gallery__card" type="button"
+                            data-rrj-image-popup="<?php echo esc_url(get_the_post_thumbnail_url(get_the_ID(), 'full')); ?>"
+                            data-rrj-image-alt="<?php echo esc_attr(get_the_title()); ?>"
+                            aria-label="<?php echo esc_attr(sprintf(__('View image: %s', 'ravirao-theme'), get_the_title())); ?>">
                             <span class="home-gallery__media">
                                 <?php echo get_the_post_thumbnail(get_the_ID(), 'large', [
                                     'class' => 'home-gallery__image',
@@ -428,7 +431,7 @@ $homepage_upcoming_events = get_posts([
                                 <span class="home-gallery__title"><?php echo esc_html(get_the_title()); ?></span>
                                 <span class="home-gallery__date"><?php echo esc_html(get_the_date('F Y')); ?></span>
                             </span>
-                        </a>
+                        </button>
                     <?php endwhile; ?>
                 </div>
                 <div class="home-gallery__footer">
