@@ -26,14 +26,8 @@ document.querySelectorAll('.video-frame[data-youtube-id]').forEach(function (fra
 
 document.querySelectorAll('.home-film__frame[data-playback-id]').forEach(function (frame) {
   var playButton = frame.querySelector('.home-film__play');
-  var cover = frame.querySelector('.home-film__cover');
   var playbackId = frame.getAttribute('data-playback-id');
   if (!playButton || !playbackId) return;
-  function resizeCover() {
-    if (cover) cover.style.transform = 'scale(' + (frame.clientWidth / 1920) + ')';
-  }
-  resizeCover();
-  window.addEventListener('resize', resizeCover, { passive: true });
   playButton.disabled = false;
   var playerModulesPromise;
   playButton.addEventListener('click', function () {
@@ -79,7 +73,6 @@ document.querySelectorAll('.home-film__frame[data-playback-id]').forEach(functio
       video.setAttribute('preload', 'metadata');
       skin.appendChild(video);
       player.appendChild(skin);
-      window.removeEventListener('resize', resizeCover);
       frame.replaceChildren(player);
     }).catch(function (error) {
       playButton.disabled = false;

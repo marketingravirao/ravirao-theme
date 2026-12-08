@@ -116,7 +116,7 @@ $homepage_upcoming_events = get_posts([
                 <h2 class="serif" id="home-film-title">The Work, Principles and Vision</h2>
             </div>
             <div class="home-film__frame" data-playback-id="8c2ZWhMPD8YIniVI3A100f3Wf1cw9PiRiFndFgiNtlmA">
-                <iframe class="home-film__cover" src="<?php echo esc_url(get_theme_file_uri('/design/main-video-home-page/main-video-cover.html')); ?>" title="Dr. Ravi Rao film cover artwork" aria-hidden="true" tabindex="-1" loading="lazy"></iframe>
+                <img class="home-film__cover" src="<?php echo esc_url(get_theme_file_uri('/assets/images/main-video-cover.webp')); ?>" alt="" aria-hidden="true" loading="lazy" decoding="async">
                 <button class="home-film__play" type="button" aria-label="Watch the film" data-cta="home_film_play" disabled>
                     <span class="home-film__play-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg></span>
                     <span class="home-film__label">Watch the film</span>
