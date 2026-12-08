@@ -154,7 +154,7 @@ if ($section_args['variant'] === 'homepage-design') :
         </div>
       </div>
       <div class="wrap testi-actions">
-        <a class="btn" href="#business-enquiry" data-cta="home_testimonials_cta">
+        <a class="btn btn--consultation" href="#business-enquiry" data-cta="home_testimonials_cta">
           Request a Private Consultation <span aria-hidden="true">→</span>
         </a>
       </div>

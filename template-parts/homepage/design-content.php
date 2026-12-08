@@ -104,7 +104,7 @@ $homepage_upcoming_events = get_posts([
                 <p class="hero-regions">Advising clients in India, the UAE, the UK, the USA, Canada, Australia, Africa
                     and South-East Asia.</p>
                 <div class="hero-actions">
-                    <a class="btn" href="#business-enquiry" data-cta="hero_primary">Request a Private Consultation</a>
+                    <a class="btn btn--consultation" href="#business-enquiry" data-cta="hero_primary">Request a Private Consultation</a>
                     <a class="hero-text-link" href="#method" data-cta="hero_method">See How We Work <span aria-hidden="true">&rarr;</span></a>
                 </div>
                 <p class="hero-assurance">Confidential &middot; On site or remote &middot; Works alongside your architects</p>
@@ -126,7 +126,7 @@ $homepage_upcoming_events = get_posts([
                 </button>
             </div>
             <div class="home-film__action">
-                <a class="btn" href="#business-enquiry" data-cta="home_film_consult">Request a Private Consultation</a>
+                <a class="btn btn--consultation" href="#business-enquiry" data-cta="home_film_consult">Request a Private Consultation</a>
             </div>
         </div>
     </section>
@@ -517,6 +517,10 @@ $homepage_upcoming_events = get_posts([
     </section>
     <section class="recognition-press" id="media">
         <div class="wrap">
+            <header class="cio-section-heading" aria-labelledby="cio-section-title">
+                <p class="eyebrow">Press &amp; Publications</p>
+                <h2 class="serif" id="cio-section-title">In the Media</h2>
+            </header>
             <article class="cio-card">
                 <div class="cio-card__visual">
                     <a class="cio-card__cover" href="<?php echo esc_url($cio_story_url); ?>"

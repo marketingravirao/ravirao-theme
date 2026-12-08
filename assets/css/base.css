@@ -19,34 +19,18 @@
 }
 
 @font-face {
-    font-family: "Georgia";
-    src: url("../fonts/georgia/georgia-2/georgia.ttf") format("truetype");
+    font-family: "Instrument Serif";
+    src: url("../fonts/Instrument-serif/InstrumentSerif-Regular.ttf") format("truetype");
     font-style: normal;
     font-weight: 400;
     font-display: swap;
 }
 
 @font-face {
-    font-family: "Georgia";
-    src: url("../fonts/georgia/georgia-2/georgiab.ttf") format("truetype");
-    font-style: normal;
-    font-weight: 700;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: "Georgia";
-    src: url("../fonts/georgia/georgia-2/georgiai.ttf") format("truetype");
+    font-family: "Instrument Serif";
+    src: url("../fonts/Instrument-serif/InstrumentSerif-Italic.ttf") format("truetype");
     font-style: italic;
     font-weight: 400;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: "Georgia";
-    src: url("../fonts/georgia/georgia-2/georgiaz.ttf") format("truetype");
-    font-style: italic;
-    font-weight: 700;
     font-display: swap;
 }
 
@@ -182,7 +166,7 @@
     --background-color: var(--rr-white);
     --accent-color: var(--rr-coral);
     --font-body: "Satoshi", sans-serif;
-    --font-serif: "Georgia", Georgia, serif;
+    --font-serif: "Instrument Serif", serif;
     --font-size-base: 16px;
     --line-height-base: 1.6;
     --rr-section-soft: linear-gradient(
