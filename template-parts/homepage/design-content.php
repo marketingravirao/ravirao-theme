@@ -535,9 +535,9 @@ $homepage_upcoming_events = get_posts([
                 <div class="cio-card__visual">
                     <a class="cio-card__cover" href="<?php echo esc_url($cio_story_url); ?>"
                         data-cta="home_cio_cover">
-                        <img src="<?php echo esc_url(content_url('/uploads/2026/11/mag-cio.png')); ?>"
+                        <img src="<?php echo esc_url(get_theme_file_uri('/assets/images/homepage-design/cio-cover-photo.png')); ?>"
                             alt="The CIO World, The Impact Leaders 2026, March issue 09, featuring Dr. Ravi Rao on the cover"
-                            width="700" height="901" loading="lazy" decoding="async" />
+                            width="840" height="1105" loading="lazy" decoding="async" />
                     </a>
                 </div>
                 <div class="cio-card__content">
