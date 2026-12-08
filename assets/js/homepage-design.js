@@ -29,11 +29,42 @@ document.querySelectorAll('.home-film__frame[data-playback-id]').forEach(functio
   var cover = frame.querySelector('.home-film__cover');
   var playbackId = frame.getAttribute('data-playback-id');
   if (!playButton || !playbackId) return;
-  function resizeCover() {
-    if (cover) cover.style.transform = 'scale(' + (frame.clientWidth / 1920) + ')';
+  var streamUrl = 'https://stream.mux.com/' + encodeURIComponent(playbackId) + '.m3u8';
+  function showStreamLink(message, error) {
+    var status = document.createElement('div');
+    status.className = 'home-film__error';
+    status.setAttribute('role', 'alert');
+    var text = document.createElement('p');
+    text.textContent = message;
+    var link = document.createElement('a');
+    link.href = streamUrl;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.textContent = 'Open the film stream';
+    status.appendChild(text);
+    status.appendChild(link);
+    frame.replaceChildren(status);
+    if (error) window.console.error(error);
   }
-  resizeCover();
-  window.addEventListener('resize', resizeCover, { passive: true });
+  function showNativeFallback(error) {
+    var video = document.createElement('video');
+    video.className = 'home-film__native-fallback';
+    video.controls = true;
+    video.playsInline = true;
+    video.preload = 'metadata';
+    if (cover) video.poster = cover.currentSrc || cover.src;
+    video.addEventListener('error', function () {
+      showStreamLink('The film could not be played here.', error || video.error);
+    }, { once: true });
+
+    if (video.canPlayType('application/vnd.apple.mpegurl') || video.canPlayType('application/x-mpegURL')) {
+      video.src = streamUrl;
+      frame.replaceChildren(video);
+      video.play().catch(function () {});
+    } else {
+      showStreamLink('The video player could not be loaded. Open the film stream in a compatible player.', error);
+    }
+  }
   playButton.disabled = false;
   var playerModulesPromise;
   playButton.addEventListener('click', function () {
@@ -66,33 +97,28 @@ document.querySelectorAll('.home-film__frame[data-playback-id]').forEach(functio
     }
 
     playerModulesPromise.then(function () {
+      if (!customElements.get('video-player') || !customElements.get('video-skin') || !customElements.get('mux-video')) {
+        throw new Error('The video player components were not registered.');
+      }
       var player = document.createElement('video-player');
       var skin = document.createElement('video-skin');
       var video = document.createElement('mux-video');
 
       player.setAttribute('aria-label', 'Dr. Ravi Rao — film');
       skin.className = 'home-film__skin';
-      video.setAttribute('src', 'https://stream.mux.com/' + encodeURIComponent(playbackId) + '.m3u8');
+      video.setAttribute('src', streamUrl);
       video.setAttribute('playsinline', '');
       video.setAttribute('crossorigin', 'anonymous');
       video.setAttribute('autoplay', '');
       video.setAttribute('preload', 'metadata');
+      video.addEventListener('error', function (error) {
+        showNativeFallback(error);
+      }, { once: true });
       skin.appendChild(video);
       player.appendChild(skin);
-      window.removeEventListener('resize', resizeCover);
       frame.replaceChildren(player);
     }).catch(function (error) {
-      playButton.disabled = false;
-      playButton.removeAttribute('aria-busy');
-      var status = frame.querySelector('.home-film__error');
-      if (!status) {
-        status = document.createElement('span');
-        status.className = 'home-film__error';
-        status.setAttribute('role', 'alert');
-        frame.appendChild(status);
-      }
-      status.textContent = 'The video player could not be loaded. Please try again.';
-      window.console.error(error);
+      showNativeFallback(error);
     });
   });
 });
