@@ -3987,7 +3987,6 @@ html {
 #media .cio-card {
   display: grid;
   grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
-  max-width: 1080px;
   margin: 0 auto;
   overflow: hidden;
   border: 1px solid rgba(216, 203, 180, 0.55);
