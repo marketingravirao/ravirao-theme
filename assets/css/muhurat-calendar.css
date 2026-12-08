@@ -161,7 +161,7 @@
   border-radius: 50%;
   background: radial-gradient(circle at 35% 25%, var(--rr-coral-light), var(--rr-coral-dark) 78%);
   color: var(--rr-white);
-  font-family: Georgia, serif;
+  font-family: "Instrument Serif", serif;
   font-size: clamp(42px, 6vw, 72px);
   box-shadow: 0 12px 40px rgba(var(--rr-coral-rgb), 0.24);
 }

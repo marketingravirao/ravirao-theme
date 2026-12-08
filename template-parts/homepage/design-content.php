@@ -9,7 +9,7 @@ $cio_story_url = $cio_story ? get_permalink($cio_story) : home_url('/journal/the
 $homepage_gallery_query = new WP_Query([
     'post_type' => 'gallery',
     'post_status' => 'publish',
-    'posts_per_page' => 3,
+    'posts_per_page' => 4,
     'no_found_rows' => true,
     'tax_query' => [
         [
@@ -30,7 +30,7 @@ $homepage_gallery_query = new WP_Query([
 $homepage_journal_query = new WP_Query([
     'post_type' => 'journal',
     'post_status' => 'publish',
-    'posts_per_page' => 3,
+    'posts_per_page' => 4,
     'no_found_rows' => true,
     'ignore_sticky_posts' => true,
     'tax_query' => [
@@ -38,6 +38,12 @@ $homepage_journal_query = new WP_Query([
             'taxonomy' => 'journal_type',
             'field' => 'slug',
             'terms' => ['article'],
+        ],
+        [
+            'taxonomy' => 'journal_type',
+            'field' => 'slug',
+            'terms' => ['press'],
+            'operator' => 'NOT IN',
         ],
     ],
     'orderby' => 'date',
@@ -567,23 +573,23 @@ $homepage_upcoming_events = get_posts([
                     <p class="eyebrow">08 / Research &amp; Teaching</p>
                     <h2 class="serif" id="research-title">A practice that also trains the next generation</h2>
                 </div>
-                <p class="research__lead">Through , Dr. Rao teaches the methodology behind his consultations to students, architects and designers worldwide.</p>
+                <p class="research__lead">Dr. Rao teaches the methodology behind his consultations to students, architects and designers worldwide.</p>
             </header>
             <div class="research-grid">
                 <article class="research-card research-card--featured">
-                    <h3>Vaastu Education</h3>
+                    <h3>Vaastu Courses</h3>
                     <p>For architects, designers, developers and homeowners who want to apply Vaastu principles with rigour.</p>
-                    <a class="research-card__link" href="<?php echo esc_url(home_url('#')); ?>" data-cta="home_edu_vaastu">Explore Vaastu education <span aria-hidden="true">→</span></a>
+                    <a class="research-card__link" href="<?php echo esc_url(home_url('/education/')); ?>" data-cta="home_edu_vaastu">Register your interest <span aria-hidden="true">→</span></a>
                 </article>
                 <article class="research-card research-card--featured">
-                    <h3>Jyotish Education</h3>
+                    <h3>Jyotish Courses</h3>
                     <p>Structured, multilingual programmes in Vedic astrology, from foundations to predictive methods.</p>
-                    <a class="research-card__link" href="<?php echo esc_url(home_url('/education/jyotish-courses/')); ?>" data-cta="home_edu_jyotish">Explore Jyotish courses <span aria-hidden="true">→</span></a>
+                    <a class="research-card__link" href="<?php echo esc_url(home_url('/education/jyotish-courses/')); ?>" data-cta="home_edu_jyotish">Explore Jyotish Courses <span aria-hidden="true">→</span></a>
                 </article>
                 <article class="research-card research-card--featured">
-                    <h3>Seminars for Organisations</h3>
-                    <p>Briefings for boards, industry associations and professional bodies, led by Dr. Rao.</p>
-                    <a class="research-card__link" href="<?php echo esc_url(home_url('#')); ?>" data-cta="home_edu_seminars">Invite Dr. Rao to speak <span aria-hidden="true">→</span></a>
+                    <h3>Workshops &amp; Seminars</h3>
+                    <p>Focused workshops on Jyotish and Vaastu, led by Dr. Rao. Tell us what you would like to learn, and we will let you know when the next one opens.</p>
+                    <a class="research-card__link" href="<?php echo esc_url(home_url('/education/')); ?>" data-cta="home_edu_workshops">Suggest a topic <span aria-hidden="true">→</span></a>
                 </article>
             </div>
             <p class="research__article"><a href="<?php echo esc_url(home_url('/education/#disciplines')); ?>" data-cta="home_edu_article">Why study Vaastu and Jyotish <span aria-hidden="true">→</span></a></p>
@@ -594,7 +600,7 @@ $homepage_upcoming_events = get_posts([
             <div class="section-heading">
                 <div>
                     <div class="eyebrow">09 / Journal</div>
-                    <h2 class="serif" id="journal-title">Latest articles &amp; upcoming events</h2>
+                    <h2 class="serif" id="journal-title"><?php echo !empty($homepage_upcoming_events) ? esc_html__('Latest articles & upcoming events', 'ravirao-theme') : esc_html__('Latest articles', 'ravirao-theme'); ?></h2>
                 </div>
             </div>
             <?php $homepage_journal_has_more = $homepage_journal_query->post_count > 1; ?>
@@ -626,7 +632,7 @@ $homepage_upcoming_events = get_posts([
                     <?php if ($homepage_journal_has_more) : ?>
                         <div class="journal-more">
                             <h3 class="journal-subheading">More articles</h3>
-                            <div class="journal-more-grid">
+                            <div class="journal-more-grid journal-more-grid--<?php echo esc_attr((string) min(3, $homepage_journal_query->post_count - 1)); ?>">
                                 <?php while ($homepage_journal_query->have_posts()) : $homepage_journal_query->the_post(); ?>
                                     <?php
                                     $journal_post_id = get_the_ID();
@@ -646,7 +652,7 @@ $homepage_upcoming_events = get_posts([
                                             <time datetime="<?php echo esc_attr(get_the_date(DATE_W3C, $journal_post_id)); ?>"><?php echo esc_html(get_the_date('j F Y', $journal_post_id)); ?></time>
                                             <h4><a href="<?php echo esc_url(get_permalink($journal_post_id)); ?>"><?php echo esc_html(get_the_title($journal_post_id)); ?></a></h4>
                                             <?php if ($journal_excerpt !== '') : ?><p><?php echo esc_html($journal_excerpt); ?></p><?php endif; ?>
-                                            <a class="journal-card__link" href="<?php echo esc_url(get_permalink($journal_post_id)); ?>">Read article <span aria-hidden="true">→</span></a>
+                                            <a class="journal-card__link" href="<?php echo esc_url(get_permalink($journal_post_id)); ?>">Read the article <span aria-hidden="true">→</span></a>
                                         </div>
                                     </article>
                                 <?php endwhile; ?>

@@ -3,7 +3,7 @@
  position:relative;overflow:hidden;color:var(--jh-cream);
  --jh-stage-h:calc(min(100vw,620px) * .9037);
  background:radial-gradient(62% 56% at 74% 46%,rgba(255,206,150,.20),rgba(255,206,150,0) 70%),radial-gradient(80% 70% at 10% 14%,rgba(104,96,190,.38),rgba(104,96,190,0) 70%),linear-gradient(180deg,#151d45 0%,#202b5e 24%,#333b78 48%,#4c457f 66%,#7b5585 80%,#a56280 86%,#6b4474 94%,#2b1b4a 100%);
- font-family:'Source Serif 4','Source Serif Pro',Georgia,'Times New Roman',serif}
+ font-family:'Source Serif 4','Source Serif Pro',"Instrument Serif",'Times New Roman',serif}
 .jyotisha-hero *{box-sizing:border-box}
 .jyotisha-hero__inner{position:relative;z-index:2;max-width:1320px;margin:0 auto;padding:72px clamp(20px,5vw,56px) 62px;min-height:680px;display:flex;flex-direction:column;justify-content:center}
 .jyotisha-hero__copy{max-width:min(46%,640px)}
@@ -151,7 +151,7 @@
 }
 
 .rr-education-page .jyotisha-hero__title {
-  font-family: "Source Serif 4", Georgia, "Times New Roman", serif !important;
+  font-family: "Source Serif 4", "Instrument Serif", "Times New Roman", serif !important;
   font-size: clamp(40px, 4.9vw, 100px) !important;
   line-height: 1.03 !important;
 }

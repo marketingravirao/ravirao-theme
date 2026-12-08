@@ -35,7 +35,7 @@ $media = [
 $blogs = [
     [
         'date' => 'July 3, 2024',
-        'title' => 'From Soil to Soul: The Untold Power of Bhoomi Poojan in Vastu Shastra',
+        'title' => 'From Soil to Soul: The Untold Power of Bhoomi Poojan in Vaastu Shastra',
         'description' => 'Discover why Bhoomi Poojan is the spiritual foundation of every auspicious construction and how it connects the energies of land, cosmos, and you.',
         'url' => home_url('/from-soil-to-soul-the-untold-power-of-bhoomi-poojan-in-vastu-shastra/'),
     ],

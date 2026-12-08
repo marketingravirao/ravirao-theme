@@ -49,7 +49,7 @@ if ($rrtc_plugin_available) {
         $rrtc_category_id = (int) $rrtc_category->category_id;
         $rrtc_category_slug = sanitize_title($rrtc_category->category_name);
         $rrtc_categories_by_id[$rrtc_category_id] = [
-            'name' => $rrtc_category->category_name,
+            'name' => $rrtc_category_slug === 'hometown' ? __('Ahmedabad', 'ravirao-theme') : $rrtc_category->category_name,
             'slug' => $rrtc_category_slug,
             'color' => sanitize_hex_color($rrtc_category->category_color),
         ];
@@ -170,15 +170,15 @@ $rrtc_url = function ($month_start, $category_id = 0) use ($rrtc_page_url, $rrtc
   <?php if ($rrtc_plugin_available) : ?>
     <div class="tc-card">
       <div class="tc-bar">
-        <h3 class="tc-month" aria-live="polite"><?php echo esc_html(wp_date('F Y', $rrtc_month_start->getTimestamp())); ?></h3>
+        <h3 class="tc-month"><?php echo esc_html(wp_date('F Y', $rrtc_month_start->getTimestamp())); ?></h3>
         <nav class="tc-nav" aria-label="<?php esc_attr_e('Travel calendar month navigation', 'ravirao-theme'); ?>">
-          <a href="<?php echo $rrtc_url($rrtc_month_start->modify('-1 month'), $rrtc_selected_category); ?>" aria-label="<?php esc_attr_e('Previous month', 'ravirao-theme'); ?>">‹</a>
-          <a href="<?php echo $rrtc_url($rrtc_today->modify('first day of this month'), $rrtc_selected_category); ?>"><?php esc_html_e('Today', 'ravirao-theme'); ?></a>
-          <a href="<?php echo $rrtc_url($rrtc_month_start->modify('+1 month'), $rrtc_selected_category); ?>" aria-label="<?php esc_attr_e('Next month', 'ravirao-theme'); ?>">›</a>
+          <a href="<?php echo $rrtc_url($rrtc_month_start->modify('-1 month'), $rrtc_selected_category); ?>" rel="nofollow" aria-label="<?php esc_attr_e('Previous month', 'ravirao-theme'); ?>">‹</a>
+          <a href="<?php echo $rrtc_url($rrtc_today->modify('first day of this month'), $rrtc_selected_category); ?>" rel="nofollow"><?php esc_html_e('Today', 'ravirao-theme'); ?></a>
+          <a href="<?php echo $rrtc_url($rrtc_month_start->modify('+1 month'), $rrtc_selected_category); ?>" rel="nofollow" aria-label="<?php esc_attr_e('Next month', 'ravirao-theme'); ?>">›</a>
         </nav>
       </div>
       <div class="tc-chips" role="group" aria-label="<?php esc_attr_e('Filter events by category', 'ravirao-theme'); ?>">
-        <a href="<?php echo $rrtc_url($rrtc_month_start); ?>" <?php echo $rrtc_selected_category ? '' : 'aria-current="true"'; ?>><?php esc_html_e('All categories', 'ravirao-theme'); ?></a>
+        <a href="<?php echo $rrtc_url($rrtc_month_start); ?>" rel="nofollow" <?php echo $rrtc_selected_category ? '' : 'aria-current="true"'; ?>><?php esc_html_e('All categories', 'ravirao-theme'); ?></a>
         <?php foreach ($rrtc_categories as $rrtc_category) :
             $rrtc_category_id = (int) $rrtc_category->category_id;
             $rrtc_category_info = $rrtc_categories_by_id[$rrtc_category_id];
@@ -187,17 +187,28 @@ $rrtc_url = function ($month_start, $category_id = 0) use ($rrtc_page_url, $rrtc
                 ? ' style="--tc-category-color: ' . esc_attr($rrtc_category_info['color']) . ';"'
                 : '';
         ?>
-          <a href="<?php echo $rrtc_url($rrtc_month_start, $rrtc_category_id); ?>" <?php echo $rrtc_selected_category === $rrtc_category_id ? 'aria-current="true"' : ''; ?>><i class="tc-dot <?php echo esc_attr($rrtc_category_class); ?>"<?php echo $rrtc_style; ?>></i><?php echo esc_html($rrtc_category_info['name']); ?></a>
+          <a href="<?php echo $rrtc_url($rrtc_month_start, $rrtc_category_id); ?>" rel="nofollow" <?php echo $rrtc_selected_category === $rrtc_category_id ? 'aria-current="true"' : ''; ?>><i class="tc-dot <?php echo esc_attr($rrtc_category_class); ?>"<?php echo $rrtc_style; ?>></i><?php echo esc_html($rrtc_category_info['name']); ?></a>
         <?php endforeach; ?>
       </div>
       <div class="tc-wk" aria-hidden="true">
         <span><?php esc_html_e('Sun', 'ravirao-theme'); ?></span><span><?php esc_html_e('Mon', 'ravirao-theme'); ?></span><span><?php esc_html_e('Tue', 'ravirao-theme'); ?></span><span><?php esc_html_e('Wed', 'ravirao-theme'); ?></span><span><?php esc_html_e('Thu', 'ravirao-theme'); ?></span><span><?php esc_html_e('Fri', 'ravirao-theme'); ?></span><span><?php esc_html_e('Sat', 'ravirao-theme'); ?></span>
       </div>
+      <?php
+      $rrtc_first_weekday = (int) $rrtc_month_start->format('w');
+      $rrtc_days_in_month = (int) $rrtc_month_start->format('t');
+      $rrtc_week_count = (int) ceil(($rrtc_first_weekday + $rrtc_days_in_month) / 7);
+      ?>
       <div class="tc-grid" role="grid" aria-label="<?php echo esc_attr(wp_date('F Y', $rrtc_month_start->getTimestamp())); ?>">
-        <?php for ($rrtc_blank = 0; $rrtc_blank < (int) $rrtc_month_start->format('w'); $rrtc_blank++) : ?>
-          <span class="tc-day empty" role="gridcell" aria-hidden="true"></span>
-        <?php endfor; ?>
-        <?php for ($rrtc_day = 1; $rrtc_day <= (int) $rrtc_month_start->format('t'); $rrtc_day++) :
+        <?php for ($rrtc_week = 0; $rrtc_week < $rrtc_week_count; $rrtc_week++) : ?>
+          <div class="tc-grid-row" role="row">
+            <?php for ($rrtc_weekday = 0; $rrtc_weekday < 7; $rrtc_weekday++) :
+                $rrtc_day = ($rrtc_week * 7) + $rrtc_weekday - $rrtc_first_weekday + 1;
+                if ($rrtc_day < 1 || $rrtc_day > $rrtc_days_in_month) :
+            ?>
+              <span class="tc-day empty" role="gridcell" aria-hidden="true"></span>
+            <?php
+                    continue;
+                endif;
             $rrtc_date = $rrtc_month_start->modify('+' . ($rrtc_day - 1) . ' days');
             $rrtc_date_key = $rrtc_date->format('Y-m-d');
             $rrtc_day_events = [];
@@ -228,6 +239,8 @@ $rrtc_url = function ($month_start, $category_id = 0) use ($rrtc_page_url, $rrtc
               <?php endforeach; ?>
             </span>
           </span>
+            <?php endfor; ?>
+          </div>
         <?php endfor; ?>
       </div>
     </div>
@@ -260,9 +273,11 @@ $rrtc_url = function ($month_start, $category_id = 0) use ($rrtc_page_url, $rrtc
           <?php endforeach; ?>
         </ul>
       <?php else : ?>
-        <p class="tc-empty show"><?php esc_html_e('No public engagements are listed for this month.', 'ravirao-theme'); ?></p>
+        <p class="tc-empty show"><?php esc_html_e('No public engagements are scheduled this month. To arrange a meeting with Dr. Rao,', 'ravirao-theme'); ?> <a href="<?php echo esc_url($rrtc_contact_url); ?>" data-cta="travel_contact"><?php esc_html_e('write to the office', 'ravirao-theme'); ?> →</a></p>
       <?php endif; ?>
-      <p class="tc-note"><?php esc_html_e('To meet Dr. Ravi Rao during a visit, write to the office.', 'ravirao-theme'); ?> <a href="<?php echo esc_url($rrtc_contact_url); ?>" data-cta="travel_contact"><?php esc_html_e('Write to the office', 'ravirao-theme'); ?> →</a></p>
+      <?php if ($rrtc_calendar_events) : ?>
+        <p class="tc-note"><?php esc_html_e('To meet Dr. Ravi Rao during a visit,', 'ravirao-theme'); ?> <a href="<?php echo esc_url($rrtc_contact_url); ?>" data-cta="travel_contact"><?php esc_html_e('write to the office', 'ravirao-theme'); ?> →</a></p>
+      <?php endif; ?>
     </div>
   <?php else : ?>
     <p class="tc-empty show"><?php esc_html_e('The Travel Calendar is temporarily unavailable.', 'ravirao-theme'); ?></p>

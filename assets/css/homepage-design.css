@@ -58,7 +58,7 @@ body {
   font-family: "Instrument Serif", serif;
   letter-spacing: -0.045em;
   font-weight: 400;
-  --font-body: Georgia, serif;
+  --font-body: "Instrument Serif", serif;
   --font-serif: "Instrument Serif", serif;
 }
 .section,
@@ -117,7 +117,7 @@ body {
 }
 .trust-press__name {
   color: var(--rr-navy);
-  font: 600 15px Georgia, "Times New Roman", serif;
+  font: 600 15px "Instrument Serif", "Times New Roman", serif;
 }
 :where(.ravirao-homepage) .about {
   background: var(--rr-beige);
@@ -231,7 +231,7 @@ body {
 #services .service h3 {
   margin: 0 0 12px;
   color: var(--rr-navy);
-  font: 400 22px/1.2 Georgia, "Times New Roman", serif;
+  font: 400 22px/1.2 "Instrument Serif", "Times New Roman", serif;
   font-size: 22px !important;
   letter-spacing: -0.02em;
 }
@@ -316,10 +316,10 @@ body {
 }
 .step b {
   font:
-    normal 25px Georgia,
+    normal 25px "Instrument Serif",
     serif;
   color: var(--rr-coral);
-  --font-body: Georgia, serif;
+  --font-body: "Instrument Serif", serif;
   --font-serif: "Instrument Serif", serif;
 }
 .step h3 {
@@ -365,12 +365,12 @@ body {
 }
 .element span {
   font:
-    32px Georgia,
+    32px "Instrument Serif",
     serif;
   color: var(--rr-coral);
   display: block;
   margin-bottom: 8px;
-  --font-body: Georgia, serif;
+  --font-body: "Instrument Serif", serif;
   --font-serif: "Instrument Serif", serif;
 }
 .element b {
@@ -463,11 +463,11 @@ body {
 }
 .red-statement h2 {
   font:
-    normal clamp(28px, 3.5vw, 45px)/1.15 Georgia,
+    normal clamp(28px, 3.5vw, 45px)/1.15 "Instrument Serif",
     serif;
   letter-spacing: -0.035em;
   margin: 0;
-  --font-body: Georgia, serif;
+  --font-body: "Instrument Serif", serif;
   --font-serif: "Instrument Serif", serif;
 }
 .red-statement p {
@@ -510,7 +510,7 @@ body {
 .home-film__heading h2 {
   margin: 0;
   color: var(--rr-white);
-  font: 400 clamp(35px, 4.5vw, 57px)/1.12 Georgia, serif;
+  font: 400 clamp(35px, 4.5vw, 57px)/1.12 "Instrument Serif", serif;
   letter-spacing: -0.035em;
 }
 .home-film__frame {
@@ -627,12 +627,12 @@ body {
 }
 .video-feature h2 {
   font:
-    400 clamp(35px, 4.5vw, 57px)/1.12 Georgia,
+    400 clamp(35px, 4.5vw, 57px)/1.12 "Instrument Serif",
     serif;
   letter-spacing: -0.035em;
   color: var(--rr-navy);
   margin: 0 0 15px;
-  --font-body: Georgia, serif;
+  --font-body: "Instrument Serif", serif;
   --font-serif: "Instrument Serif", serif;
 }
 .video-feature .video-heading p {
@@ -706,13 +706,13 @@ body {
   font-weight: 400;
 }
 :where(.ravirao-homepage) .about h2 {
-  font-family: "Instrument Serif", Georgia, serif;
+  font-family: "Instrument Serif", serif;
   color: var(--rr-navy);
   font-weight: 400;
   font-style: normal;
   letter-spacing: -0.035em;
   font-size: clamp(35px, 3.65vw, 57px);
-  --font-body: Georgia, serif;
+  --font-body: "Instrument Serif", serif;
   --font-serif: "Instrument Serif", serif;
 }
 :where(.ravirao-homepage) .about h2 em {
@@ -747,11 +747,11 @@ body {
   background: rgba(var(--rr-navy-rgb), 0.91);
   color: var(--rr-white);
   padding: 17px 28px;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: "Instrument Serif", "Times New Roman", serif;
   font-size: clamp(24px, 2.8vw, 35px);
   font-weight: 400;
   letter-spacing: -0.02em;
-  --font-body: Georgia, serif;
+  --font-body: "Instrument Serif", serif;
   --font-serif: "Instrument Serif", serif;
 }
 .about-visual img {
@@ -968,10 +968,10 @@ html {
   color: var(--rr-white);
   padding: 17px 28px;
   font:
-    400 clamp(24px, 2.8vw, 35px) Georgia,
+    400 clamp(24px, 2.8vw, 35px) "Instrument Serif",
     serif;
   letter-spacing: -0.02em;
-  --font-body: Georgia, serif;
+  --font-body: "Instrument Serif", serif;
   --font-serif: "Instrument Serif", serif;
 }
 .facts {
@@ -987,11 +987,11 @@ html {
 .facts b {
   display: block;
   font:
-    400 30px/1 Georgia,
+    400 30px/1 "Instrument Serif",
     serif;
   letter-spacing: -0.03em;
   color: var(--rr-navy);
-  --font-body: Georgia, serif;
+  --font-body: "Instrument Serif", serif;
   --font-serif: "Instrument Serif", serif;
 }
 .facts span {
@@ -1780,11 +1780,11 @@ html {
   min-height: 2.4em;
   margin: 0;
   font:
-    400 clamp(20px, 2vw, 25px)/1.2 Georgia,
+    400 clamp(20px, 2vw, 25px)/1.2 "Instrument Serif",
     serif;
   letter-spacing: -0.02em;
   color: var(--rr-navy);
-  --font-body: Georgia, serif;
+  --font-body: "Instrument Serif", serif;
   --font-serif: "Instrument Serif", serif;
 }
 .book-title a {
@@ -1800,11 +1800,11 @@ html {
   min-height: 2.4em;
   margin: 8px 0 0;
   font-style: italic;
-  font-family: Georgia, serif;
+  font-family: "Instrument Serif", serif;
   font-size: 15px;
   line-height: 1.25;
   color: var(--rr-muted);
-  --font-body: Georgia, serif;
+  --font-body: "Instrument Serif", serif;
   --font-serif: "Instrument Serif", serif;
 }
 .book-description {
@@ -1916,13 +1916,13 @@ html {
 }
 .sector h3 {
   font:
-    400 clamp(21px, 1.9vw, 25px)/1.2 Georgia,
+    400 clamp(21px, 1.9vw, 25px)/1.2 "Instrument Serif",
     serif;
   letter-spacing: -0.025em;
   color: var(--rr-navy);
   margin: 6px 0 0;
   min-height: 60px;
-  --font-body: Georgia, serif;
+  --font-body: "Instrument Serif", serif;
   --font-serif: "Instrument Serif", serif;
 }
 .sector > span {
@@ -1990,7 +1990,7 @@ html {
 }
 .home-gallery__title {
   color: var(--rr-navy);
-  font: 400 clamp(18px, 1.5vw, 22px)/1.25 Georgia, "Times New Roman", serif;
+  font: 400 clamp(18px, 1.5vw, 22px)/1.25 "Instrument Serif", "Times New Roman", serif;
 }
 .home-gallery__date {
   color: var(--rr-muted);
@@ -2199,12 +2199,12 @@ html {
 }
 .tq-mark {
   font:
-    72px/0.6 Georgia,
+    72px/0.6 "Instrument Serif",
     serif;
   color: var(--rr-coral-pale);
   height: 34px;
-  --font-body: Georgia, serif;
-  --font-serif: Georgia, serif;
+  --font-body: "Instrument Serif", serif;
+  --font-serif: "Instrument Serif", serif;
 }
 .tq-title {
   font:
@@ -2220,11 +2220,11 @@ html {
 .tq blockquote {
   margin: 0 0 26px;
   font:
-    italic 400 clamp(18px, 1.6vw, 21px)/1.55 Georgia,
+    italic 400 clamp(18px, 1.6vw, 21px)/1.55 "Instrument Serif",
     serif;
   color: var(--rr-surface);
-  --font-body: Georgia, serif;
-  --font-serif: Georgia, serif;
+  --font-body: "Instrument Serif", serif;
+  --font-serif: "Instrument Serif", serif;
 }
 .tq-by {
   margin-top: auto;
@@ -2330,7 +2330,7 @@ html {
 }
 .research-card h3 {
   margin: 0 0 14px;
-  font: 400 26px/1.2 Georgia, "Times New Roman", serif;
+  font: 400 26px/1.2 "Instrument Serif", "Times New Roman", serif;
   color: var(--rr-navy);
 }
 .research-card--featured h3 {
@@ -2412,13 +2412,19 @@ html {
 }
 .journal-more-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 20px;
+}
+.journal-more-grid--2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.journal-more-grid--1 {
+  grid-template-columns: 1fr;
 }
 .journal-subheading {
   margin: 0 0 20px;
   color: var(--rr-navy);
-  font: 400 26px/1.2 Georgia, "Times New Roman", serif;
+  font: 400 26px/1.2 "Instrument Serif", "Times New Roman", serif;
 }
 .journal-card {
   display: flex;
@@ -2467,7 +2473,7 @@ html {
 .journal-card h4 {
   margin: 0 0 12px;
   color: var(--rr-navy);
-  font: 400 21px/1.25 Georgia, "Times New Roman", serif;
+  font: 400 21px/1.25 "Instrument Serif", "Times New Roman", serif;
 }
 .journal-card__content p {
   margin: 0 0 18px;
@@ -2522,9 +2528,15 @@ html {
   .journal-lower {
     grid-template-columns: 1fr;
   }
+
+  .journal-more-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 @media (max-width: 520px) {
-  .journal-more-grid {
+  .journal-more-grid,
+  .journal-more-grid--2,
+  .journal-more-grid--3 {
     grid-template-columns: 1fr;
   }
 }
@@ -3043,7 +3055,7 @@ html {
   font-family: "Satoshi", sans-serif;
 }
 .hero.hero--full-background .hero-copy :is(h1, h2, h3, h4, h5, h6) {
-  font-family: Georgia, "Times New Roman", serif !important;
+  font-family: "Instrument Serif", "Times New Roman", serif !important;
 }
 .hero .eyebrow {
   color: var(--rr-coral-pale);
@@ -3055,7 +3067,7 @@ html {
 }
 .hero.hero--full-background h1 {
   font:
-    400 clamp(42px, 4.2vw, 68px)/1.08 Georgia,
+    400 clamp(42px, 4.2vw, 68px)/1.08 "Instrument Serif",
     serif;
   letter-spacing: -0.035em;
   margin: 6px 0 24px;

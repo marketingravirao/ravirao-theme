@@ -32,7 +32,7 @@
 
 .tc-month {
   margin: 0;
-  font: 400 clamp(24px, 2.4vw, 30px)/1.1 Georgia, serif;
+  font: 400 clamp(24px, 2.4vw, 30px)/1.1 "Instrument Serif", serif;
   letter-spacing: -.03em;
 }
 
@@ -124,8 +124,7 @@
   background: var(--tc-category-color);
 }
 
-.tc-wk,
-.tc-grid {
+.tc-wk {
   display: grid;
   grid-template-columns: repeat(7, minmax(0, 1fr));
   padding: 0 14px;
@@ -145,8 +144,17 @@
 }
 
 .tc-grid {
+  padding: 0 14px 18px;
+}
+
+.tc-grid-row {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
   gap: 4px;
-  padding-bottom: 18px;
+}
+
+.tc-grid-row + .tc-grid-row {
+  margin-top: 4px;
 }
 
 .tc-day {
@@ -217,7 +225,7 @@
 .tc-sub {
   margin: 0 0 18px;
   color: var(--rr-navy);
-  font: 400 clamp(26px, 2.6vw, 34px)/1.15 Georgia, serif;
+  font: 400 clamp(26px, 2.6vw, 34px)/1.15 "Instrument Serif", serif;
   letter-spacing: -.03em;
 }
 
@@ -246,7 +254,7 @@
 .tc-ev b {
   display: block;
   color: var(--rr-navy);
-  font: 400 19px/1.25 Georgia, serif;
+  font: 400 19px/1.25 "Instrument Serif", serif;
   letter-spacing: -.02em;
 }
 
@@ -300,7 +308,8 @@
   line-height: 1.7;
 }
 
-.tc-note a {
+.tc-note a,
+.tc-empty a {
   padding-bottom: 1px;
   border-bottom: 1px solid currentColor;
   color: var(--rr-coral);

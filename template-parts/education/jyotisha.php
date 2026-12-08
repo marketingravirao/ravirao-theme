@@ -118,14 +118,16 @@ $latest_article_fallbacks = [
     [
         'day' => '27',
         'date' => 'Nov 2026',
+        'datetime' => '2026-11-27T14:48:16+05:30',
         'topic' => 'Vaastu',
-        'title' => 'Bhoomi Poojan in Vastu Shastra: From Soil to Soul',
+        'title' => 'Bhoomi Poojan in Vaastu Shastra: From Soil to Soul',
         'excerpt' => 'Long before blueprints were drafted or cement was poured, ancient Indian builders began every project the same way: by pausing. They walked the land. They sat on it.',
         'url' => home_url('/journal/bhoomi-poojan-in-vastu-shastra-from-soil-to-soul/'),
     ],
     [
         'day' => '27',
         'date' => 'Nov 2026',
+        'datetime' => '2026-11-27T14:48:16+05:30',
         'topic' => 'Temple Vaastu · Vaastu',
         'title' => 'Prana Pratishtha: How a Temple Is Brought to Life',
         'excerpt' => 'A Hindu temple is not merely a magnificent architectural structure. It is a sacred space where the divine becomes accessible through worship, devotion and spiritual practice.',
@@ -360,7 +362,7 @@ $latest_article_fallbacks = [
             <?php else : ?>
               <?php foreach ($latest_article_fallbacks as $index => $article) : ?>
                 <a class="rr-jyotisha__latest-row" href="<?php echo esc_url($article['url']); ?>" data-cta="journal_latest_<?php echo esc_attr($index + 1); ?>">
-                  <span class="rr-jyotisha__latest-date"><strong><?php echo esc_html($article['day']); ?></strong><?php echo esc_html($article['date']); ?></span>
+                  <time class="rr-jyotisha__latest-date" datetime="<?php echo esc_attr($article['datetime']); ?>"><strong><?php echo esc_html($article['day']); ?></strong><?php echo esc_html($article['date']); ?></time>
                   <span class="rr-jyotisha__latest-copy">
                     <span class="rr-jyotisha__article-meta"><span>Article</span><span><?php echo esc_html($article['topic']); ?></span></span>
                     <strong><?php echo esc_html($article['title']); ?></strong>
