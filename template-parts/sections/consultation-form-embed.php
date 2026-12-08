@@ -21,7 +21,10 @@ wp_enqueue_script('leadconnector-form-embed');
     data-form-id="hkAoJptF0VSu3fKDMUKU"
     title="Request a consultation form">
 </iframe>
-<?php $privacy_policy_url = get_privacy_policy_url(); ?>
-<?php if ($privacy_policy_url) : ?>
-    <p class="business-enquiry-privacy">Your details are handled according to our <a href="<?php echo esc_url($privacy_policy_url); ?>">privacy policy</a>.</p>
-<?php endif; ?>
+<?php
+$privacy_policy_url = get_privacy_policy_url();
+if (!$privacy_policy_url) {
+    $privacy_policy_url = home_url('/privacy-policy/');
+}
+?>
+<p class="business-enquiry-privacy"><?php esc_html_e('Your details stay confidential.', 'ravirao-theme'); ?> <a href="<?php echo esc_url($privacy_policy_url); ?>"><?php esc_html_e('Privacy Policy', 'ravirao-theme'); ?></a></p>

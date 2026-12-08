@@ -258,3 +258,46 @@ add_filter('body_class', function ($classes) {
     }
     return $classes;
 });
+
+add_filter('wp_nav_menu_objects', function ($items, $args) {
+    $publication_path = untrailingslashit((string) wp_parse_url(home_url('/about-us/page-publications/'), PHP_URL_PATH));
+    $publication_alias_path = untrailingslashit((string) wp_parse_url(home_url('/about-us/publications/'), PHP_URL_PATH));
+    $footer_service_labels = [
+        '/services/temple-vaastu' => __('Vaastu for Temples', 'ravirao-theme'),
+        '/services/township-public-places-vaastu' => __('Vaastu for Townships and Public Places', 'ravirao-theme'),
+    ];
+
+    foreach ($items as $item) {
+        $item_path = untrailingslashit((string) wp_parse_url($item->url, PHP_URL_PATH));
+        if ($item_path === $publication_path || $item_path === $publication_alias_path) {
+            $item->title = __('Publications & Press', 'ravirao-theme');
+            $item->url = home_url('/about-us/page-publications/');
+        } elseif (
+            isset($args->theme_location) &&
+            $args->theme_location === 'footer' &&
+            ($item_path === '/clients' || $item->title === 'Clients & Sectors')
+        ) {
+            $item->title = __('Clients', 'ravirao-theme');
+        } elseif (
+            isset($args->theme_location) &&
+            $args->theme_location === 'footer_consultations' &&
+            isset($footer_service_labels[$item_path])
+        ) {
+            $item->title = $footer_service_labels[$item_path];
+        }
+    }
+
+    return $items;
+}, 10, 2);
+
+add_action('template_redirect', function () {
+    $request_path = isset($_SERVER['REQUEST_URI'])
+        ? untrailingslashit((string) wp_parse_url(wp_unslash($_SERVER['REQUEST_URI']), PHP_URL_PATH))
+        : '';
+    $publication_alias_path = untrailingslashit((string) wp_parse_url(home_url('/about-us/publications/'), PHP_URL_PATH));
+
+    if ($request_path === $publication_alias_path) {
+        wp_safe_redirect(home_url('/about-us/page-publications/'), 301);
+        exit;
+    }
+}, 1);

@@ -3,6 +3,9 @@ if (!defined('ABSPATH')) { exit; }
 $rr_is_temple_vaastu_page = is_page_template('templates/temple-vaastu.php');
 $rr_is_education_page = is_page_template('templates/education.php') || is_singular('education');
 $rr_privacy_policy_url = get_privacy_policy_url();
+if (!$rr_privacy_policy_url) {
+    $rr_privacy_policy_url = home_url('/privacy-policy/');
+}
 ?>
 <?php if (!$rr_is_education_page) : ?>
 <section class="business-enquiry-section<?php echo $rr_is_temple_vaastu_page ? '' : ' business-enquiry-section--standard'; ?>" id="business-enquiry" aria-labelledby="business-enquiry-heading">
@@ -85,17 +88,21 @@ $rr_privacy_policy_url = get_privacy_policy_url();
       </div>
       <div class="business-enquiry-form rr-reveal rr-reveal-right">
         <?php if (!$rr_is_temple_vaastu_page) : ?>
-          <h3 class="business-enquiry-section__form-title">Request a consultation</h3>
+          <h3 class="business-enquiry-section__form-title"><?php esc_html_e('Request a Consultation', 'ravirao-theme'); ?></h3>
         <?php endif; ?>
         <?php get_template_part('template-parts/sections/consultation-form-embed'); ?>
       </div>
     </div>
   </section>
 <?php endif; ?>
+</main>
 <?php if ($rr_is_temple_vaastu_page) : ?>
 <footer class="main-footer-branded-v2">
   <div class="footer-content-v2 rr-container">
     <div class="footer-col-v2 about">
+      <a class="rr-site-footer__logo" href="<?php echo esc_url(home_url('/')); ?>" aria-label="<?php echo esc_attr(get_bloginfo('name')); ?> home">
+        <img src="<?php echo esc_url(get_theme_file_uri('/assets/images/homepage-design/ravirao-logo.png')); ?>" alt="RAVIRAO" width="300" height="66">
+      </a>
       <div class="footer-heading-v2"><span class="footer-bar-v2"></span> <span>About</span></div>
       <p>Dr. Ravi Rao is an established astrologer and Vaastu consultant with over 30 years of experience. He specializes in corporate Astro-Vaastu analysis, Vaastu for industries, and holistic guidance for organizations and individuals.</p>
     </div>
@@ -104,6 +111,7 @@ $rr_privacy_policy_url = get_privacy_policy_url();
       <ul>
         <li><a href="<?php echo esc_url(home_url('/')); ?>"><span class="footer-link-arrow">&#8250;</span> <span class="footer-link-label">Home</span></a></li>
         <li><a href="<?php echo esc_url(home_url('/about-us/')); ?>"><span class="footer-link-arrow">&#8250;</span> <span class="footer-link-label">About</span></a></li>
+        <li><a href="<?php echo esc_url(home_url('/about-us/page-publications/')); ?>"><span class="footer-link-arrow">&#8250;</span> <span class="footer-link-label">Publications &amp; Press</span></a></li>
         <li><a href="<?php echo esc_url(home_url('/clients/')); ?>"><span class="footer-link-arrow">&#8250;</span> <span class="footer-link-label">Clients</span></a></li>
         <li><a href="<?php echo esc_url(home_url('/blogs/')); ?>"><span class="footer-link-arrow">&#8250;</span> <span class="footer-link-label">Blogs</span></a></li>
         <li><a href="<?php echo esc_url(home_url('/services/')); ?>"><span class="footer-link-arrow">&#8250;</span> <span class="footer-link-label">Services</span></a></li>
@@ -144,6 +152,7 @@ $rr_privacy_policy_url = get_privacy_policy_url();
   </div>
   <div class="footer-bottom-v2 rr-container">
     <span>&copy; 2026 Dr. Ravi Rao. All Rights Reserved.</span>
+    <a href="<?php echo esc_url($rr_privacy_policy_url); ?>"><?php esc_html_e('Privacy Policy', 'ravirao-theme'); ?></a>
   </div>
 </footer>
 <?php else : ?>
@@ -159,13 +168,13 @@ $rr_privacy_policy_url = get_privacy_policy_url();
           <span class="rr-site-footer__eyebrow">Follow</span>
           <ul class="rr-site-footer__social">
             <li>
-              <a href="https://www.linkedin.com/in/dr-ravi-rao-a883021a8/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 9.5V18M6.5 5.8v.2M10.5 18V9.5m0 3.5c0-2 1.5-3.5 3.3-3.5 2 0 3.2 1.2 3.2 3.5V18"/></svg>
+              <a href="https://www.facebook.com/DrRaviRaoOfficial/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.6 20v-7h2.3l.4-2.8h-2.7V8.6c0-.8.3-1.3 1.4-1.3h1.4V4.8c-.3 0-1.1-.1-2.1-.1-2.1 0-3.5 1.3-3.5 3.6v1.9H8.5V13h2.3v7z"/></svg>
               </a>
             </li>
             <li>
-              <a href="https://www.youtube.com/@DrRaoOfficialVaastuInsights" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6.5" width="18" height="11" rx="3"/><path d="M10.4 9.6v4.8l4.1-2.4z"/></svg>
+              <a href="https://x.com/DrRaviRao" target="_blank" rel="noopener noreferrer" aria-label="X" title="X">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.5h3.5l10.5 15h-3.5zM18.7 4.5l-6.4 7.2m-7 7.8 6.4-7.2"/></svg>
               </a>
             </li>
             <li>
@@ -174,13 +183,13 @@ $rr_privacy_policy_url = get_privacy_policy_url();
               </a>
             </li>
             <li>
-              <a href="https://www.facebook.com/DrRaviRaoOfficial/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.6 20v-7h2.3l.4-2.8h-2.7V8.6c0-.8.3-1.3 1.4-1.3h1.4V4.8c-.3 0-1.1-.1-2.1-.1-2.1 0-3.5 1.3-3.5 3.6v1.9H8.5V13h2.3v7z"/></svg>
+              <a href="https://www.youtube.com/@DrRaoOfficialVaastuInsights" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6.5" width="18" height="11" rx="3"/><path d="M10.4 9.6v4.8l4.1-2.4z"/></svg>
               </a>
             </li>
             <li>
-              <a href="https://x.com/DrRaviRao" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)" title="X (Twitter)">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.5h3.5l10.5 15h-3.5zM18.7 4.5l-6.4 7.2m-7 7.8 6.4-7.2"/></svg>
+              <a href="https://www.linkedin.com/in/dr-ravi-rao-a883021a8/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 9.5V18M6.5 5.8v.2M10.5 18V9.5m0 3.5c0-2 1.5-3.5 3.3-3.5 2 0 3.2 1.2 3.2 3.5V18"/></svg>
               </a>
             </li>
           </ul>

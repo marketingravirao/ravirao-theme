@@ -1,6 +1,6 @@
 <?php
 /*
-Template Name: Page Publications
+Template Name: Publications & Press
 Template Post Type: page
 */
 if (!defined('ABSPATH')) { exit; }
