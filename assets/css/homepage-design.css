@@ -633,6 +633,8 @@ body .ravirao-homepage h3.serif {
   border-radius: 0;
   overflow: hidden;
   --media-accent-color: var(--rr-coral);
+  --media-border-radius: 0;
+  --media-video-border-radius: 0;
 }
 
 .home-film__cover {
