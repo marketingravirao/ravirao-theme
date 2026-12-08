@@ -537,7 +537,16 @@ $homepage_upcoming_events = get_posts([
             </article>
         </div>
         <div class="wrap recognition-flipbook">
-            <?php echo do_shortcode('[dflip id="8564" type="thumb"][/dflip]'); ?>
+            <div class="recognition-flipbook__viewer">
+                <?php echo do_shortcode('[dflip id="8564" type="thumb"][/dflip]'); ?>
+            </div>
+            <div class="recognition-flipbook__hint">
+                <span>Click to open the book</span>
+                <svg viewBox="0 0 160 70" aria-hidden="true" focusable="false">
+                    <path d="M151 10C129 54 87 61 48 43" />
+                    <path d="m48 43 14-1M48 43l5 13" />
+                </svg>
+            </div>
         </div>
         <?php get_template_part('template-parts/sections/youtube-video', null, [
             'id' => 'featured-video',

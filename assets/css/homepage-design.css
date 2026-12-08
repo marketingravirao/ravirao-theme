@@ -3529,17 +3529,40 @@ html {
   outline-offset: 4px;
 }
 #media .recognition-flipbook {
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, 400px) minmax(160px, 220px);
+  align-items: center;
   justify-content: center;
+  gap: 28px;
   margin-top: 48px;
 }
-#media .recognition-flipbook > * {
-  max-width: 1080px;
-  margin-inline: auto;
+#media .recognition-flipbook__viewer {
+  min-width: 0;
+  justify-self: center;
 }
 #media .recognition-flipbook ._df_thumb {
   width: 400px;
   max-width: 100%;
+}
+#media .recognition-flipbook__hint {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  color: #d6c3a3;
+  font: italic 22px/1.2 Georgia, "Times New Roman", serif;
+  transform: rotate(-3deg);
+}
+#media .recognition-flipbook__hint svg {
+  display: block;
+  width: 150px;
+  height: auto;
+  margin-left: -10px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 3;
 }
 #media > .video-feature--compact {
   padding-top: 48px;
@@ -3550,6 +3573,23 @@ html {
     grid-template-columns: 1fr;
     gap: 28px;
     padding: 24px;
+  }
+  #media .recognition-flipbook {
+    grid-template-columns: minmax(0, 400px);
+    gap: 12px;
+  }
+  #media .recognition-flipbook__hint {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 19px;
+    transform: none;
+  }
+  #media .recognition-flipbook__hint svg {
+    width: 110px;
+    margin: 0;
+    transform: rotate(90deg);
   }
   #media > .video-feature--compact {
     padding-top: 40px;
