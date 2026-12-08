@@ -24,7 +24,7 @@ $rr_tv_meta = static function ($key, $default = '') use ($rr_tv_page_id) {
   return $value !== '' ? $value : $default;
 };
 
-$rr_tv_video_url = $rr_tv_meta('temple_vaastu_video', 'https://youtu.be/KdKxlitTMsU');
+$rr_tv_video_url = $rr_tv_meta('temple_vaastu_video', 'https://youtu.be/H3KE4WhhsCg?si=5XQOIx57UHxoJFE_');
 $rr_tv_video_title = $rr_tv_meta('temple_vaastu_video_title', 'Dr. Ravi Rao on Vaastu');
 $rr_tv_article_url = $rr_tv_meta('temple_vaastu_article');
 
