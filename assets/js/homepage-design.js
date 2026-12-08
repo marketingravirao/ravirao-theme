@@ -1,4 +1,16 @@
 'use strict';
+var cioFlipbookTrigger = document.querySelector('#cio-cover-story-button .cio-card__button');
+if (cioFlipbookTrigger) {
+  cioFlipbookTrigger.setAttribute('role', 'button');
+  cioFlipbookTrigger.setAttribute('tabindex', '0');
+  cioFlipbookTrigger.addEventListener('keydown', function (event) {
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      cioFlipbookTrigger.click();
+    }
+  });
+}
+
 /* --- videos: load hosted and YouTube players only on click --- */
 document.querySelectorAll('.video-frame[data-youtube-id]').forEach(function (frame) {
   var playButton = frame.querySelector('.vf-poster');
