@@ -116,28 +116,14 @@ $homepage_upcoming_events = get_posts([
                 <h2 class="serif" id="home-film-title">The Work, Principles and Vision</h2>
             </div>
             <div class="home-film__frame" data-playback-id="8c2ZWhMPD8YIniVI3A100f3Wf1cw9PiRiFndFgiNtlmA">
-                <picture class="home-film__poster">
-                    <source
-                        srcset="<?php echo esc_url($homepage_design_assets . '/film-cover-poster.webp'); ?>"
-                        type="image/webp">
-                    <img class="home-film__cover"
-                        src="<?php echo esc_url($homepage_design_assets . '/film-cover-poster.jpg'); ?>"
-                        alt="Dr. Ravi Rao in his study" width="1920" height="1080" loading="lazy" decoding="async">
-                </picture>
+                <iframe class="home-film__cover" src="<?php echo esc_url(get_theme_file_uri('/design/main-video-home-page/main-video-cover.html')); ?>" title="Dr. Ravi Rao film cover artwork" aria-hidden="true" tabindex="-1" loading="lazy"></iframe>
                 <button class="home-film__play" type="button" aria-label="Watch the film" data-cta="home_film_play" disabled>
                     <span class="home-film__play-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg></span>
                     <span class="home-film__label">Watch the film</span>
                 </button>
-                <noscript>
-                    <video class="home-film__native-fallback" controls playsinline preload="none"
-                        poster="<?php echo esc_url($homepage_design_assets . '/film-cover-poster.jpg'); ?>"
-                        src="https://stream.mux.com/8c2ZWhMPD8YIniVI3A100f3Wf1cw9PiRiFndFgiNtlmA.m3u8"></video>
-                    <a class="home-film__stream-link" target="_blank" rel="noopener noreferrer"
-                        href="https://stream.mux.com/8c2ZWhMPD8YIniVI3A100f3Wf1cw9PiRiFndFgiNtlmA.m3u8">Open the film stream</a>
-                </noscript>
             </div>
             <div class="home-film__action">
-                <a class="btn" href="#business-enquiry" data-cta="home_film_play">Request a Private Consultation</a>
+                <a class="btn" href="#business-enquiry" data-cta="home_film_consult">Request a Consultation</a>
             </div>
         </div>
     </section>
@@ -150,14 +136,14 @@ $homepage_upcoming_events = get_posts([
             <div>
                 <div class="eyebrow">01 / DR. RAVI RAO</div>
                 <h2 class="serif">A legacy of wisdom, vision &amp; Astro-Vaastu excellence</h2>
-                <p class="lead">Dr. Ravi Rao advises corporate leaders, industrialists, entrepreneurs and private
-                    clients in India and abroad on Astro-Vaastu, Vedic astrology and strategic decisions. He founded
-                    the Astro-Vaastu Research Centre in Ahmedabad, has written three books on Vaastu Shastra and
-                    Jyotisha, and teaches both disciplines to students and professionals.</p>
+                <p class="lead">For more than 35 years, Dr. Ravi Rao has advised corporate leaders, industrialists,
+                    entrepreneurs and private clients in Astro-Vaastu, Vedic astrology and strategic consulting.</p>
+                <p class="lead">He is the founder of  and an author and teacher of Vaastu
+                    Shastra and Jyotisha.</p>
                 <div class="facts">
                     <div><b>35+</b><span>years of practice</span></div>
-                    <div><b>Founder</b><span>Astro-Vaastu Research Centre</span></div>
-                    <div><b>3 books</b><span>on Vaastu Shastra and Jyotisha</span></div>
+                    <div><b>Founder</b><span></span></div>
+                    <div><b>Author</b><span>Vaastu Shastra &amp; Jyotisha</span></div>
                 </div>
                 <div class="about-links"><a class="text-link"
                         href="<?php echo esc_url(home_url('/about-us/about-dr-ravi-rao/')); ?>" data-cta="about_profile">Read
@@ -165,7 +151,7 @@ $homepage_upcoming_events = get_posts([
             </div>
         </div>
     </section>
-    <section class="section advisory" id="services">
+    <section class="section" id="services">
         <div class="wrap">
             <div class="section-heading">
                 <div>
@@ -176,85 +162,72 @@ $homepage_upcoming_events = get_posts([
                     engagement is scoped to your site, your timeline and your team.</p>
             </div>
             <div class="services-grid">
-                <a class="service service--uniform"
-                    href="<?php echo esc_url(home_url('/services/corporate-astro-vaastu/')); ?>"
-                    data-cta="svc_corporate">
+                <article class="service service--uniform service--featured">
                     <div class="pic"><img alt="Corporate office" decoding="async" loading="lazy"
                             src="<?php echo esc_url($homepage_design_assets . '/svc-corporate-img.jpg'); ?>" /></div>
                     <div class="service-content">
-                        <div class="service-audience">For corporations</div>
+                        <div class="eyebrow">Featured specialization</div>
                         <h3>Corporate Astro-Vaastu</h3>
                         <p>Headquarters, executive floors, expansion and brand identity — aligned in space and in
-                            time.</p><span class="service-link">Corporate Astro-Vaastu →</span>
+                            time.</p><a href="<?php echo esc_url(home_url('/services/corporate-astro-vaastu/')); ?>"
+                            data-cta="svc_corporate">Corporate advisory →</a>
                     </div>
-                </a>
-                <a class="service service--uniform"
-                    href="<?php echo esc_url(home_url('/services/industrial-vaastu/')); ?>"
-                    data-cta="svc_industrial">
+                </article>
+                <article class="service service--uniform">
                     <div class="pic"><img alt="Industrial facility" decoding="async" loading="lazy"
                             src="<?php echo esc_url($homepage_design_assets . '/svc-industrial.jpg'); ?>" /></div>
                     <div class="service-content">
-                        <div class="service-audience">For manufacturers</div>
                         <h3>Industrial Vaastu</h3>
                         <p>Site selection, plant layout, machinery and utilities, planned with your engineers from
-                            master plan to commissioning.</p><span class="service-link">Industrial Vaastu →</span>
+                            master plan to commissioning.</p><a
+                            href="<?php echo esc_url(home_url('/services/industrial-vaastu/')); ?>"
+                            data-cta="svc_industrial">Industrial advisory →</a>
                     </div>
-                </a>
-                <a class="service service--uniform"
-                    href="<?php echo esc_url(home_url('/services/township-public-places-vaastu/')); ?>"
-                    data-cta="svc_townships">
+                </article>
+                <article class="service service--uniform">
                     <div class="pic"><img alt="Large-scale architecture" decoding="async" loading="lazy"
                             src="<?php echo esc_url($homepage_design_assets . '/svc-townships.jpg'); ?>" /></div>
                     <div class="service-content">
-                        <div class="service-audience">For developers</div>
                         <h3>Real Estate &amp; Townships</h3>
                         <p>Land evaluation, master planning and launch timing for developers and public projects.</p>
-                        <span class="service-link">Vaastu for Townships &amp; Public Places →</span>
+                        <a href="<?php echo esc_url(home_url('/services/township-public-places-vaastu/')); ?>"
+                            data-cta="svc_townships">For developers →</a>
                     </div>
-                </a>
-                <a class="service service--uniform"
-                    href="<?php echo esc_url(home_url('/services/commercial-vaastu/')); ?>"
-                    data-cta="svc_commercial">
+                </article>
+                <article class="service service--uniform">
                     <div class="pic"><img alt="Commercial architecture" decoding="async" loading="lazy"
                             src="<?php echo esc_url($homepage_design_assets . '/svc-commercial.jpg'); ?>" /></div>
                     <div class="service-content">
-                        <div class="service-audience">For retail &amp; hotels</div>
                         <h3>Commercial &amp; Hospitality</h3>
                         <p>Retail, hospitality and mixed-use developments, planned around orientation and the flow of
-                            people.</p><span class="service-link">Commercial Vaastu →</span>
+                            people.</p><a href="<?php echo esc_url(home_url('/services/commercial-vaastu/')); ?>"
+                            data-cta="svc_commercial">Commercial advisory →</a>
                     </div>
-                </a>
-                <a class="service service--uniform"
-                    href="<?php echo esc_url(home_url('/services/residential-vaastu/')); ?>"
-                    data-cta="svc_residential">
+                </article>
+                <article class="service service--uniform">
                     <div class="pic"><img alt="Modern residence" decoding="async" loading="lazy"
                             src="<?php echo esc_url($homepage_design_assets . '/svc-residential.jpg'); ?>" /></div>
                     <div class="service-content">
-                        <div class="service-audience">For families</div>
                         <h3>Private Clients</h3>
-                        <p>Homes, villas and family offices: site, layout and the timing of the move, handled with complete discretion.</p>
-                        <span class="service-link">Residential Vaastu →</span>
+                        <p>Residences and family offices, handled with complete discretion.</p><a
+                            href="<?php echo esc_url(home_url('/services/residential-vaastu/')); ?>"
+                            data-cta="svc_residential">Residential Vaastu →</a>
                     </div>
-                </a>
-                <a class="service service--uniform"
-                    href="<?php echo esc_url(home_url('/services/temple-vaastu/')); ?>"
-                    data-cta="svc_temples">
+                </article>
+                <article class="service service--uniform">
                     <div class="pic"><img alt="Illustrative temple architecture" decoding="async" loading="lazy"
                             src="<?php echo esc_url($homepage_design_assets . '/temple-space-card.JPG'); ?>" /></div>
                     <div class="service-content">
-                        <div class="service-audience">For temple trusts</div>
                         <h3>Temples &amp; Institutions</h3>
                         <p>Temples and sacred complexes, from land selection to consecration, with architects and
-                            sthapatis.</p><span class="service-link">Vaastu for Temples →</span>
+                            sthapatis.</p><a href="<?php echo esc_url(home_url('/services/temple-vaastu/')); ?>"
+                            data-cta="svc_temples">Temple Vaastu →</a>
                     </div>
-                </a>
+                </article>
             </div>
-            <div class="services-sectors"><strong>Sectors served:</strong>
-                <ul class="service-sector-list">
-                    <li>Manufacturing</li><li>Power</li><li>Textiles</li><li>Chemicals</li><li>Pharmaceuticals</li>
-                    <li>Construction &amp; real estate</li><li>Hospitality &amp; retail</li><li>IT &amp; finance</li><li>Logistics</li>
-                </ul>
-            </div>
+            <p class="services-sectors"><strong>Sectors served:</strong> manufacturing · power · textiles · chemicals
+                · pharmaceuticals · construction &amp; real estate · hospitality &amp; retail · IT &amp; finance ·
+                logistics</p>
         </div>
     </section>
     <section class="section method" id="method">
@@ -263,7 +236,7 @@ $homepage_upcoming_events = get_posts([
                 <div class="eyebrow">03 / Method</div>
                 <h2 class="serif">Space and timing, in one advisory process</h2>
                 <p class="lead">Vaastu Shastra addresses where and how a space is planned. Jyotisha (Vedic astrology)
-                    addresses when key steps are taken. Dr. Rao brings both together in one practical plan.</p>
+                    addresses when key steps are taken. Dr. Rao brings both into one practical set of recommendations.</p>
                 <div class="steps">
                     <div class="step"><b>01</b>
                         <div>
@@ -306,25 +279,10 @@ $homepage_upcoming_events = get_posts([
             <div>
                 <div class="eyebrow">04 / Philosophy</div>
                 <h2 class="serif">The timeless wisdom of Vaastu Shastra</h2>
-                <p class="lead">Vaastu Shastra governs the relationship between a building, the five elements and the
-                    directions of space. A plan that follows its principles brings stability, prosperity and harmony
-                    to everyone who lives or works in it.</p>
+                <p class="lead">Vaastu Shastra considers the relationship between the built environment, natural
+                    elements and the organization of space. Its traditional principles offer a framework for planning
+                    spaces with greater awareness and harmony.</p>
                 <div class="elements">
-                    <div class="element el-earth">
-                        <svg class="el-ic" viewBox="0 0 64 64" aria-hidden="true">
-                            <rect class="e-base" x="11" y="11" width="42" height="42" rx="3" /><rect class="e-trace" pathLength="100" x="11" y="11" width="42" height="42" rx="3" />
-                            <path d="M11 43l11-12 8 8 9-14 14 18" /><circle class="e-sun" cx="44" cy="22" r="3.4" />
-                        </svg>
-                        <b>Earth</b><small>Prithvi · SW</small>
-                    </div>
-                    <div class="element el-water">
-                        <svg class="el-ic" viewBox="0 0 64 64" aria-hidden="true">
-                            <defs><clipPath id="el-wclip"><circle cx="32" cy="32" r="20" /></clipPath></defs>
-                            <circle cx="32" cy="32" r="21" /><circle class="w-ring" cx="32" cy="32" r="21" />
-                            <g clip-path="url(#el-wclip)"><path class="wv wv1" d="M-32 33q8-7 16 0t16 0t16 0t16 0t16 0t16 0t16 0t16 0" /><path class="wv wv2" d="M-32 42q8-7 16 0t16 0t16 0t16 0t16 0t16 0t16 0t16 0" /></g>
-                        </svg>
-                        <b>Water</b><small>Jala · NE</small>
-                    </div>
                     <div class="element el-fire">
                         <svg class="el-ic" viewBox="0 0 64 64" aria-hidden="true">
                             <g class="f-out"><path d="M32 5c2 9 13 14 13 30a13 13 0 0 1-26 0c0-7 4-11 7-16 1 4 3 6 5 7 1-7 0-14 1-21z" /></g>
@@ -340,6 +298,21 @@ $homepage_upcoming_events = get_posts([
                         </svg>
                         <b>Air</b><small>Vayu · NW</small>
                     </div>
+                    <div class="element el-earth">
+                        <svg class="el-ic" viewBox="0 0 64 64" aria-hidden="true">
+                            <rect class="e-base" x="11" y="11" width="42" height="42" rx="3" /><rect class="e-trace" pathLength="100" x="11" y="11" width="42" height="42" rx="3" />
+                            <path d="M11 43l11-12 8 8 9-14 14 18" /><circle class="e-sun" cx="44" cy="22" r="3.4" />
+                        </svg>
+                        <b>Earth</b><small>Prithvi · SW</small>
+                    </div>
+                    <div class="element el-water">
+                        <svg class="el-ic" viewBox="0 0 64 64" aria-hidden="true">
+                            <defs><clipPath id="el-wclip"><circle cx="32" cy="32" r="20" /></clipPath></defs>
+                            <circle cx="32" cy="32" r="21" /><circle class="w-ring" cx="32" cy="32" r="21" />
+                            <g clip-path="url(#el-wclip)"><path class="wv wv1" d="M-32 33q8-7 16 0t16 0t16 0t16 0t16 0t16 0t16 0t16 0" /><path class="wv wv2" d="M-32 42q8-7 16 0t16 0t16 0t16 0t16 0t16 0t16 0t16 0" /></g>
+                        </svg>
+                        <b>Water</b><small>Jala · NE</small>
+                    </div>
                     <div class="element el-space">
                         <svg class="el-ic" viewBox="0 0 64 64" aria-hidden="true">
                             <circle class="sp-r" cx="32" cy="32" r="22" /><circle class="sp-r" cx="32" cy="32" r="14" /><circle class="s-ping" cx="32" cy="32" r="8" />
@@ -349,8 +322,8 @@ $homepage_upcoming_events = get_posts([
                         <b>Space</b><small>Akasha · Centre</small>
                     </div>
                 </div>
-                <p class="elements-note">Each of the five elements governs a direction of the compass: the logic
-                    behind every plan Dr. Rao reviews.</p>
+                <p class="elements-note">Each of the five elements is traditionally linked to a direction of the
+                    compass — the logic behind every plan reviewed in a consultation.</p>
                 <a class="text-link" href="<?php echo esc_url(home_url('/about-us/about-vaastu/')); ?>"
                     data-cta="philosophy_vaastu">Explore About Vaastu →</a>
             </div>
@@ -392,12 +365,11 @@ $homepage_upcoming_events = get_posts([
         <div class="wrap red-statement-inner">
             <h2>Every project deserves a thoughtful beginning</h2>
             <div>
-                <p>From the first site plan to the final layout, Dr. Rao's guidance is fitted to the nature and scale
-                    of your development.</p>
-                <p class="rs-help">Not sure which consultation fits? Describe your project in a few lines, and the
-                    team will suggest the right starting point.</p>
-                <a class="btn red-statement__button" href="#business-enquiry"
-                    data-cta="home_band_describe">Describe your project →</a>
+                <p>From the first site plan to the final layout, explore Vaastu guidance tailored to the nature and
+                    scale of your development.</p>
+                <p class="rs-help">Not sure which consultation fits your project? <a class="rs-link"
+                        href="#business-enquiry" data-cta="band_consult">Describe it in a few lines</a> and the team
+                    will guide you to the right starting point.</p>
             </div>
         </div>
     </section>
