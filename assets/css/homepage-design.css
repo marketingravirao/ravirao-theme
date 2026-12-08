@@ -92,6 +92,9 @@ body .ravirao-homepage h3.serif {
 .trust {
   border-bottom: 1px solid var(--rr-line);
 }
+#trust {
+  padding-top: 0;
+}
 .trust-top {
   display: flex;
   align-items: center;
@@ -2389,7 +2392,7 @@ html {
 }
 .journal-lower {
   display: grid;
-  grid-template-columns: minmax(0, 1.7fr) minmax(240px, 0.8fr);
+  grid-template-columns: minmax(0, 1fr);
   gap: 40px;
   align-items: start;
   margin-top: 48px;
@@ -2773,8 +2776,8 @@ html {
 .lm-set {
   display: flex;
   align-items: center;
-  gap: 72px;
-  padding: 0 72px 0 0;
+  gap: 18px;
+  padding: 0 18px 0 0;
   margin: 0;
   list-style: none;
 }
@@ -2782,11 +2785,13 @@ html {
   flex: none;
   display: flex;
   align-items: center;
-  height: 60px;
-  padding: 4px 14px;
-  border: 1px solid var(--rr-line);
-  border-radius: 0;
-  background: var(--rr-white);
+  justify-content: center;
+  width: 168px;
+  height: 84px;
+  padding: 0;
+  border: 1px solid #E8E1D1;
+  border-radius: 6px;
+  background: #FFFFFF;
   font:
     700 13px "Satoshi",
     sans-serif;
@@ -2799,8 +2804,8 @@ html {
 .lm-set img {
   width: auto;
   height: auto;
-  max-width: 150px;
-  max-height: 46px;
+  max-width: 128px;
+  max-height: 48px;
   object-fit: contain;
   display: block;
   transition: transform 0.25s;
@@ -2815,12 +2820,8 @@ html {
 }
 @media (max-width: 760px) {
   .lm-set {
-    gap: 48px;
-    padding-right: 48px;
-  }
-  .lm-set img {
-    max-width: 120px;
-    max-height: 38px;
+    gap: 18px;
+    padding-right: 18px;
   }
 }
 /* ===== Homepage section color rhythm ===== */
@@ -3166,12 +3167,12 @@ html {
   --rr-navy-soft: #22354e;
   --rr-navy-rgb: 14, 32, 56;
   --rr-navy-deep-rgb: 14, 32, 56;
-  --rr-coral: #e44535;
-  --rr-coral-dark: #d83c30;
+  --rr-coral: #C93A2B;
+  --rr-coral-dark: #C93A2B;
   --rr-coral-light: #d5a677;
   --rr-coral-pale: #d5a677;
   --rr-coral-tint: #e8e0d0;
-  --rr-coral-rgb: 228, 69, 53;
+  --rr-coral-rgb: 201, 58, 43;
   --rr-beige: #e8e0d0;
   --rr-beige-border: #d8cbb4;
   --rr-beige-line: #d8cbb4;

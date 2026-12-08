@@ -65,11 +65,11 @@ if (!$rr_privacy_policy_url) {
             </a>
           </li>
           <li>
-            <a href="mailto:office@ravirao.com">
+            <a href="mailto:<?php echo esc_attr(antispambot(RAVIRAO_THEME_CONTACT_EMAIL)); ?>">
               <span class="business-enquiry-section__icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
               </span>
-              <span class="business-enquiry-section__contact">office@ravirao.com<small>Write to the team</small></span>
+              <span class="business-enquiry-section__contact"><?php echo esc_html(antispambot(RAVIRAO_THEME_CONTACT_EMAIL)); ?><small>Write to the team</small></span>
             </a>
           </li>
         </ul>

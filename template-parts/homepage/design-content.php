@@ -104,9 +104,7 @@ $homepage_upcoming_events = get_posts([
             <div class="hero-copy">
                 <div class="eyebrow">DR. RAVI RAO </div>
                 <h1 class="serif">Strategic Astro-Vaastu for Enterprises, Developers and Leaders Worldwide</h1>
-                <p class="hero-intro">For over 35 years, Dr. Ravi Rao has advised industrial groups, developers and
-                    business families on site, layout and timing &mdash; combining Vaastu Shastra, India&rsquo;s
-                    classical science of space, with the timing discipline of Jyotisha.</p>
+                <p class="hero-intro">For over 35 years, Dr. Ravi Rao has advised industrial groups, developers, entrepreneurs and business families across the globe on site, layout and timing — combining Vaastu Shastra and Jyotisha, India's classical sciences of space and time. The result: stability, profitability and lasting growth.</p>
                 <p class="hero-regions">Advising clients in India, the UAE, the UK, the USA, Canada, Australia, Africa
                     and South-East Asia.</p>
                 <div class="hero-actions">
@@ -380,10 +378,10 @@ $homepage_upcoming_events = get_posts([
                             <text class="lb" x="107" y="107" fill="#fff">NW</text>
                         </g>
                         <g class="nd">
-                            <path d="M250 250V100l8 150-8 12-8-12z" fill="#e45b47" />
+                            <path d="M250 250V100l8 150-8 12-8-12z" fill="#C93A2B" />
                             <path d="M250 400l8-150-8-12-8 12z" fill="#fff" fill-opacity=".85" />
                         </g>
-                        <g><circle cx="250" cy="250" r="7" fill="#fff" /><circle cx="250" cy="250" r="3" fill="#e45b47" /></g>
+                        <g><circle cx="250" cy="250" r="7" fill="#fff" /><circle cx="250" cy="250" r="3" fill="#C93A2B" /></g>
                     </svg>
                 </div>
                 <span class="vp-tag">PLAN · COMPASS · ELEMENTS</span>

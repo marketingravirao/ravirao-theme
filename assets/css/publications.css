@@ -88,7 +88,7 @@
 .rr-pub-page .rr-pub-quote {
   margin: 1.75rem 0;
   padding: .25rem 0 .25rem 1.25rem;
-  border-left: 2px solid var(--rr-coral, #e94e3c);
+  border-left: 2px solid var(--rr-coral, #C93A2B);
 }
 .rr-pub-page .rr-pub-quote blockquote {
   margin: 0;
@@ -160,9 +160,9 @@
   gap: .45em;
   min-height: 2.875rem;
   padding: .75rem 1.375rem;
-  border: 1px solid var(--rr-coral, #e94e3c);
+  border: 1px solid var(--rr-coral, #C93A2B);
   border-radius: 2px;
-  background: var(--rr-coral, #e94e3c);
+  background: var(--rr-coral, #C93A2B);
   color: #fff;
   font-size: .875rem;
   font-weight: 600;
@@ -203,7 +203,7 @@
   color: inherit;
   font-weight: 600;
   text-decoration: underline;
-  text-decoration-color: var(--rr-coral, #e94e3c);
+  text-decoration-color: var(--rr-coral, #C93A2B);
   text-decoration-thickness: 1px;
   text-underline-offset: .35em;
   transition: text-decoration-thickness .2s ease;
@@ -289,7 +289,7 @@
   font-weight: 600;
   letter-spacing: .14em;
   text-transform: uppercase;
-  color: var(--rr-coral, #e94e3c);
+  color: var(--rr-coral, #C93A2B);
 }
 .rr-pub-page .rr-pub-outlets ul {
   display: flex;
@@ -371,7 +371,7 @@
   font-size: .875rem;
   font-weight: 600;
   text-decoration: underline;
-  text-decoration-color: var(--rr-coral, #e94e3c);
+  text-decoration-color: var(--rr-coral, #C93A2B);
   text-decoration-thickness: 1px;
   text-underline-offset: .35em;
 }
@@ -433,7 +433,7 @@
 .rr-pub-page .rr-pub-btn:focus-visible,
 .rr-pub-page .rr-pub-link:focus-visible,
 .rr-pub-page .rr-pub-press-card:focus-visible {
-  outline: 2px solid var(--rr-coral, #e94e3c);
+  outline: 2px solid var(--rr-coral, #C93A2B);
   outline-offset: 4px;
 }
 

@@ -42,7 +42,7 @@
     /* Brand */
     --rr-blue: #3663ab;
     --rr-navy: #172d47;
-    --rr-coral: #fe4a39;
+    --rr-coral: #C93A2B;
     --rr-white: #ffffff;
     --rr-black: #000000;
 
@@ -53,7 +53,7 @@
     --rr-navy-soft: #27496f;
 
     /* Coral scale */
-    --rr-coral-dark: #d93a2b;
+    --rr-coral-dark: #C93A2B;
     --rr-coral-light: #ffb2a7;
     --rr-coral-pale: #ffded8;
     --rr-coral-tint: #fcefe9;
@@ -142,7 +142,7 @@
     --rr-blue-pale-rgb: 169, 201, 240;
     --rr-navy-rgb: 23, 45, 71;
     --rr-navy-deep-rgb: 11, 31, 58;
-    --rr-coral-rgb: 254, 74, 57;
+    --rr-coral-rgb: 201, 58, 43;
     --rr-temple-maroon-deep-rgb: 43, 14, 10;
     --rr-temple-cream-rgb: 255, 250, 240;
     --rr-temple-brown-rgb: 122, 59, 18;
@@ -172,7 +172,7 @@
     --rr-section-soft: linear-gradient(
         120deg,
         rgba(var(--rr-blue-rgb, 54, 99, 171), 0.08) 0%,
-        rgba(var(--rr-coral-rgb, 254, 74, 57), 0.055) 52%,
+        rgba(var(--rr-coral-rgb, 201, 58, 43), 0.055) 52%,
         rgba(var(--rr-blue-rgb, 54, 99, 171), 0.07) 100%
     );
 }
@@ -678,7 +678,7 @@ div.mc-main.my-calendar .list-event .details, .mc-main.my-calendar td{
 
 /* Section Headings */
 .pop-title.occasion {
-  color: #fe4a39;
+  color: #C93A2B;
   font-size: 1.14rem;
   font-weight: 600;
   margin: 22px 0 10px 0;
@@ -721,7 +721,7 @@ div.mc-main.my-calendar .list-event .details, .mc-main.my-calendar td{
 
 .muhurat-details img:hover {
   transform: scale(1.23) rotate(-4deg);
-  box-shadow: 0 0 18px #fe4a3942;
+  box-shadow: 0 0 18px #c93a2b42;
 }
 
 .muhurat-moreinfo{
@@ -766,7 +766,7 @@ div.mc-main.my-calendar .list-event .details, .mc-main.my-calendar td{
 }
 
 .print-btn button:hover {
-  background: #fe4a39;
+  background: #C93A2B;
   color: #fff;
 }
 
@@ -1074,7 +1074,7 @@ body:has(.mc-main .single-event) .mc-main .single-event {
 
 .mc-main .single-event .pop-title.occasion {
     margin: 0 0 10px;
-    color: #fe4a39;
+    color: #C93A2B;
     font-size: 15px;
     font-weight: 700;
 }

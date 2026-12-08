@@ -238,32 +238,46 @@ add_filter('body_class', function ($classes) {
 add_filter('wp_nav_menu_objects', function ($items, $args) {
     $publication_path = untrailingslashit((string) wp_parse_url(home_url('/about-us/page-publications/'), PHP_URL_PATH));
     $publication_alias_path = untrailingslashit((string) wp_parse_url(home_url('/about-us/publications/'), PHP_URL_PATH));
-    $footer_service_labels = [
-        '/services/temple-vaastu' => __('Vaastu for Temples', 'ravirao-theme'),
-        '/services/township-public-places-vaastu' => __('Vaastu for Townships and Public Places', 'ravirao-theme'),
+    $education_menu_urls = [
+        'jyotish-courses' => home_url('/education/jyotish-courses/'),
+        'vaastu-courses' => home_url('/education/vaastu-courses/'),
+        'workshops-seminars' => home_url('/education/workshops-seminars/'),
     ];
+    $filtered_items = [];
 
     foreach ($items as $item) {
         $item_path = untrailingslashit((string) wp_parse_url($item->url, PHP_URL_PATH));
+        $theme_location = isset($args->theme_location) ? $args->theme_location : '';
+
+        if ($theme_location === 'primary') {
+            $item_title_slug = sanitize_title(html_entity_decode(wp_strip_all_tags($item->title), ENT_QUOTES, get_bloginfo('charset')));
+            if ($item_title_slug === 'gallery' && (string) $item->menu_item_parent === '0') {
+                continue;
+            }
+            if (isset($education_menu_urls[$item_title_slug])) {
+                $item->url = $education_menu_urls[$item_title_slug];
+            }
+        }
+
         if ($item_path === $publication_path || $item_path === $publication_alias_path) {
             $item->title = __('Publications & Press', 'ravirao-theme');
             $item->url = home_url('/about-us/page-publications/');
         } elseif (
-            isset($args->theme_location) &&
-            $args->theme_location === 'footer' &&
+            $theme_location === 'footer' &&
             ($item_path === '/clients' || $item->title === 'Clients & Sectors')
         ) {
             $item->title = __('Clients', 'ravirao-theme');
         } elseif (
-            isset($args->theme_location) &&
-            $args->theme_location === 'footer_consultations' &&
-            isset($footer_service_labels[$item_path])
+            in_array($theme_location, ['primary', 'footer_consultations'], true) &&
+            $item_path === '/services/township-public-places-vaastu'
         ) {
-            $item->title = $footer_service_labels[$item_path];
+            $item->title = __('Vaastu for Townships and Public Places', 'ravirao-theme');
         }
+
+        $filtered_items[] = $item;
     }
 
-    return $items;
+    return $filtered_items;
 }, 10, 2);
 
 add_action('template_redirect', function () {

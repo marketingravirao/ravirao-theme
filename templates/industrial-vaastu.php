@@ -66,8 +66,8 @@ get_header();
         <svg class="industrial-vaastu__compass-svg" viewBox="0 0 500 500" aria-hidden="true" focusable="false">
           <defs>
             <linearGradient id="rr-iv-sweep" gradientUnits="userSpaceOnUse" x1="250" y1="0" x2="150" y2="0">
-              <stop offset="0" stop-color="#e45b47" stop-opacity=".55" />
-              <stop offset="1" stop-color="#e45b47" stop-opacity="0" />
+              <stop offset="0" stop-color="#C93A2B" stop-opacity=".55" />
+              <stop offset="1" stop-color="#C93A2B" stop-opacity="0" />
             </linearGradient>
           </defs>
           <g id="rr-iv-layer-rings" fill="none" stroke="#fff">
@@ -88,7 +88,7 @@ get_header();
           <path id="rr-iv-layer-spokes"
             d="M250.0 68.0L250.0 30.0M319.6 81.9L334.2 46.7M378.7 121.3L405.6 94.4M418.1 180.4L453.3 165.8M432.0 250.0L470.0 250.0M418.1 319.6L453.3 334.2M378.7 378.7L405.6 405.6M319.6 418.1L334.2 453.3M250.0 432.0L250.0 470.0M180.4 418.1L165.8 453.3M121.3 378.7L94.4 405.6M81.9 319.6L46.7 334.2M68.0 250.0L30.0 250.0M81.9 180.4L46.7 165.8M121.3 121.3L94.4 94.4M180.4 81.9L165.8 46.7"
             fill="none" stroke="#fff" stroke-opacity=".4" />
-          <path id="rr-iv-layer-north-marker" d="M250 2L240 24L260 24Z" fill="#e45b47" />
+          <path id="rr-iv-layer-north-marker" d="M250 2L240 24L260 24Z" fill="#C93A2B" />
           <g id="rr-iv-layer-labels" font-size="15" font-weight="700" text-anchor="middle" dominant-baseline="middle">
             <text class="industrial-vaastu__compass-label industrial-vaastu__compass-label--north"
               style="animation-delay:-.8s" x="250.0" y="47.0" fill="#ff8a78">N</text><text
@@ -104,12 +104,12 @@ get_header();
           <g id="rr-iv-layer-needle"
             class="industrial-vaastu__compass-needle industrial-vaastu__compass-needle--rotating">
             <path d="M250 250L250 100A150 150 0 0 0 153.6 135.1Z" fill="url(#rr-iv-sweep)" />
-            <path d="M250 100L258 250L250 262L242 250Z" fill="#e45b47" />
+            <path d="M250 100L258 250L250 262L242 250Z" fill="#C93A2B" />
             <path d="M250 400L258 250L250 238L242 250Z" fill="#fff" fill-opacity=".85" />
           </g>
           <g id="rr-iv-layer-hub">
             <circle cx="250" cy="250" r="7" fill="#fff" />
-            <circle cx="250" cy="250" r="3" fill="#e45b47" />
+            <circle cx="250" cy="250" r="3" fill="#C93A2B" />
           </g>
         </svg>
       </div>
@@ -157,8 +157,8 @@ get_header();
     aria-labelledby="rr-iv-perspective">
     <div class="industrial-vaastu__container industrial-vaastu__perspective-flow rr-reveal rr-reveal-left">
       <figure class="industrial-vaastu__feature-figure industrial-vaastu__feature-figure--portrait">
-        <img src="<?php echo esc_url('https://rrstaging.ravirao.com/wp-content/uploads/2026/11/download.jpg'); ?>"
-          alt="Industrial facility" loading="lazy" width="1400" height="700">
+        <img src="<?php echo esc_url(get_theme_file_uri('/assets/images/industrial-vaastu/iIndustrial-vaastu-the-Perspective-image.png')); ?>"
+          alt="Dr. Ravi Rao at an industrial facility" loading="lazy" width="1086" height="1448">
         <figcaption>Site / Structure / Function</figcaption>
       </figure>
       <p class="industrial-vaastu__eyebrow">Industrial Vaastu / The Perspective</p>

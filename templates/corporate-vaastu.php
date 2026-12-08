@@ -55,8 +55,8 @@ get_header();
         <svg class="residential-vaastu__compass-svg" viewBox="0 0 500 500" aria-hidden="true" focusable="false">
           <defs>
             <linearGradient id="residential-vaastu-compass-sweep" gradientUnits="userSpaceOnUse" x1="250" y1="0" x2="150" y2="0">
-              <stop offset="0" stop-color="#e44535" stop-opacity=".55" />
-              <stop offset="1" stop-color="#e44535" stop-opacity="0" />
+              <stop offset="0" stop-color="#C93A2B" stop-opacity=".55" />
+              <stop offset="1" stop-color="#C93A2B" stop-opacity="0" />
             </linearGradient>
           </defs>
           <g fill="none" stroke="#fff">
@@ -70,7 +70,7 @@ get_header();
           <circle class="residential-vaastu__compass-dots" cx="250" cy="250" r="212" fill="none" stroke="#fff" stroke-opacity=".5" stroke-dasharray="2 9" />
           <circle class="residential-vaastu__compass-pulse" cx="250" cy="250" r="180" fill="none" stroke="#fff" stroke-width="1.5" />
           <path d="M250 68V30M319.6 81.9L334.2 46.7M378.7 121.3L405.6 94.4M418.1 180.4L453.3 165.8M432 250H470M418.1 319.6L453.3 334.2M378.7 378.7L405.6 405.6M319.6 418.1L334.2 453.3M250 432V470M180.4 418.1L165.8 453.3M121.3 378.7L94.4 405.6M81.9 319.6L46.7 334.2M68 250H30M81.9 180.4L46.7 165.8M121.3 121.3L94.4 94.4M180.4 81.9L165.8 46.7" fill="none" stroke="#fff" stroke-opacity=".4" />
-          <path d="M250 2L240 24H260Z" fill="#e44535" />
+          <path d="M250 2L240 24H260Z" fill="#C93A2B" />
           <g font-size="15" font-weight="700" text-anchor="middle" dominant-baseline="middle">
             <text class="residential-vaastu__compass-label residential-vaastu__compass-label--north" x="250" y="47" fill="#ff8a78">N</text>
             <text class="residential-vaastu__compass-label" x="393.5" y="106.5" fill="#fff">NE</text>
@@ -83,12 +83,12 @@ get_header();
           </g>
           <g class="residential-vaastu__compass-needle">
             <path d="M250 250V100A150 150 0 0 0 153.6 135.1Z" fill="url(#residential-vaastu-compass-sweep)" />
-            <path d="M250 100L258 250L250 262L242 250Z" fill="#e44535" />
+            <path d="M250 100L258 250L250 262L242 250Z" fill="#C93A2B" />
             <path d="M250 400L258 250L250 238L242 250Z" fill="#fff" fill-opacity=".85" />
           </g>
           <g>
             <circle cx="250" cy="250" r="7" fill="#fff" />
-            <circle cx="250" cy="250" r="3" fill="#e44535" />
+            <circle cx="250" cy="250" r="3" fill="#C93A2B" />
           </g>
         </svg>
       </div>

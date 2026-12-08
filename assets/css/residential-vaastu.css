@@ -1,8 +1,8 @@
 /* Residential Vaastu page template. The shared enquiry form is restyled below
    using the page body class; its markup remains in the branded footer. */
 .residential-vaastu {
-  --rv-coral: #e44535;
-  --rv-coral-dark: #d83c30;
+  --rv-coral: #C93A2B;
+  --rv-coral-dark: #C93A2B;
   --rv-coral-light: #ffb2a7;
   --rv-ink: #172d47;
   --rv-body: #35495e;
@@ -636,7 +636,7 @@
   position: relative;
   overflow: hidden;
   padding: 46px 0;
-  background: linear-gradient(105deg, #d83c30 0%, var(--rv-coral) 57%, #c7352d 100%);
+  background: linear-gradient(105deg, #C93A2B 0%, var(--rv-coral) 57%, #C93A2B 100%);
   color: #fff;
 }
 

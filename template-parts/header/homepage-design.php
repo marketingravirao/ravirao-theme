@@ -1,7 +1,7 @@
 <?php
 if (!defined('ABSPATH')) { exit; }
 
-$contact_email = RAVIRAO_THEME_CONTACT_EMAIL;
+$contact_email = antispambot(RAVIRAO_THEME_CONTACT_EMAIL);
 ?>
 <div class="topbar">
   <span class="tb-l">

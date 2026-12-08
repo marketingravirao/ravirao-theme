@@ -247,7 +247,7 @@ get_header();
         </tbody>
       </table>
 
-      <p class="rr-pub-closing">For interviews and speaking invitations, write to <a class="rr-pub-link" href="mailto:office@ravirao.com">office@ravirao.com</a>.</p>
+      <p class="rr-pub-closing">For interviews and speaking invitations, write to <a class="rr-pub-link" href="mailto:<?php echo esc_attr(antispambot(RAVIRAO_THEME_CONTACT_EMAIL)); ?>"><?php echo esc_html(antispambot(RAVIRAO_THEME_CONTACT_EMAIL)); ?></a>.</p>
     </div>
   </section>
 

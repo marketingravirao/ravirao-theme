@@ -877,7 +877,7 @@
 
 .business-enquiry-section--standard .business-enquiry-copy .business-enquiry-section__services {
     margin: 0;
-    color: #d83c30;
+    color: #C93A2B;
     font-size: 11px;
     font-weight: 800;
     letter-spacing: 0.14em;
@@ -901,7 +901,7 @@
 }
 
 .business-enquiry-section--standard .business-enquiry-section__icon svg {
-    color: #d83c30;
+    color: #C93A2B;
 }
 
 .business-enquiry-section--standard .business-enquiry-section__channels a:hover .business-enquiry-section__icon {
@@ -920,7 +920,7 @@
 
 .business-enquiry-section--standard .business-enquiry-form {
     padding: 30px;
-    border-top: 5px solid #d83c30;
+    border-top: 5px solid #C93A2B;
     background: #e8e0d0;
 }
 
@@ -1130,10 +1130,11 @@
 .rr-site-footer__logo img {
     display: block;
     width: auto;
-    height: clamp(28px, 7vw, 36px);
-    padding: 10px 14px;
-    border-radius: 2px;
-    background: #f6f0e4;
+    height: calc(2.8rem - 18px);
+    padding: 8px 14px;
+    border: 1px solid #cba882;
+    border-radius: 3px;
+    background: #faeee0;
     box-sizing: content-box;
     object-fit: contain;
 }
@@ -1198,7 +1199,7 @@
 footer#site-footer .rr-site-footer__column h2.rr-site-footer__heading {
     margin: 0 0 16px;
     padding-left: 10px;
-    border-left: 3px solid #e45b47;
+    border-left: 3px solid #C93A2B;
     color: #f6f0e4;
     font-size: 18px !important;
     font-weight: 700 !important;
