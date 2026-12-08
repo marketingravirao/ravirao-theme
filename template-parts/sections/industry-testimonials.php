@@ -41,6 +41,12 @@ $testimonials = $section_args['variant'] === 'homepage-design'
             'role' => 'Client',
         ],
         [
+            'title' => 'Expert guidance & clarity',
+            'quote' => 'The best part of Dr. Rao, if I may say so, is three characteristics. The first is clarity in explaining Vaastu, the second is his convincing ability, and finally, his patient listening to our expectations.',
+            'name' => 'Business Owner, BPO',
+            'role' => 'Corporate client',
+        ],
+        [
             'title' => 'Architectural integrity with Astro-Vaastu',
             'quote' => 'As an architect, I have always appreciated how spatial planning impacts human well-being, and working alongside Dr. Ravi Rao in Ahmedabad in 2003 was a truly rewarding chapter in my career. Together, we collaborated on a wide spectrum of residential and large-scale industrial projects, including prestigious assignments for elite clients. Dr. Rao possesses a rare command over Astro-Vaastu, translating complex principles into practical, harmonious spatial solutions without compromising architectural integrity. Even over two decades later, I deeply value our association and wholeheartedly recommend him to anyone seeking authentic, insightful Vaastu consultation.',
             'name' => 'Mudassar Shaikh',
@@ -51,6 +57,12 @@ $testimonials = $section_args['variant'] === 'homepage-design'
             'quote' => 'We had a wonderful experience with Dr. Rao while getting a Vaastu consultation done for both our house and office. He has a deep understanding. His guidance was clear, practical and thoughtful. What impressed us most was the confidence he gives through his advice. We are extremely satisfied with our entire experience. Thank you, Dr. Rao, for your valuable guidance and support! 🙏',
             'name' => 'Mrs. Jyoti Kediya',
             'role' => 'Residential and Office Client',
+        ],
+        [
+            'title' => 'A kind-hearted, positive approach',
+            'quote' => 'Excellent approach, a kind-hearted person, and very friendly staff. Despite being a very busy person, Dr. Rao always maintains such a positive approach. I personally thank him and his entire office team.',
+            'name' => 'Mr. Nilesh Rajanikant Desai',
+            'role' => 'Director and Honorary Joint Secretary, Managing Committee, Karnavati Club, Ahmedabad',
         ],
     ]
     : [
