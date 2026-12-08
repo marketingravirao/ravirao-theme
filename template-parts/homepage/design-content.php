@@ -9,7 +9,7 @@ $cio_story_url = $cio_story ? get_permalink($cio_story) : home_url('/journal/the
 $homepage_gallery_query = new WP_Query([
     'post_type' => 'gallery',
     'post_status' => 'publish',
-    'posts_per_page' => 4,
+    'posts_per_page' => 6,
     'no_found_rows' => true,
     'tax_query' => [
         [
@@ -408,8 +408,8 @@ $homepage_upcoming_events = get_posts([
             <div class="wrap">
                 <div class="section-heading home-gallery__heading">
                     <div>
-                        <div class="eyebrow">05 / Gallery</div>
-                        <h2 class="serif" id="selected-engagements-title">In pictures</h2>
+                        <div class="eyebrow">03 / Gallery</div>
+                        <h2 class="serif" id="selected-engagements-title">The journey in <em>pictures and film</em></h2>
                     </div>
                     <p class="lead">Recent moments from Dr. Rao's work, travels and life.</p>
                 </div>
