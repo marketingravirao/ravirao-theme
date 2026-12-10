@@ -98,8 +98,6 @@ add_action('wp_enqueue_scripts', function () {
         'templates/corporate-vaastu.php',
         'templates/commercial-vaastu.php',
         'templates/industrial-vaastu.php',
-        'templates/about-publications.php',
-        'templates/page-publications.php',
     ])) {
         ravirao_theme_enqueue_reviews_slider();
     }

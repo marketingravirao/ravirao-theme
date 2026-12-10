@@ -7,7 +7,7 @@ if (!$rr_privacy_policy_url) {
     $rr_privacy_policy_url = home_url('/privacy-policy/');
 }
 ?>
-<?php if (!$rr_is_education_page) : ?>
+<?php if (!$rr_is_education_page && ($args['show_consultation'] ?? true)) : ?>
 <section class="business-enquiry-section<?php echo $rr_is_temple_vaastu_page ? '' : ' business-enquiry-section--standard'; ?>" id="business-enquiry" aria-labelledby="business-enquiry-heading">
     <?php if ($rr_is_temple_vaastu_page) : ?>
       <div class="business-enquiry-section__heading rr-container">
