@@ -1,23 +1,4 @@
 'use strict';
-var cioCoverStoryButton = document.getElementById('cio-cover-story-button');
-var cioCoverStoryDialog = document.getElementById('cio-cover-story-dialog');
-if (cioCoverStoryButton && cioCoverStoryDialog) {
-  var cioCoverStoryClose = cioCoverStoryDialog.querySelector('.cio-story-dialog__close');
-  if (cioCoverStoryClose) {
-    cioCoverStoryClose.addEventListener('click', function () {
-      cioCoverStoryDialog.close();
-    });
-  }
-  cioCoverStoryDialog.addEventListener('click', function (event) {
-    if (event.target === cioCoverStoryDialog) {
-      cioCoverStoryDialog.close();
-    }
-  });
-  cioCoverStoryButton.addEventListener('click', function () {
-    cioCoverStoryDialog.showModal();
-  });
-}
-
 /* --- videos: load hosted and YouTube players only on click --- */
 document.querySelectorAll('.video-frame[data-youtube-id]').forEach(function (frame) {
   var playButton = frame.querySelector('.vf-poster');

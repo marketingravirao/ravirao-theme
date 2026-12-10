@@ -4009,60 +4009,6 @@ html {
   transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
-#media .cio-story-dialog {
-  width: fit-content;
-  max-width: calc(100vw - 32px);
-  max-height: calc(100vh - 32px);
-  padding: 0;
-  overflow: visible;
-  border: 0;
-  background: transparent;
-  color: var(--rr-white);
-}
-
-#media .cio-story-dialog::backdrop {
-  background: rgba(var(--rr-navy-rgb), 0.86);
-  backdrop-filter: blur(4px);
-}
-
-#media .cio-story-dialog__panel {
-  position: relative;
-  overflow: hidden;
-  background: var(--rr-white);
-  box-shadow: 0 24px 80px rgba(var(--rr-black-rgb), 0.55);
-}
-
-#media .cio-story-dialog iframe {
-  display: block;
-  width: min(400px, calc(100vw - 48px));
-  height: min(300px, calc(100vh - 96px));
-  border: 0;
-}
-
-#media .cio-story-dialog__close {
-  position: absolute;
-  z-index: 1;
-  top: 8px;
-  right: 8px;
-  display: grid;
-  width: 36px;
-  height: 36px;
-  padding: 0;
-  border: 1px solid rgba(var(--rr-navy-rgb), 0.18);
-  border-radius: 50%;
-  background: var(--rr-white);
-  color: var(--rr-navy);
-  font-size: 26px;
-  line-height: 1;
-  cursor: pointer;
-  place-items: center;
-}
-
-#media .cio-story-dialog__close:focus-visible {
-  outline: 2px solid var(--rr-coral);
-  outline-offset: 3px;
-}
-
 #media .cio-card__button:hover {
   transform: translateY(-2px);
   background: var(--rr-white);

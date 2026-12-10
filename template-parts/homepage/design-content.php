@@ -549,18 +549,9 @@ $homepage_upcoming_events = get_posts([
                     <div class="cio-card__meta">THE CIO WORLD · MARCH 2026 · ISSUE 09</div>
                     <h2 class="serif">Dr. Ravi Rao: The Cosmic Architect</h2>
                     <p class="cio-card__description">Featured on the cover of The CIO World’s March 2026 edition, highlighting his professional journey, work in Astro-Vaastu and vision for the future of traditional knowledge.</p>
-                    <button class="cio-card__button" id="cio-cover-story-button" type="button"
-                        data-cta="home_cio_read">Read the Cover Story <span aria-hidden="true">→</span></button>
-                    <dialog class="cio-story-dialog" id="cio-cover-story-dialog" aria-label="The CIO World cover story">
-                        <div class="cio-story-dialog__panel">
-                            <button class="cio-story-dialog__close" type="button" aria-label="Close cover story">&times;</button>
-                            <iframe
-                                src="https://magazine.thecioworldmedia.com/2026/the-impact-leaders-2026-march2026/"
-                                title="The Impact Leaders 2026, March 2026"
-                                width="400" height="300" frameborder="0" scrolling="no"
-                                marginwidth="0" marginheight="0" allowfullscreen loading="lazy"></iframe>
-                        </div>
-                    </dialog>
+                    <a class="cio-card__button"
+                        href="<?php echo esc_url(get_theme_file_uri('/assets/pdf/cio-pdf/' . rawurlencode('Ravi Rao pages- CIO Journal 2026.pdf'))); ?>"
+                        data-cta="home_cio_read">Read the Cover Story <span aria-hidden="true">→</span></a>
                 </div>
             </article>
             <div class="cio-card__all">
