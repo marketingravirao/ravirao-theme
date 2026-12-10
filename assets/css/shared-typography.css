@@ -98,3 +98,8 @@ body.home p.lead {
 .rr-hero__title em {
   font: inherit;
 }
+
+/* Keep the hero font on emphasized text and the spans added by the word animation. */
+.rr-hero__title :is(em, .rr-hero-word-wrap, .rr-hero-word) {
+  font-family: inherit !important;
+}
