@@ -138,7 +138,7 @@ get_header();
         <p class="residential-vaastu__text">Every township or public development brings together residential and commercial buildings, road networks, open spaces, water bodies, natural landscapes and community facilities. Drawing upon over 35 years of professional experience, Dr. Ravi Rao integrates the ancient wisdom of Vaastu Shastra with contemporary master planning, architecture and urban development.</p>
       </div>
       <figure class="residential-vaastu__feature">
-        <img src="<?php echo esc_url($rr_rv_image('house-construction.jpg')); ?>" alt="<?php esc_attr_e('Large-scale development illustrating the importance of integrated master planning', 'ravirao-theme'); ?>" loading="lazy" width="1500" height="1000">
+        <img src="<?php echo esc_url($rr_township_image('perspective.jpg')); ?>" alt="<?php esc_attr_e('Modern waterfront building viewed from across the water', 'ravirao-theme'); ?>" loading="lazy" width="5984" height="3989">
         <figcaption>LAND <span aria-hidden="true">/</span> MASTER PLAN <span aria-hidden="true">/</span> COMMUNITY</figcaption>
       </figure>
     </div>
