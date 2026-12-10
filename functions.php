@@ -96,6 +96,7 @@ add_action('wp_enqueue_scripts', function () {
     if (is_front_page() || is_page_template('front-page.php') || ravirao_theme_is_template([
         'templates/residential-vaastu.php',
         'templates/corporate-vaastu.php',
+        'templates/commercial-vaastu.php',
         'templates/industrial-vaastu.php',
         'templates/about-publications.php',
         'templates/page-publications.php',
@@ -227,6 +228,9 @@ add_action('wp_enqueue_scripts', function () {
         'templates/township-public-vaastu.php',
     ])) {
         ravirao_theme_style('ravirao-theme-residential-vaastu', '/assets/css/residential-vaastu.css', ['ravirao-theme-base']);
+        if (is_page_template('templates/commercial-vaastu.php')) {
+            ravirao_theme_style('ravirao-theme-commercial-vaastu', '/assets/css/commercial-vaastu.css', ['ravirao-theme-residential-vaastu']);
+        }
     } elseif (ravirao_theme_is_template(['templates/about-us.php', 'templates/services.php'])) {
         ravirao_theme_style('ravirao-theme-page-directory', '/assets/css/page-directory.css', ['ravirao-theme-base']);
     } elseif (is_page_template('templates/muhurat-calendar.php')) {

@@ -1,7 +1,7 @@
 <?php if (!defined('ABSPATH')) { exit; } ?>
 <section class="residential-vaastu__section residential-vaastu__faq-section" aria-labelledby="residential-vaastu-faq-title">
   <div class="residential-vaastu__container residential-vaastu__faq">
-    <p class="rr-eyebrow residential-vaastu__eyebrow">06 / Questions</p>
+    <p class="rr-eyebrow residential-vaastu__eyebrow"><?php echo esc_html($args['eyebrow'] ?? '06 / Questions'); ?></p>
     <h2 class="residential-vaastu__title" id="residential-vaastu-faq-title">Before you get in touch</h2>
     <?php foreach ($args['items'] as [$question, $answer]) : ?>
       <details class="residential-vaastu__faq-item">

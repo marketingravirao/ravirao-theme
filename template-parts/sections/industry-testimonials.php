@@ -6,16 +6,22 @@ if (!defined('ABSPATH')) {
 $section_args = wp_parse_args($args ?? [], [
     'variant' => 'default',
     'id' => 'rr-industry-testimonials',
+    'section_id' => '',
     'title' => 'What Industry Leaders Say About Dr. Rao’s Vaastu Expertise',
     'eyebrow' => '',
     'reveal_heading' => false,
+    'cta_label' => '',
+    'cta_tracking' => '',
 ]);
 
 $is_homepage = $section_args['variant'] === 'homepage-design';
 if ($is_homepage) {
     $section_args['id'] = 'testimonials-heading';
+    $section_args['section_id'] = 'testimonials';
     $section_args['title'] = 'Clients & architects on working with Dr. Rao';
     $section_args['eyebrow'] = '06 / Testimonials';
+    $section_args['cta_label'] = 'Request a Private Consultation';
+    $section_args['cta_tracking'] = 'home_testimonials_cta';
 }
 
 $testimonials = $is_homepage
@@ -100,7 +106,7 @@ $testimonials = $is_homepage
 ravirao_theme_enqueue_reviews_slider();
 
 ?>
-<section class="rr-reviews"<?php if ($is_homepage) : ?> id="testimonials"<?php endif; ?>
+<section class="rr-reviews"<?php if ($section_args['section_id']) : ?> id="<?php echo esc_attr($section_args['section_id']); ?>"<?php endif; ?>
   aria-labelledby="<?php echo esc_attr($section_args['id']); ?>">
   <div class="rr-reviews__inner">
     <header class="rr-reviews__heading"<?php if ($section_args['reveal_heading']) : ?> data-reveal<?php endif; ?>>
@@ -140,10 +146,10 @@ ravirao_theme_enqueue_reviews_slider();
       </div>
     </div>
 
-    <?php if ($is_homepage) : ?>
+    <?php if ($section_args['cta_label']) : ?>
       <div class="rr-reviews__actions">
-        <a class="rr-reviews__cta" href="#business-enquiry" data-cta="home_testimonials_cta">
-          Request a Private Consultation <span aria-hidden="true">→</span>
+        <a class="rr-reviews__cta" href="#business-enquiry"<?php if ($section_args['cta_tracking']) : ?> data-cta="<?php echo esc_attr($section_args['cta_tracking']); ?>"<?php endif; ?>>
+          <?php echo esc_html($section_args['cta_label']); ?> <span aria-hidden="true">→</span>
         </a>
       </div>
     <?php endif; ?>
