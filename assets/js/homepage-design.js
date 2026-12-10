@@ -127,11 +127,8 @@ document.querySelectorAll('.home-film__frame[data-playback-id]').forEach(functio
     mb.addEventListener('click', function () { var o = menu.classList.toggle('open'); mb.setAttribute('aria-expanded', o); mb.textContent = o ? 'Close' : 'Menu'; });
     menu.addEventListener('click', function (e) { if (e.target.tagName === 'A') { menu.classList.remove('open'); mb.setAttribute('aria-expanded', 'false'); mb.textContent = 'Menu'; } });
   }
-  /* --- quick-contact button appears after the hero --- */
-  var wa = document.querySelector('.wa-float');
-  if (wa) { var t = function () { wa.classList.toggle('show', window.scrollY > 760); }; window.addEventListener('scroll', t, { passive: true }); t(); }
   /* --- CTA click tracking (GTM / GA4 ready: dataLayer event "cta_click") --- */
-  document.addEventListener('click', function (e) { var a = e.target.closest('[data-cta]'); if (a) dl({ event: 'cta_click', cta: a.getAttribute('data-cta') }); });
+  document.addEventListener('click', function (e) { var a = e.target.closest('[data-cta]'); if (a && !a.classList.contains('wa-float')) dl({ event: 'cta_click', cta: a.getAttribute('data-cta') }); });
   /* --- consultation form --- */
   var f = document.getElementById('consultation-form'); if (!f) return;
   var q = new URLSearchParams(location.search);

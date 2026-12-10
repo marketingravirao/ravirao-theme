@@ -1,6 +1,26 @@
 (() => {
     'use strict';
 
+    const whatsappButton = document.querySelector('.wa-float');
+
+    if (whatsappButton) {
+        const updateWhatsappVisibility = () => {
+            const scrollableHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const threshold = Math.min(760, Math.max(0, scrollableHeight));
+            whatsappButton.classList.toggle('show', window.scrollY >= threshold - 1);
+        };
+
+        window.addEventListener('scroll', updateWhatsappVisibility, { passive: true });
+        window.addEventListener('resize', updateWhatsappVisibility);
+        window.addEventListener('pageshow', updateWhatsappVisibility);
+        updateWhatsappVisibility();
+
+        whatsappButton.addEventListener('click', () => {
+            window.dataLayer = window.dataLayer || [];
+            window.dataLayer.push({ event: 'cta_click', cta: whatsappButton.dataset.cta });
+        });
+    }
+
     const headerGroup = document.querySelector('.site-header-group');
     const siteHeader = headerGroup?.querySelector('.site-header');
 

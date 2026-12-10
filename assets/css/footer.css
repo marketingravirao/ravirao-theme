@@ -1365,3 +1365,49 @@ footer#site-footer .rr-site-footer__column h2.rr-site-footer__heading {
         gap: 10px;
     }
 }
+
+/* Floating WhatsApp contact */
+.wa-float {
+    position: fixed;
+    right: 18px;
+    bottom: 18px;
+    z-index: 70;
+    display: grid;
+    width: 54px;
+    height: 54px;
+    place-items: center;
+    border: 2px solid var(--rr-white);
+    border-radius: 50%;
+    background: var(--rr-blue);
+    color: var(--rr-white);
+    box-shadow: 0 10px 28px rgba(var(--rr-blue-rgb), 0.4);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(12px);
+    pointer-events: none;
+    transition: opacity 0.3s, transform 0.3s, visibility 0.3s, background-color 0.2s;
+}
+
+.wa-float.show {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    pointer-events: auto;
+}
+
+.wa-float:hover,
+.wa-float:focus-visible {
+    background: var(--rr-coral);
+    color: var(--rr-white);
+}
+
+.wa-float svg {
+    width: 24px;
+    height: 24px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .wa-float {
+        transition: none;
+    }
+}

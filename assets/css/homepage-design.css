@@ -2918,50 +2918,6 @@ html {
 
 /* --- footer --- */
 
-/* --- quiet quick-contact button (appears after the hero) --- */
-.wa-float {
-  position: fixed;
-  right: 18px;
-  bottom: 18px;
-  z-index: 70;
-  width: 54px;
-  height: 54px;
-  border-radius: 50%;
-  background: var(--rr-blue);
-  color: var(--rr-white);
-  display: grid;
-  place-items: center;
-  border: 2px solid var(--rr-white);
-  box-shadow: 0 10px 28px rgba(var(--rr-blue-rgb), 0.4);
-  opacity: 0;
-  transform: translateY(12px);
-  pointer-events: none;
-  transition:
-    opacity 0.3s,
-    transform 0.3s,
-    background 0.2s;
-}
-
-.wa-float.show {
-  opacity: 1;
-  transform: none;
-  pointer-events: auto;
-}
-
-.wa-float:hover {
-  background: var(--rr-coral);
-}
-
-.wa-float svg {
-  width: 24px;
-  height: 24px;
-  fill: none;
-  stroke: var(--rr-white);
-  stroke-width: 1.7;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
 @media (max-width: 900px) {
   .about-grid {
     grid-template-columns: 1fr;
@@ -3279,7 +3235,6 @@ html {
   .mh-photo img,
   .tc-day.today:after,
   .vf-play:after,
-  .wa-float,
   .research-card,
   .research-card__link span,
   .research__article a,
