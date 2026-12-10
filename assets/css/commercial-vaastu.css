@@ -1,0 +1,139 @@
+.commercial-vaastu-page {
+  --cv-sand: #e5d5bb;
+  --cv-cream: #f0e6d4;
+  --cv-card: #f9f3e6;
+  --cv-line: #d3c3a5;
+  --cv-muted: #4b5c6d;
+  --cv-hero-photo: url("../images/commercial-vaastu/hero-section-commercial.jpg");
+}
+
+.commercial-vaastu-page .residential-vaastu__hero,
+.commercial-vaastu-page .residential-vaastu__compass-photo {
+  background-image: var(--cv-hero-photo);
+}
+
+.commercial-vaastu-page .residential-vaastu__hero {
+  background-position: 50% 40%;
+}
+
+.commercial-vaastu-page .residential-vaastu__hero::before {
+  background: linear-gradient(90deg, #101d36f5 0%, #101d36d6 45%, #101d3630 100%);
+}
+
+.commercial-vaastu-page .residential-vaastu__compass-photo {
+  background-position: center;
+  background-size: cover;
+}
+
+.commercial-vaastu-page .residential-vaastu__text--hero:not(:last-of-type) {
+  margin-bottom: 14px;
+}
+
+.commercial-vaastu-page .residential-vaastu__highlights,
+.commercial-vaastu-page .residential-vaastu__perspective,
+.commercial-vaastu-page .residential-vaastu__spaces,
+.commercial-vaastu-page .residential-vaastu__faq-section {
+  background: var(--cv-cream);
+}
+
+.commercial-vaastu-page .residential-vaastu__trust,
+.commercial-vaastu-page .residential-vaastu__section--cream {
+  background: var(--cv-sand);
+}
+
+.commercial-vaastu-page .residential-vaastu__highlights,
+.commercial-vaastu-page .residential-vaastu__highlight,
+.commercial-vaastu-page .residential-vaastu__trust,
+.commercial-vaastu-page .residential-vaastu__service-grid,
+.commercial-vaastu-page .residential-vaastu__service-card,
+.commercial-vaastu-page .residential-vaastu__steps li,
+.commercial-vaastu-page .residential-vaastu__faq-item,
+.commercial-vaastu-page .residential-vaastu__faq-item:last-of-type {
+  border-color: var(--cv-line);
+}
+
+.commercial-vaastu-page .residential-vaastu__highlight span,
+.commercial-vaastu-page .residential-vaastu__trust-tagline {
+  color: var(--cv-muted);
+}
+
+.commercial-vaastu-page .residential-vaastu__feature {
+  height: 560px;
+}
+
+.commercial-vaastu-page .residential-vaastu__service-card {
+  background: #ffffff8c;
+}
+
+.commercial-vaastu-page .residential-vaastu__space-card {
+  border-color: var(--cv-line);
+  border-top-color: transparent;
+  background: var(--cv-card);
+}
+
+.commercial-vaastu-page .residential-vaastu__space-card:hover {
+  border-top-color: var(--rv-coral);
+}
+
+.commercial-vaastu-page .residential-vaastu__space-card > img {
+  height: 240px;
+}
+
+.commercial-vaastu__cta-copy p {
+  margin: 0 0 14px;
+}
+
+.commercial-vaastu__cta-copy p:last-of-type {
+  margin-bottom: 26px;
+}
+
+.commercial-vaastu-page .commercial-vaastu__cta-button {
+  background: #fff;
+  color: var(--rv-ink) !important;
+}
+
+.commercial-vaastu-page .commercial-vaastu__cta-button:hover {
+  background: var(--rv-cream);
+}
+
+.commercial-vaastu-page .commercial-vaastu__cta-button:focus-visible {
+  outline-color: #fff;
+}
+
+@media (min-width: 901px) {
+  .commercial-vaastu-page .residential-vaastu__service-grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  .commercial-vaastu-page .residential-vaastu__service-card {
+    grid-column: span 2;
+  }
+
+  .commercial-vaastu-page .residential-vaastu__service-card:nth-child(n + 4) {
+    grid-column: span 3;
+  }
+
+  .commercial-vaastu-page .residential-vaastu__space-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .commercial-vaastu-page .residential-vaastu__hero::before {
+    background: linear-gradient(180deg, #101d36f2 0%, #101d36d9 62%, #101d36b3 100%);
+  }
+
+  .commercial-vaastu-page .residential-vaastu__feature {
+    height: 380px;
+  }
+
+  .commercial-vaastu-page .residential-vaastu__space-card > img {
+    height: 190px;
+  }
+}
+
+@media (max-width: 600px) {
+  .commercial-vaastu-page .residential-vaastu__feature {
+    height: 280px;
+  }
+}
