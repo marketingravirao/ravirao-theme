@@ -9,7 +9,27 @@
   }
 
   const calendarParams = ['travel_month', 'travel_year', 'travel_category'];
-  const calendarKey = (url) => JSON.stringify(calendarParams.map((key) => url.searchParams.get(key)));
+  const calendarSelection = (url) => calendarParams.map((key) => url.searchParams.get(key));
+  const calendarKey = (url) => JSON.stringify(calendarSelection(url));
+  const pageUrl = () => {
+    const url = new URL(window.location.href);
+    calendarParams.forEach((name) => url.searchParams.delete(name));
+    return url;
+  };
+  const calendarUrl = (state) => {
+    const selection = state?.rrTravelCalendar;
+    if (!Array.isArray(selection) || selection.length !== calendarParams.length) {
+      return new URL(window.location.href);
+    }
+
+    const url = pageUrl();
+    calendarParams.forEach((name, index) => {
+      if (typeof selection[index] === 'string') {
+        url.searchParams.set(name, selection[index]);
+      }
+    });
+    return url;
+  };
   let renderedKey = calendarKey(new URL(window.location.href));
   let pending;
 
@@ -37,8 +57,13 @@
       const left = window.scrollX;
       const top = window.scrollY;
       const focusedIndex = [...calendar.querySelectorAll(navigationSelector)].indexOf(document.activeElement);
-      if (clickedLink && window.location.href !== url.href) {
-        window.history.pushState(null, '', url.href);
+      if (clickedLink && renderedKey !== calendarKey(url)) {
+        // These entries change calendar content in place. Native restoration can jump to their fragment.
+        window.history.scrollRestoration = 'manual';
+        window.history.pushState({
+          ...window.history.state,
+          rrTravelCalendar: calendarSelection(url),
+        }, '', pageUrl().href);
       }
       calendar.replaceChildren(...replacement.childNodes);
       renderedKey = calendarKey(url);
@@ -53,7 +78,7 @@
         if (clickedLink) {
           window.location.assign(url.href);
         } else {
-          window.location.reload();
+          window.location.replace(url.href);
         }
       }
     } finally {
@@ -91,12 +116,26 @@
     loadCalendar(url, link);
   });
 
-  window.addEventListener('popstate', () => {
-    const url = new URL(window.location.href);
+  const restoreCalendar = (state) => {
+    const url = calendarUrl(state);
     if (calendarKey(url) !== renderedKey) {
       loadCalendar(url);
     } else {
       pending?.abort();
     }
-  });
+  };
+
+  window.addEventListener('popstate', (event) => restoreCalendar(event.state));
+
+  const initialUrl = new URL(window.location.href);
+  const initialSelection = calendarSelection(initialUrl);
+  if (initialSelection.some((value) => value !== null)) {
+    // An old link still opens the requested month. Move its selection into the current history entry.
+    window.history.replaceState({
+      ...window.history.state,
+      rrTravelCalendar: initialSelection,
+    }, '', pageUrl().href);
+  } else {
+    restoreCalendar(window.history.state);
+  }
 })();
