@@ -703,8 +703,7 @@ $homepage_upcoming_events = get_posts([
     <a class="wa-float"
         href="https://wa.me/919099608886?text=Hello%20Dr.%20Ravi%20Rao%2C%20I%20would%20like%20to%20request%20a%20consultation."
         target="_blank" rel="noopener noreferrer" aria-label="Message Dr. Ravi Rao's office on WhatsApp"
-        data-cta="float_whatsapp"><svg viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M4 20l1.3-4.2A8 8 0 1 1 8.4 19z" />
-            <path d="M9 9.5c.3 2.2 2.3 4.2 4.5 4.5l1.3-1.3-2-1-.8.7a3 3 0 0 1-1.6-1.6l.7-.8-1-2z" />
-        </svg></a>
+        data-cta="float_whatsapp">
+        <?php get_template_part('template-parts/icons/whatsapp'); ?>
+    </a>
 </div>
