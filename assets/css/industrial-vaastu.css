@@ -152,8 +152,6 @@
 
 .industrial-vaastu__hero h1 span {
   color: var(--iv-coral-light);
-  font-style: italic;
-  font-family: var(--iv-font-serif) !important;
 }
 
 .industrial-vaastu__lead {

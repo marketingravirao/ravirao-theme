@@ -89,7 +89,12 @@ body.home p.lead {
 .rr-hero__title {
   font-family: "Instrument Serif", serif !important;
   font-size: clamp(2.375rem, calc(4vw + 0.625rem), 4.25rem) !important;
+  font-style: normal;
   font-weight: 400 !important;
   line-height: 1.02 !important;
   letter-spacing: -0.02em !important;
+}
+
+.rr-hero__title em {
+  font: inherit;
 }

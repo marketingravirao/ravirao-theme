@@ -161,6 +161,9 @@
 .rrj-hero h1 em,
 .rrj-section-heading h2 em {
   color: var(--rrj-red);
+}
+
+.rrj-section-heading h2 em {
   font-style: italic;
 }
 

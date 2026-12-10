@@ -223,8 +223,6 @@
 
 .rr-client-hero h1 em {
   color: var(--client-gold);
-  font-style: italic;
-  font-weight: 500;
 }
 
 .rr-client-hero-description {
