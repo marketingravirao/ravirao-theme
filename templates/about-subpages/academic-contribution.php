@@ -8,7 +8,7 @@ get_header();
       <div class="rr-academic-hero-copy rr-reveal rr-reveal-up">
         <p class="rr-eyebrow rr-about-dr-eyebrow">Learning with Dr. Ravi Rao</p>
         <h1 class="rr-hero__title" id="rr-academic-title">Astrology Courses, Online Training &amp; Workshops</h1>
-        <p>Unlock the timeless science of astrology with Dr. Ravi Rao. Learn predictive methods, cosmic insights, and practical techniques through programs for beginners and advanced seekers.</p>
+        <p class="rr-hero__lead">Unlock the timeless science of astrology with Dr. Ravi Rao. Learn predictive methods, cosmic insights, and practical techniques through programs for beginners and advanced seekers.</p>
       </div>
       <a class="rr-academic-platform rr-reveal rr-reveal-right" href="https://onlineastrologyclasses.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit OnlineAstrologyClasses.com">
         <img src="<?php echo esc_url(content_url('/uploads/2025/06/Astro-class-final-logo.jpg')); ?>" alt="OnlineAstrologyClasses.com">

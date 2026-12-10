@@ -530,8 +530,6 @@
     max-width: 38rem;
     margin: 0.85rem 0 0;
     color: #53647b;
-    font-size: 1rem;
-    line-height: 1.65;
 }
 
 .rr-publications-book-grid {
@@ -728,8 +726,6 @@
     max-width: 43rem;
     margin: 1.25rem 0 0;
     color: #354761;
-    font-size: 1.125rem;
-    line-height: 1.7;
 }
 
 .rr-academic-platform {
@@ -867,10 +863,6 @@
 @media (max-width: 600px) {
     .rr-academic-hero {
         padding: 3.5rem 1rem;
-    }
-
-    .rr-academic-hero-copy>p:last-child {
-        font-size: 1rem;
     }
 
     .rr-academic-programs {

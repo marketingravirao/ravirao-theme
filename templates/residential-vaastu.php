@@ -45,8 +45,8 @@ get_header();
         </nav>
         <p class="rr-eyebrow rr-eyebrow--light residential-vaastu__eyebrow">Specialized Vaastu Consultation / Residential</p>
         <h1 class="rr-hero__title residential-vaastu__hero-title" id="residential-vaastu-title">Residential Vaastu <em>Consultation</em></h1>
-        <p class="residential-vaastu__lead">Traditional Vaastu wisdom for modern homes.</p>
-        <p class="residential-vaastu__text residential-vaastu__text--hero">Specialized guidance for villas, bungalows, independent houses and apartments — from plot selection to existing-home assessment.</p>
+        <p class="rr-hero__lead residential-vaastu__lead">Traditional Vaastu wisdom for modern homes.</p>
+        <p class="rr-hero__supporting-copy residential-vaastu__text residential-vaastu__text--hero">Specialized guidance for villas, bungalows, independent houses and apartments — from plot selection to existing-home assessment.</p>
         <a class="residential-vaastu__button residential-vaastu__button--large" href="#business-enquiry">Discuss Your Residential Project <span aria-hidden="true">→</span></a>
       </div>
       <div class="residential-vaastu__compass" role="img" aria-label="<?php esc_attr_e('Vaastu compass around a residence', 'ravirao-theme'); ?>">

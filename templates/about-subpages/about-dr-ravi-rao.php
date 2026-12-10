@@ -28,9 +28,9 @@ get_header();
             <div class="ab-hero-copy">
                 <p class="rr-eyebrow rr-eyebrow--light eyebrow">About Dr. Ravi Rao</p>
                 <h1 id="rr-about-dr-title" class="rr-hero__title serif rr-hero-worded">Dr. Ravi Rao — A Legacy of Wisdom, Vision &amp; Astro-Vaastu Excellence</h1>
-                <p class="ab-sub">Over 30 Years of Expertise in Corporate and Industrial Astro-Vaastu, Vedic Astrology, and Strategic Business Consulting</p>
-                <p class="ab-lead">Dr. Ravi Rao is a distinguished Indian Astro-Vaastu expert, Vedic astrologer, author, and founder of Astro-Vaastu Research Centre. For more than three decades, he has advised corporate leaders, industrialists, entrepreneurs, and private clients, bringing the traditional wisdom of Vaastu Shastra and Jyotisha into the context of contemporary life and business.</p>
-                <p>Throughout his professional career, Dr. Rao has earned recognition for his work with corporate and industrial properties, his deep understanding of traditional disciplines, and his individualized approach to every project. His consulting practice spans diverse industries, regions of India, and international markets.</p>
+                <p class="rr-hero__lead ab-sub">Over 30 Years of Expertise in Corporate and Industrial Astro-Vaastu, Vedic Astrology, and Strategic Business Consulting</p>
+                <p class="rr-hero__supporting-copy ab-lead">Dr. Ravi Rao is a distinguished Indian Astro-Vaastu expert, Vedic astrologer, author, and founder of Astro-Vaastu Research Centre. For more than three decades, he has advised corporate leaders, industrialists, entrepreneurs, and private clients, bringing the traditional wisdom of Vaastu Shastra and Jyotisha into the context of contemporary life and business.</p>
+                <p class="rr-hero__supporting-copy">Throughout his professional career, Dr. Rao has earned recognition for his work with corporate and industrial properties, his deep understanding of traditional disciplines, and his individualized approach to every project. His consulting practice spans diverse industries, regions of India, and international markets.</p>
             </div>
             <span class="chip">Knowledge · Vision · Service</span>
         </div>

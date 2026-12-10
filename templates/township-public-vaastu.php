@@ -45,8 +45,8 @@ get_header();
         </nav>
         <p class="rr-eyebrow rr-eyebrow--light residential-vaastu__eyebrow">Specialized Vaastu Consultation / Townships &amp; Public Places</p>
         <h1 class="rr-hero__title residential-vaastu__hero-title" id="township-public-vaastu-title">Vaastu for Townships <em>&amp; Public Places</em></h1>
-        <p class="residential-vaastu__lead">Traditional Vaastu wisdom for large-scale developments and shared environments.</p>
-        <p class="residential-vaastu__text residential-vaastu__text--hero">Dr. Ravi Rao provides specialized Vaastu guidance for townships, integrated developments and public spaces, bringing the ancient principles of Vaastu Shastra into contemporary master planning, architecture and spatial organization.</p>
+        <p class="rr-hero__lead residential-vaastu__lead">Traditional Vaastu wisdom for large-scale developments and shared environments.</p>
+        <p class="rr-hero__supporting-copy residential-vaastu__text residential-vaastu__text--hero">Dr. Ravi Rao provides specialized Vaastu guidance for townships, integrated developments and public spaces, bringing the ancient principles of Vaastu Shastra into contemporary master planning, architecture and spatial organization.</p>
         <a class="residential-vaastu__button residential-vaastu__button--large" href="#business-enquiry">Discuss Your Development Project <span aria-hidden="true">→</span></a>
       </div>
       <div class="residential-vaastu__compass" role="img" aria-label="<?php esc_attr_e('Vaastu compass for large-scale township and public place planning', 'ravirao-theme'); ?>">

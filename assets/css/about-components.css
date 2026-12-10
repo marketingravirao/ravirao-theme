@@ -55,10 +55,6 @@
 :is(.rr-about-dr-page, .rr-about-vaastu-design) .ab-hero .ab-sub {
     margin: 0 0 1.125rem;
     color: #fff;
-    font-family: "Instrument Serif",serif;
-    font-size: clamp(1.1875rem, 1.8vw, 1.5625rem);
-    letter-spacing: -0.02em;
-    line-height: 1.3;
 }
 
 :is(.rr-about-dr-page, .rr-about-vaastu-design) .ab-hero h1 {
@@ -71,15 +67,10 @@
     max-width: 680px;
     margin: 0 0 0.75rem;
     color: #e9f1fb;
-    font-size: 0.96875rem;
-    line-height: 1.72;
 }
 
 :is(.rr-about-dr-page, .rr-about-vaastu-design) .ab-hero-copy > p.ab-lead {
     color: #fff;
-    font-size: 1.03125rem;
-    font-weight: 700;
-    line-height: 1.62;
 }
 
 :is(.rr-about-dr-page, .rr-about-vaastu-design) .ab-hero .chip {

@@ -48,7 +48,7 @@ get_header();
       <header class="rr-hero rr-workshops-heading rr-reveal rr-reveal-up">
         <p class="rr-eyebrow rr-about-dr-eyebrow">Seminars &amp; workshops</p>
         <h1 class="rr-hero__title" id="rr-workshops-title">Snapshots of Dr. Rao’s Worldwide Seminars</h1>
-        <p>Explore selected talks, conferences, and workshops from Dr. Rao’s academic journey.</p>
+        <p class="rr-hero__lead">Explore selected talks, conferences, and workshops from Dr. Rao’s academic journey.</p>
         <p class="rr-workshops-count"><?php echo esc_html(count($seminars)); ?> selected events</p>
       </header>
       <div class="rr-workshops-list" aria-label="Seminars and workshops">

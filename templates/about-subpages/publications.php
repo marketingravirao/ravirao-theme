@@ -61,7 +61,7 @@ get_header();
       <header class="rr-publications-books-heading rr-reveal rr-reveal-up">
         <p class="rr-eyebrow rr-about-dr-eyebrow">Books &amp; publications</p>
         <h1 class="rr-hero__title" id="rr-publications-title">Explore Dr. Ravi Rao’s Bestselling Books</h1>
-        <p>Research and practical perspectives on astrology, sport, and Vaastu.</p>
+        <p class="rr-hero__lead">Research and practical perspectives on astrology, sport, and Vaastu.</p>
       </header>
       <div class="rr-publications-book-grid">
         <?php foreach ($books as $book) : ?>

@@ -166,7 +166,7 @@ get_header();
                 </p>
                 <p class="rr-eyebrow rr-eyebrow--light">Clients across India and overseas</p>
                 <h1 class="rr-hero__title serif" id="rr-client-title">Boundaries are <em>no bar</em> for Vaastu</h1>
-                <p class="rr-client-hero-description">Dr. Ravi Rao proves that Vaastu is universally applicable. Clients from around the world consult him on properties in any country and any city.</p>
+                <p class="rr-hero__lead rr-client-hero-description">Dr. Ravi Rao proves that Vaastu is universally applicable. Clients from around the world consult him on properties in any country and any city.</p>
                 <div class="rr-client-hero-actions">
                     <a class="rr-client-primary-link" href="#business-enquiry">Request a Consultation</a>
                     <a class="rr-client-secondary-link" href="#sectors">Explore sectors</a>

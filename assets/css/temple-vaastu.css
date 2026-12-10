@@ -146,9 +146,6 @@
   margin: 6px 0 24px;
 }
 .temple-vaastu .temple-vaastu__lead {
-  font:
-    italic 400 clamp(21px, 2.1vw, 27px)/1.35 "Instrument Serif",
-    serif;
   color: #fff3dc;
   max-width: 520px;
   margin-bottom: 16px;

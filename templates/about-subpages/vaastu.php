@@ -70,12 +70,12 @@ get_header();
             <div class="ab-hero-copy">
                 <p class="rr-eyebrow rr-eyebrow--light eyebrow">About Vaastu</p>
                 <h1 id="rr-vaastu-title" class="rr-hero__title serif rr-hero-worded">Vaastu Shastra — The Ancient Indian Wisdom of Space and Architecture</h1>
-                <p class="ab-sub">Timeless Wisdom for Modern Architecture and Business</p>
-                <p class="ab-lead">A traditional Indian system of architectural knowledge that brings together the principles of direction, proportion, spatial order, and harmony between human life, the environment, and natural forces.</p>
+                <p class="rr-hero__lead ab-sub">Timeless Wisdom for Modern Architecture and Business</p>
+                <p class="rr-hero__supporting-copy ab-lead">A traditional Indian system of architectural knowledge that brings together the principles of direction, proportion, spatial order, and harmony between human life, the environment, and natural forces.</p>
                 <div class="ab-more-wrap" id="vaastu-hero-more">
                     <div class="ab-more-in">
-                        <p>Vaastu Shastra is one of India’s ancient architectural traditions, concerned with site selection, planning, construction, and the organization of space in accordance with the principles of natural and cosmic order. For centuries, its teachings have guided the construction of temples, palaces, residences, and entire settlements.</p>
-                        <p>Today, Vaastu continues to hold significance not only in residential architecture but also in the planning of industrial facilities, corporate buildings, commercial developments, and modern infrastructure. Within the Indian tradition, the proper organization of space is regarded as an important foundation for well-being, stability, and prosperity.</p>
+                        <p class="rr-hero__supporting-copy">Vaastu Shastra is one of India’s ancient architectural traditions, concerned with site selection, planning, construction, and the organization of space in accordance with the principles of natural and cosmic order. For centuries, its teachings have guided the construction of temples, palaces, residences, and entire settlements.</p>
+                        <p class="rr-hero__supporting-copy">Today, Vaastu continues to hold significance not only in residential architecture but also in the planning of industrial facilities, corporate buildings, commercial developments, and modern infrastructure. Within the Indian tradition, the proper organization of space is regarded as an important foundation for well-being, stability, and prosperity.</p>
                     </div>
                 </div>
                 <button class="ab-more" type="button" aria-expanded="false" aria-controls="vaastu-hero-more" data-vaastu-more>

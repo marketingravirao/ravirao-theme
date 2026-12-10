@@ -3494,9 +3494,6 @@ html {
 }
 
 .hero.hero--full-background .hero-intro {
-  font:
-    400 clamp(18px, 1.35vw, 22px)/1.6 "Satoshi",
-    sans-serif;
   color: white;
   max-width: 760px;
   margin: 0 0 20px;
@@ -3506,9 +3503,6 @@ html {
   max-width: 900px;
   margin: 0 0 38px;
   color: white;
-  font:
-    400 14px/1.6 "Satoshi",
-    sans-serif;
 }
 
 .hero.hero--full-background .hero-assurance {

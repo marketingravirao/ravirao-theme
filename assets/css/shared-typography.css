@@ -4,6 +4,7 @@
   --rr-type-subheading-size: clamp(1.125rem, 2.2vw, 28px);
   --rr-type-eyebrow-size: 12px;
   --rr-eyebrow-light: #d5a677;
+  --rr-heading-emphasis: var(--rr-temple-gold-cream);
   --rr-type-copy-size: 16px;
   --rr-type-copy-line-height: 1.85;
 }
@@ -106,7 +107,7 @@ body.home p.lead {
 
 .rr-hero__title em,
 .rr-heading-accent em {
-  color: var(--rr-beige);
+  color: var(--rr-heading-emphasis);
   font-family: inherit !important;
 }
 
@@ -119,11 +120,31 @@ body.home p.lead {
   font-family: inherit !important;
 }
 
-/* Keep the beige accent legible over light backgrounds. */
+/* Keep the accent legible over light backgrounds. */
 .rr-hero--light .rr-hero__title em,
 .rr-heading-accent--light em {
   padding-inline: 0.12em;
   background: var(--rr-navy);
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
+}
+
+.rr-hero :is(p, li, a, em, i, cite) {
+  font-style: normal !important;
+}
+
+.rr-hero__lead,
+.rr-hero__supporting-copy {
+  font-family: "Satoshi", sans-serif !important;
+  font-weight: 400;
+}
+
+.rr-hero__lead {
+  font-size: clamp(1.125rem, 2vw, 1.375rem) !important;
+  line-height: 1.55 !important;
+}
+
+.rr-hero__supporting-copy {
+  font-size: var(--rr-type-copy-size) !important;
+  line-height: var(--rr-type-copy-line-height) !important;
 }

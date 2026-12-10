@@ -194,8 +194,6 @@
 .rr-client-hero-description {
   max-width: 600px;
   color: var(--client-mist);
-  font-size: 19px;
-  line-height: 1.6;
 }
 
 .rr-client-hero-actions {
@@ -750,10 +748,6 @@
     width: 340px;
     height: 340px;
     opacity: .35;
-  }
-
-  .rr-client-hero-description {
-    font-size: 17px;
   }
 
   .rr-client-spread {

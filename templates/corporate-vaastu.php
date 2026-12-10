@@ -45,8 +45,8 @@ get_header();
         </nav>
         <p class="rr-eyebrow rr-eyebrow--light residential-vaastu__eyebrow">Comprehensive Corporate Consulting</p>
         <h1 class="rr-hero__title residential-vaastu__hero-title" id="corporate-vaastu-title">Corporate <em>Astro-Vaastu</em></h1>
-        <p class="residential-vaastu__lead">Integrating the principles of Vaastu Shastra, Vedic Astrology and Numerology for business success.</p>
-        <p class="residential-vaastu__text residential-vaastu__text--hero">With over 35 years of professional experience, Dr. Ravi Rao provides comprehensive Corporate Astro-Vaastu consulting for business owners, corporate leaders and enterprises, supporting establishment, development, expansion and revival.</p>
+        <p class="rr-hero__lead residential-vaastu__lead">Integrating the principles of Vaastu Shastra, Vedic Astrology and Numerology for business success.</p>
+        <p class="rr-hero__supporting-copy residential-vaastu__text residential-vaastu__text--hero">With over 35 years of professional experience, Dr. Ravi Rao provides comprehensive Corporate Astro-Vaastu consulting for business owners, corporate leaders and enterprises, supporting establishment, development, expansion and revival.</p>
         <a class="residential-vaastu__button residential-vaastu__button--large" href="#business-enquiry">Discuss Your Business Requirements <span aria-hidden="true">→</span></a>
       </div>
       <div class="residential-vaastu__compass" role="img" aria-label="<?php esc_attr_e('Vaastu compass for corporate Astro-Vaastu consulting', 'ravirao-theme'); ?>">

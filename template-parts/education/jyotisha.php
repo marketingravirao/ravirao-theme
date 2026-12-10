@@ -143,8 +143,8 @@ $latest_article_fallbacks = [
         <p class="jyotisha-hero__crumbs"><a href="<?php echo esc_url($education_overview_url); ?>">Education</a> / Vedic Astrology</p>
         <p class="rr-eyebrow rr-eyebrow--light jyotisha-hero__eyebrow">Jyotisha &middot; Vedic Astrology Education</p>
         <h1 class="rr-hero__title jyotisha-hero__title" id="jyotisha-hero-title">The Ancient Wisdom of <em>Jyotisha</em></h1>
-        <p class="jyotisha-hero__sub">Study Classical Vedic Astrology Online</p>
-        <p class="jyotisha-hero__lead">Four progressive levels of learning &mdash; from authentic foundations to professional horoscope interpretation, predictive techniques and advanced specialisation.</p>
+        <p class="rr-hero__lead jyotisha-hero__sub">Study Classical Vedic Astrology Online</p>
+        <p class="rr-hero__supporting-copy jyotisha-hero__lead">Four progressive levels of learning &mdash; from authentic foundations to professional horoscope interpretation, predictive techniques and advanced specialisation.</p>
         <ul class="jyotisha-hero__tags" aria-label="Course features">
           <li>AI-Powered</li>
           <li>Multilingual</li>

@@ -115,8 +115,6 @@
   max-width: 620px;
   margin: 28px 0 0;
   color: inherit;
-  font-size: clamp(18px, 2vw, 22px) !important;
-  line-height: 1.55 !important;
 }
 
 .rr-education-hero__description {
@@ -124,7 +122,6 @@
   margin: 14px 0 0;
   color: inherit;
   opacity: 0.82;
-  line-height: 1.75;
 }
 
 .rr-education-hero__art {

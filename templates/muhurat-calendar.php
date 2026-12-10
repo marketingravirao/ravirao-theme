@@ -22,7 +22,7 @@ get_header();
           <div class="rr-muhurat__hero-copy">
             <p class="rr-eyebrow rr-eyebrow--light rr-muhurat__eyebrow"><?php esc_html_e('Auspicious dates and timings', 'ravirao-theme'); ?></p>
             <h1 class="rr-hero__title" id="rr-muhurat-title"><?php the_title(); ?></h1>
-            <p><?php esc_html_e('Explore auspicious dates for your important beginnings and ceremonies.', 'ravirao-theme'); ?></p>
+            <p class="rr-hero__lead"><?php esc_html_e('Explore auspicious dates for your important beginnings and ceremonies.', 'ravirao-theme'); ?></p>
           </div>
           <div class="rr-muhurat__ornament" aria-hidden="true"><span>ॐ</span></div>
         </div>

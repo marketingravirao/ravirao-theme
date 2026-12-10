@@ -137,9 +137,6 @@
   max-width: 520px;
   margin-bottom: 16px;
   color: #fff;
-  font-size: clamp(1.3rem, 2.1vw, 1.7rem);
-  font-style: italic;
-  line-height: 1.35;
 }
 
 .industrial-vaastu__hero .industrial-vaastu__body-text {

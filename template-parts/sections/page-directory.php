@@ -38,7 +38,7 @@ $directory_image = $directory_args['hero_image']
       <?php endif; ?>
       <h1 class="rr-hero__title rr-page-directory__title" id="rr-page-directory-title"><?php echo esc_html($directory_title); ?></h1>
       <?php if ($directory_description !== '') : ?>
-        <p class="rr-page-directory__lead"><?php echo esc_html($directory_description); ?></p>
+        <p class="rr-hero__lead rr-page-directory__lead"><?php echo esc_html($directory_description); ?></p>
       <?php endif; ?>
     </div>
   </section>

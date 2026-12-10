@@ -178,8 +178,8 @@ if ($kind === 'jyotish') {
         <p class="rr-education-breadcrumb"><a href="<?php echo esc_url(home_url('/')); ?>">Home</a><span>/</span><a href="<?php echo esc_url($education_overview_url); ?>">Education</a><span>/</span><span aria-current="page"><?php echo esc_html(get_the_title()); ?></span></p>
         <p class="rr-eyebrow rr-education-eyebrow <?php echo $hero_is_dark ? 'rr-eyebrow--light' : ''; ?>"><?php echo esc_html($hero_eyebrow); ?></p>
         <h1 class="rr-hero__title" id="rr-education-subpage-title"><?php echo esc_html($hero_title); ?></h1>
-        <?php if ($hero_lead) : ?><p class="rr-education-hero__lead"><?php echo esc_html($hero_lead); ?></p><?php endif; ?>
-        <?php if ($hero_description) : ?><p class="rr-education-hero__description"><?php echo esc_html($hero_description); ?></p><?php endif; ?>
+        <?php if ($hero_lead) : ?><p class="rr-hero__lead rr-education-hero__lead"><?php echo esc_html($hero_lead); ?></p><?php endif; ?>
+        <?php if ($hero_description) : ?><p class="rr-hero__supporting-copy rr-education-hero__description"><?php echo esc_html($hero_description); ?></p><?php endif; ?>
         <?php if ($primary_label) : ?>
           <div class="rr-education-actions">
             <a class="rr-education-button <?php echo $hero_is_dark ? 'rr-education-button--light' : ''; ?>" href="<?php echo esc_url($primary_url); ?>" <?php echo strpos($primary_url, 'http') === 0 ? 'target="_blank" rel="noopener noreferrer"' : ''; ?>><?php echo esc_html($primary_label); ?> <span aria-hidden="true">→</span></a>

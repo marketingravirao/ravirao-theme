@@ -78,8 +78,6 @@
   max-width: 650px;
   margin: 22px 0 0;
   color: #e6edf6;
-  font-size: clamp(17px, 2vw, 21px);
-  line-height: 1.7;
 }
 
 .rr-page-directory__section {

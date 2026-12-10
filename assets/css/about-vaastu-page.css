@@ -801,20 +801,6 @@ html:not(.js) .rr-about-vaastu-design :is(.av, .av-i) .lp {
 }
 
 @media (max-width: 640px) {
-    .rr-about-vaastu-design .ab-hero-copy > p:not(.eyebrow, .ab-sub) {
-        font-size: 0.90625rem;
-        line-height: 1.62;
-    }
-
-    .rr-about-vaastu-design .ab-hero-copy > p.ab-lead {
-        font-size: 0.96875rem;
-        line-height: 1.55;
-    }
-
-    .rr-about-vaastu-design .ab-hero .ab-sub {
-        font-size: 1.1875rem;
-    }
-
     .rr-about-vaastu-design .ab-hero .chip {
         padding: 0.5625rem 0.75rem;
         font-size: 0.5625rem;

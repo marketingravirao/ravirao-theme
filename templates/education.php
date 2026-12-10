@@ -24,7 +24,7 @@ get_header();
         <p class="rr-education-breadcrumb"><a href="<?php echo esc_url(home_url('/')); ?>">Home</a><span>/</span><span aria-current="page">Education</span></p>
         <p class="rr-eyebrow rr-eyebrow--light rr-education-eyebrow">Education</p>
         <h1 class="rr-hero__title" id="rr-education-title">Why Study Vaastu and Jyotish</h1>
-        <p class="rr-education-hero__lead">Ancient knowledge of the relationship between human life, space and time for personal well-being, spiritual growth, professional development and business success.</p>
+        <p class="rr-hero__lead rr-education-hero__lead">Ancient knowledge of the relationship between human life, space and time for personal well-being, spiritual growth, professional development and business success.</p>
         <p class="rr-education-byline"><a href="<?php echo esc_url(home_url('/about-us/about-dr-ravi-rao/')); ?>" rel="author">By Dr. Ravi Rao</a></p>
         <div class="rr-education-actions">
           <a class="rr-education-button rr-education-button--light" href="#paths" data-cta="edu_hero_paths">Choose your path of study <span aria-hidden="true">→</span></a>

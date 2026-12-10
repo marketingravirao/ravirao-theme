@@ -54,8 +54,8 @@ get_header();
         <p class="rr-eyebrow rr-eyebrow--light industrial-vaastu__eyebrow">Specialized Vaastu Consultation /
           Industry</p>
         <h1 class="rr-hero__title" id="rr-iv-title">Industrial Vaastu <em>Consultation</em></h1>
-        <p class="industrial-vaastu__lead">Traditional Vaastu wisdom for modern industrial environments.</p>
-        <p class="industrial-vaastu__body-text">Specialized guidance for factories, manufacturing plants, warehouses and
+        <p class="rr-hero__lead industrial-vaastu__lead">Traditional Vaastu wisdom for modern industrial environments.</p>
+        <p class="rr-hero__supporting-copy industrial-vaastu__body-text">Specialized guidance for factories, manufacturing plants, warehouses and
           industrial developments — from site selection to existing-facility assessment.</p>
         <a class="industrial-vaastu__button" href="<?php echo esc_attr($rr_iv_contact); ?>">Discuss Your Industrial
           Project <span aria-hidden="true">→</span></a>

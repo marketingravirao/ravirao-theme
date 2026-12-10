@@ -77,9 +77,9 @@ get_header();
         </nav>
         <p class="rr-eyebrow rr-eyebrow--light eyebrow">About Us</p>
         <h1 id="rr-pub-title" class="rr-hero__title serif rr-hero-worded">Publications &amp; Press</h1>
-        <p class="ab-sub">Three books on Vaastu Shastra, mundane and sports astrology, and features in the press since 2003.</p>
-        <p class="ab-lead">Dr. Ravi Rao writes both for practitioners and for readers new to the subject. His two books on astrology set out an inclusive methodology for reading the events of nations and the outcome of sports. His book on Vaastu Shastra brings the classical principles of space into everyday homes and workplaces.</p>
-        <p>Alongside the books, his work has been featured in India's business and national press for more than two decades.</p>
+        <p class="rr-hero__lead ab-sub">Three books on Vaastu Shastra, mundane and sports astrology, and features in the press since 2003.</p>
+        <p class="rr-hero__supporting-copy ab-lead">Dr. Ravi Rao writes both for practitioners and for readers new to the subject. His two books on astrology set out an inclusive methodology for reading the events of nations and the outcome of sports. His book on Vaastu Shastra brings the classical principles of space into everyday homes and workplaces.</p>
+        <p class="rr-hero__supporting-copy">Alongside the books, his work has been featured in India's business and national press for more than two decades.</p>
       </div>
     </div>
   </section>

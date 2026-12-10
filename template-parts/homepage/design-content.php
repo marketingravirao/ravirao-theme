@@ -104,8 +104,8 @@ $homepage_upcoming_events = get_posts([
             <div class="hero-copy">
                 <div class="rr-eyebrow rr-eyebrow--light eyebrow">DR. RAVI RAO </div>
                 <h1 class="rr-hero__title serif">Strategic Astro-Vaastu for Enterprises, Developers and Leaders Worldwide</h1>
-                <p class="hero-intro">For over 35 years, Dr. Ravi Rao has advised industrial groups, developers, entrepreneurs and business families across the globe on site, layout and timing — combining Vaastu Shastra and Jyotisha, India's classical sciences of space and time. The result: stability, profitability and lasting growth.</p>
-                <p class="hero-regions">Advising clients in India, the UAE, the UK, the USA, Canada, Australia, Africa
+                <p class="rr-hero__lead hero-intro">For over 35 years, Dr. Ravi Rao has advised industrial groups, developers, entrepreneurs and business families across the globe on site, layout and timing — combining Vaastu Shastra and Jyotisha, India's classical sciences of space and time. The result: stability, profitability and lasting growth.</p>
+                <p class="rr-hero__supporting-copy hero-regions">Advising clients in India, the UAE, the UK, the USA, Canada, Australia, Africa
                     and South-East Asia.</p>
                 <div class="hero-actions">
                     <a class="btn btn--consultation" href="#business-enquiry" data-cta="hero_primary">Request a Private Consultation</a>

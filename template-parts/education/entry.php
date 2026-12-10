@@ -45,7 +45,7 @@ $external_label = $item_kind === 'past-session'
         </p>
         <p class="rr-eyebrow rr-education-eyebrow <?php echo $parent_slug === 'jyotish-courses' ? 'rr-education-eyebrow--light' : ''; ?>"><?php echo esc_html($entry_label); ?></p>
         <h1 class="rr-hero__title" id="rr-education-entry-title"><?php echo esc_html(get_the_title($post_id)); ?></h1>
-        <?php if ($excerpt) : ?><p class="rr-education-hero__lead"><?php echo esc_html($excerpt); ?></p><?php endif; ?>
+        <?php if ($excerpt) : ?><p class="rr-hero__lead rr-education-hero__lead"><?php echo esc_html($excerpt); ?></p><?php endif; ?>
         <div class="rr-education-actions">
           <a class="rr-education-text-link" href="<?php echo esc_url(get_permalink($parent_id)); ?>">Back to <?php echo esc_html(get_the_title($parent_id)); ?></a>
           <?php if ($external_url) : ?>

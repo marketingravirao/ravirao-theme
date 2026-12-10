@@ -50,9 +50,9 @@ get_header();
 <p class="temple-vaastu__breadcrumb">Services / Temple Vaastu</p>
 <p class="rr-eyebrow rr-eyebrow--light temple-vaastu__eyebrow">Specialized Vaastu Consultation / Temple Architecture</p>
 <h1 class="rr-hero__title temple-vaastu__title" id="temple-vaastu-title">Vaastu for <em>Temples and<br class="temple-vaastu__break"> Sacred Places</em></h1>
-<p class="temple-vaastu__lead">Sacred Architecture, Vedic Wisdom &amp; Temple Consecration</p>
-<p class="temple-vaastu__text">Dr. Ravi Rao provides specialized Astro-Vaastu consultations for the planning, construction, restoration and consecration of Hindu temples.</p>
-<p class="temple-vaastu__text">Combining Vaastu Shastra and Jyotisha, he guides temple projects from the selection of sacred land to Prana Pratishtha, conducting the sacred rituals together with his team of Brahmin priests.</p>
+<p class="rr-hero__lead temple-vaastu__lead">Sacred Architecture, Vedic Wisdom &amp; Temple Consecration</p>
+<p class="rr-hero__supporting-copy temple-vaastu__text">Dr. Ravi Rao provides specialized Astro-Vaastu consultations for the planning, construction, restoration and consecration of Hindu temples.</p>
+<p class="rr-hero__supporting-copy temple-vaastu__text">Combining Vaastu Shastra and Jyotisha, he guides temple projects from the selection of sacred land to Prana Pratishtha, conducting the sacred rituals together with his team of Brahmin priests.</p>
 <a class="temple-vaastu__button temple-vaastu__button--large" href="<?php echo esc_attr($rr_tv_contact); ?>">Discuss Your Temple Project &nbsp;→</a></div>
 <div class="temple-vaastu__scene" role="img" aria-label="Nandi the bull lying in front of a Shiva linga with a rising sun behind it; a golden trishula with a red cloth and a cobra stands beside him; ancient temple towers at the sides">
 <div class="temple-vaastu__hero-sun" aria-hidden="true"></div><div class="temple-vaastu__hero-glow" aria-hidden="true"></div><div class="temple-vaastu__hero-rays-alt" aria-hidden="true"></div><div class="temple-vaastu__hero-rays" aria-hidden="true"></div>

@@ -22,7 +22,7 @@ if ($is_archive) {
       <p class="rr-eyebrow rr-blog-eyebrow"><?php esc_html_e('Ravi Rao Journal', 'ravirao-theme'); ?></p>
       <h1 class="rr-hero__title"><?php echo $is_archive ? wp_kses_post($archive_title) : esc_html($archive_title); ?></h1>
       <?php if ($archive_description) : ?>
-        <div class="rr-blog-archive-description">
+        <div class="rr-hero__lead rr-blog-archive-description">
           <?php echo $is_archive ? wp_kses_post($archive_description) : wp_kses_post(wpautop($archive_description)); ?>
         </div>
       <?php endif; ?>

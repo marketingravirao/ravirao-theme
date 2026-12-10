@@ -95,8 +95,6 @@
   max-width: 580px;
   margin: 0;
   color: var(--rr-muted);
-  font-size: clamp(17px, 2vw, 20px);
-  line-height: 1.65;
 }
 
 .rr-muhurat__ornament {
