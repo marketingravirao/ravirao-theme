@@ -31,6 +31,9 @@ $rr_rv_is_video_file = (bool) preg_match('~\.(mp4|webm)(\?.*)?$~i', $rr_rv_video
 $rr_rv_image = static function ($file) {
   return get_theme_file_uri('/assets/images/residential-vaastu/' . $file);
 };
+$rr_township_image = static function ($file) {
+  return get_theme_file_uri('/assets/images/township-vaastu/' . rawurlencode($file));
+};
 
 get_header();
 ?>
@@ -217,15 +220,15 @@ get_header();
       </div>
       <div class="residential-vaastu__space-grid">
         <article class="residential-vaastu__space-card">
-          <img src="<?php echo esc_url($rr_rv_image('villa-lawn.jpg')); ?>" alt="<?php esc_attr_e('Large residential township integrated with landscaped open spaces', 'ravirao-theme'); ?>" loading="lazy" width="1900" height="1263">
+          <img src="<?php echo esc_url($rr_township_image('Townships.jpg')); ?>" alt="<?php esc_attr_e('Residential township with apartment buildings and surrounding greenery', 'ravirao-theme'); ?>" loading="lazy" width="8064" height="6048">
           <div><h3 class="residential-vaastu__space-title">Townships &amp; Integrated Developments</h3><p class="residential-vaastu__space-description">Large-scale residential and mixed-use developments integrating housing, commercial facilities, infrastructure and community amenities.</p></div>
         </article>
         <article class="residential-vaastu__space-card">
-          <img src="<?php echo esc_url($rr_rv_image('house-construction.jpg')); ?>" alt="<?php esc_attr_e('Institutional and civic development under planning', 'ravirao-theme'); ?>" loading="lazy" width="1500" height="1000">
+          <img src="<?php echo esc_url($rr_township_image('Institutional.jpg')); ?>" alt="<?php esc_attr_e('Modern glass-fronted building', 'ravirao-theme'); ?>" loading="lazy" width="5842" height="3895">
           <div><h3 class="residential-vaastu__space-title">Institutional &amp; Civic Complexes</h3><p class="residential-vaastu__space-description">Educational campuses, institutional developments, administrative complexes and public buildings, with consideration of their distinct functional requirements.</p></div>
         </article>
         <article class="residential-vaastu__space-card">
-          <img src="<?php echo esc_url($rr_rv_image('house-yellow.jpg')); ?>" alt="<?php esc_attr_e('Public community space for collective use', 'ravirao-theme'); ?>" loading="lazy" width="1500" height="997">
+          <img src="<?php echo esc_url($rr_township_image('Public places.jpg')); ?>" alt="<?php esc_attr_e('Public park with a walking path beside a pond', 'ravirao-theme'); ?>" loading="lazy" width="6000" height="4000">
           <div><h3 class="residential-vaastu__space-title">Public &amp; Community Spaces</h3><p class="residential-vaastu__space-description">Parks, public squares, recreational areas, community facilities and other shared environments designed for collective use.</p></div>
         </article>
       </div>
@@ -260,7 +263,7 @@ get_header();
         </div>
       </div>
       <figure class="residential-vaastu__approach-visual">
-        <img src="<?php echo esc_url($rr_rv_image('villa-lawn.jpg')); ?>" alt="<?php esc_attr_e('Large-scale environment reflecting integrated Vaastu planning', 'ravirao-theme'); ?>" loading="lazy" width="1900" height="1263">
+        <img src="<?php echo esc_url($rr_township_image('Approach.jpg')); ?>" alt="<?php esc_attr_e('Dr. Ravi Rao writing notes at a desk', 'ravirao-theme'); ?>" loading="lazy" width="4160" height="3120">
         <figcaption>Integrating Vaastu principles into the planning of large-scale environments.</figcaption>
       </figure>
     </div>
