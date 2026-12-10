@@ -15,62 +15,6 @@
   overflow: clip;
 }
 
-.residential-vaastu__client-testimonials {
-  padding: clamp(56px, 7vw, 88px) 0;
-  background: #f4f1e9;
-}
-
-.residential-vaastu__client-testimonials .rr-section-heading,
-.residential-vaastu__client-testimonials .testimonials-cards-handdrawn {
-  width: min(100% - 48px, 1220px);
-  margin-inline: auto;
-}
-
-.residential-vaastu__client-testimonials .rr-section-heading {
-  margin-bottom: 28px;
-}
-
-.residential-vaastu__client-testimonials .rr-section-heading h2 {
-  margin: 0;
-  font: 400 clamp(32px, 4vw, 48px)/1.15 "Instrument Serif",serif;
-}
-
-.residential-vaastu__client-testimonials .testimonials-cards-handdrawn {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px;
-}
-
-.residential-vaastu__client-testimonials .testimonial-card-sketch {
-  display: flex;
-  min-width: 0;
-  flex-direction: column;
-  padding: 28px;
-  border: 1px solid #d9dedf;
-  border-top: 3px solid var(--rv-coral);
-  background: #fff;
-}
-
-.residential-vaastu__client-testimonials .testimonial-card-heading {
-  margin: 0 0 12px;
-  color: var(--rv-coral-dark);
-  font-size: 13px;
-}
-
-.residential-vaastu__client-testimonials .testimonial-card-quote-block {
-  margin: 0;
-  color: var(--rv-body);
-}
-
-.residential-vaastu__client-testimonials .testimonial-card-profile {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  margin-top: 20px;
-  padding-top: 14px;
-  border-top: 1px solid #d9dedf;
-}
-
 .residential-vaastu *,
 .residential-vaastu *::before,
 .residential-vaastu *::after {
@@ -940,12 +884,6 @@
 
   .residential-vaastu__faq-question {
     font-size: 19px;
-  }
-}
-
-@media (max-width: 700px) {
-  .residential-vaastu__client-testimonials .testimonials-cards-handdrawn {
-    grid-template-columns: 1fr;
   }
 }
 

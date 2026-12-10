@@ -2471,126 +2471,6 @@ html {
   }
 }
 
-/* --- testimonials (dark band, restyled from the old site) --- */
-.testi {
-  background: var(--rr-navy);
-  color: var(--rr-white);
-  position: relative;
-  overflow: hidden;
-}
-
-.testi:before {
-  content: "";
-  position: absolute;
-  width: 560px;
-  height: 560px;
-  border: 1px solid rgba(var(--rr-white-rgb), 0.18);
-  border-radius: 50%;
-  right: -160px;
-  top: -220px;
-  box-shadow:
-    0 0 0 70px rgba(var(--rr-white-rgb), 0.06),
-    0 0 0 140px rgba(var(--rr-white-rgb), 0.04);
-  pointer-events: none;
-}
-
-.testi h2 {
-  color: var(--rr-white);
-  max-width: 760px;
-}
-
-.testi-actions {
-  position: relative;
-  margin-top: 28px;
-  text-align: center;
-}
-
-.testi-grid {
-  position: relative;
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 18px;
-}
-
-.tq {
-  margin: 0;
-  display: flex;
-  flex-direction: column;
-  padding: 34px 30px 28px;
-  background: rgba(var(--rr-white-rgb), 0.11);
-  border: 1px solid rgba(var(--rr-white-rgb), 0.24);
-  border-top: 3px solid var(--rr-coral-pale);
-  transition:
-    transform 0.25s,
-    background 0.25s;
-}
-
-.tq:hover {
-  transform: translateY(-4px);
-  background: rgba(var(--rr-white-rgb), 0.16);
-}
-
-.tq-mark {
-  font:
-    72px/0.6 "Instrument Serif",
-    serif;
-  color: var(--rr-coral-pale);
-  height: 34px;
-  --font-body: "Instrument Serif", serif;
-  --font-serif: "Instrument Serif", serif;
-}
-
-.tq-title {
-  font:
-    800 11px "Satoshi",
-    sans-serif;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--rr-coral-pale);
-  margin: 18px 0 14px;
-  --font-body: "Satoshi", sans-serif;
-  --font-serif: "Satoshi", sans-serif;
-}
-
-.tq blockquote {
-  margin: 0 0 26px;
-  font:
-    italic 400 clamp(18px, 1.6vw, 21px)/1.55 "Instrument Serif",
-    serif;
-  color: var(--rr-surface);
-  --font-body: "Instrument Serif", serif;
-  --font-serif: "Instrument Serif", serif;
-}
-
-.tq-by {
-  margin-top: auto;
-  border-top: 1px solid rgba(var(--rr-white-rgb), 0.25);
-  padding-top: 16px;
-  display: grid;
-  gap: 3px;
-}
-
-.tq-by b {
-  font-size: 13px;
-  line-height: 1.45;
-  color: var(--rr-white);
-}
-
-.tq-by span {
-  font-size: 12px;
-  color: var(--rr-mist);
-}
-
-@media (max-width: 1000px) {
-  .testi-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .tq {
-    padding: 28px 24px 24px;
-  }
-}
-
 /* --- section backgrounds re-balanced for the new order --- */
 .books {
   background: var(--rr-white);
@@ -3302,10 +3182,6 @@ html {
   background: var(--rr-white);
 }
 
-.testi {
-  background: var(--rr-navy);
-}
-
 .books {
   background: var(--rr-white);
 }
@@ -3398,7 +3274,6 @@ html {
   .sc-ic,
   .sc-ic *,
   .sector,
-  .tq,
   .cover,
   .mh-glow,
   .mh-photo img,

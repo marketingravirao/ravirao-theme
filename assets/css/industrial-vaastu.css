@@ -226,90 +226,6 @@
   }
 }
 
-.industrial-vaastu__testimonials {
-  padding: 104px 24px;
-  background: #fff;
-}
-
-.industrial-vaastu__testimonials .rr-section-heading {
-  width: min(100%, 1220px);
-  margin: 0 auto 44px;
-  text-align: center;
-}
-
-.industrial-vaastu__testimonials .testimonial-section-main-heading {
-  margin: 0;
-  font-size: clamp(2rem, 3.8vw, 3.4rem);
-  line-height: 1.12;
-}
-
-.industrial-vaastu__testimonials .testimonial-section-main-heading::after {
-  display: block;
-  width: 3rem;
-  height: 0.2rem;
-  margin: 0.65rem auto 0;
-  background: var(--iv-coral);
-  content: "";
-}
-
-.industrial-vaastu__testimonials .testimonials-cards-handdrawn {
-  display: grid;
-  width: min(100%, 1220px);
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 22px;
-  margin: 0 auto;
-}
-
-.industrial-vaastu__testimonials .testimonial-card-sketch {
-  display: flex;
-  min-width: 0;
-  flex-direction: column;
-  margin: 0;
-  padding: clamp(24px, 3vw, 36px);
-  border: 1px solid var(--iv-line);
-  border-radius: 7px;
-  background: var(--iv-card);
-}
-
-.industrial-vaastu__testimonials .testimonial-card-heading {
-  margin: 0 0 16px;
-  font-size: clamp(1.25rem, 2vw, 1.6rem);
-  line-height: 1.25;
-}
-
-.industrial-vaastu__testimonials .testimonial-card-quote-block,
-.industrial-vaastu__testimonials .testimonial-card-text {
-  display: block;
-  width: 100%;
-  margin: 0;
-  color: var(--iv-body);
-  font-size: 15px;
-  font-style: italic;
-  line-height: 1.8;
-}
-
-.industrial-vaastu__testimonials .testimonial-card-profile {
-  margin-top: auto;
-  padding-top: 20px;
-}
-
-.industrial-vaastu__testimonials .testimonial-card-meta {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-}
-
-.industrial-vaastu__testimonials .testimonial-card-name {
-  color: var(--iv-coral-text);
-  font-size: 15px;
-  font-weight: 700;
-}
-
-.industrial-vaastu__testimonials .testimonial-card-role {
-  color: var(--iv-muted);
-  font-size: 13px;
-}
-
 .industrial-vaastu__breadcrumbs {
   margin-bottom: 34px;
   color: #b9c7d6;
@@ -1052,9 +968,6 @@
   .industrial-vaastu__layout--two-column {
     gap: 36px;
   }
-  .industrial-vaastu__testimonials {
-    padding: 64px 24px;
-  }
   .industrial-vaastu__feature-figure--portrait {
     float: none;
     width: min(560px, 100%);
@@ -1119,9 +1032,6 @@
 }
 
 @media (max-width: 600px) {
-  .industrial-vaastu__testimonials .testimonials-cards-handdrawn {
-    grid-template-columns: 1fr;
-  }
   .industrial-vaastu__logo-track {
     gap: 1rem;
   }

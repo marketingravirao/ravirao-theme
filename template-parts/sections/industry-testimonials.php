@@ -7,26 +7,18 @@ $section_args = wp_parse_args($args ?? [], [
     'variant' => 'default',
     'id' => 'rr-industry-testimonials',
     'title' => 'What Industry Leaders Say About Dr. Rao’s Vaastu Expertise',
-    'reveal_heading' => false,
-    'section_class' => '',
-    'heading_class' => 'rr-section-heading',
     'eyebrow' => '',
-    'eyebrow_class' => '',
-    'title_class' => 'testimonial-section-main-heading rr-section-title',
-    'grid_class' => 'testimonials-cards-handdrawn rr-container',
-    'card_class' => 'testimonial-card-sketch rr-card',
-    'card_reveal_class' => '',
-    'card_heading_class' => 'testimonial-card-heading highlight',
-    'quote_class' => 'testimonial-card-quote-block',
-    'text_class' => 'testimonial-card-text',
-    'profile_class' => 'testimonial-card-profile',
-    'meta_class' => 'testimonial-card-meta',
-    'name_class' => 'testimonial-card-name',
-    'role_class' => 'testimonial-card-role',
-    'simple_profile' => false,
+    'reveal_heading' => false,
 ]);
 
-$testimonials = $section_args['variant'] === 'homepage-design'
+$is_homepage = $section_args['variant'] === 'homepage-design';
+if ($is_homepage) {
+    $section_args['id'] = 'testimonials-heading';
+    $section_args['title'] = 'Clients & architects on working with Dr. Rao';
+    $section_args['eyebrow'] = '06 / Testimonials';
+}
+
+$testimonials = $is_homepage
     ? [
         [
             'title' => 'Results after Vaastu correction',
@@ -107,98 +99,53 @@ $testimonials = $section_args['variant'] === 'homepage-design'
 // Reviews are shown in a Swiper slider (see ravirao_theme_enqueue_reviews_slider() in functions.php).
 ravirao_theme_enqueue_reviews_slider();
 
-$rr_reviews_controls = static function () {
-    ?>
-    <div class="rr-reviews-slider__controls">
-      <button class="rr-reviews-slider__arrow rr-reviews-slider__prev" type="button" aria-label="<?php esc_attr_e('Previous review', 'ravirao-theme'); ?>">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" /></svg>
-      </button>
-      <div class="rr-reviews-slider__pagination"></div>
-      <button class="rr-reviews-slider__arrow rr-reviews-slider__next" type="button" aria-label="<?php esc_attr_e('Next review', 'ravirao-theme'); ?>">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" /></svg>
-      </button>
-    </div>
-    <?php
-};
+?>
+<section class="rr-reviews"<?php if ($is_homepage) : ?> id="testimonials"<?php endif; ?>
+  aria-labelledby="<?php echo esc_attr($section_args['id']); ?>">
+  <div class="rr-reviews__inner">
+    <header class="rr-reviews__heading"<?php if ($section_args['reveal_heading']) : ?> data-reveal<?php endif; ?>>
+      <?php if ($section_args['eyebrow']) : ?>
+        <p class="rr-eyebrow rr-eyebrow--light"><?php echo esc_html($section_args['eyebrow']); ?></p>
+      <?php endif; ?>
+      <h2 class="rr-reviews__title serif" id="<?php echo esc_attr($section_args['id']); ?>"><?php echo esc_html($section_args['title']); ?></h2>
+    </header>
 
-if ($section_args['variant'] === 'homepage-design') :
-    ?>
-    <section class="section testi" id="testimonials" aria-labelledby="testimonials-heading">
-      <div class="wrap section-heading">
-        <div>
-          <div class="rr-eyebrow eyebrow">06 / Testimonials</div>
-          <h2 class="serif" id="testimonials-heading">Clients &amp; architects on working with Dr. Rao</h2>
+    <div class="rr-reviews-slider" data-rr-reviews-slider>
+      <div class="swiper rr-reviews-slider__viewport">
+        <div class="swiper-wrapper">
+          <?php foreach ($testimonials as $testimonial) : ?>
+            <article class="rr-reviews__card swiper-slide">
+              <span class="rr-reviews__mark" aria-hidden="true">“</span>
+              <p class="rr-reviews__card-title"><?php echo esc_html($testimonial['title']); ?></p>
+              <blockquote class="rr-reviews__quote">
+                <span data-review-quote><?php echo esc_html($testimonial['quote']); ?></span>
+                <button class="rr-review-read-more" type="button" aria-expanded="false" hidden><?php esc_html_e('Read more', 'ravirao-theme'); ?></button>
+              </blockquote>
+              <div class="rr-reviews__byline">
+                <strong class="rr-reviews__name"><?php echo esc_html($testimonial['name']); ?></strong>
+                <span class="rr-reviews__role"><?php echo esc_html($testimonial['role']); ?></span>
+              </div>
+            </article>
+          <?php endforeach; ?>
         </div>
       </div>
-      <div class="wrap testi-grid">
-        <div class="rr-reviews-slider" data-rr-reviews-slider>
-          <div class="swiper rr-reviews-slider__viewport">
-            <div class="swiper-wrapper">
-              <?php foreach ($testimonials as $testimonial) : ?>
-                <figure class="tq swiper-slide">
-                  <span class="tq-mark" aria-hidden="true">“</span>
-                  <figcaption class="tq-title"><?php echo esc_html($testimonial['title']); ?></figcaption>
-                  <blockquote>
-                    <span data-review-quote><?php echo esc_html($testimonial['quote']); ?></span>
-                    <button class="rr-review-read-more" type="button" aria-expanded="false" hidden>Read more</button>
-                  </blockquote>
-                  <div class="tq-by">
-                    <b><?php echo esc_html($testimonial['name']); ?></b>
-                    <span><?php echo esc_html($testimonial['role']); ?></span>
-                  </div>
-                </figure>
-              <?php endforeach; ?>
-            </div>
-          </div>
-          <?php $rr_reviews_controls(); ?>
-        </div>
+      <div class="rr-reviews-slider__controls">
+        <button class="rr-reviews-slider__arrow rr-reviews-slider__prev" type="button" aria-label="<?php esc_attr_e('Previous review', 'ravirao-theme'); ?>">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" /></svg>
+        </button>
+        <div class="rr-reviews-slider__pagination"></div>
+        <button class="rr-reviews-slider__arrow rr-reviews-slider__next" type="button" aria-label="<?php esc_attr_e('Next review', 'ravirao-theme'); ?>">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" /></svg>
+        </button>
       </div>
-      <div class="wrap testi-actions">
-        <a class="btn btn--consultation" href="#business-enquiry" data-cta="home_testimonials_cta">
+    </div>
+
+    <?php if ($is_homepage) : ?>
+      <div class="rr-reviews__actions">
+        <a class="rr-reviews__cta" href="#business-enquiry" data-cta="home_testimonials_cta">
           Request a Private Consultation <span aria-hidden="true">→</span>
         </a>
       </div>
-    </section>
-    <?php
-    return;
-endif;
-?>
-<section class="<?php echo esc_attr(trim('testimonials-section-handdrawn rr-section ' . $section_args['section_class'])); ?>"
-  aria-labelledby="<?php echo esc_attr($section_args['id']); ?>">
-  <div class="<?php echo esc_attr($section_args['heading_class']); ?>"<?php if ($section_args['reveal_heading']) : ?> data-reveal<?php endif; ?>>
-    <?php if ($section_args['eyebrow']) : ?>
-      <p class="rr-eyebrow <?php echo esc_attr($section_args['eyebrow_class']); ?>"><?php echo esc_html($section_args['eyebrow']); ?></p>
     <?php endif; ?>
-    <h2 class="<?php echo esc_attr($section_args['title_class']); ?>"
-      id="<?php echo esc_attr($section_args['id']); ?>"><?php echo esc_html($section_args['title']); ?></h2>
-  </div>
-  <div class="<?php echo esc_attr($section_args['grid_class']); ?>" data-reveal-group>
-    <div class="rr-reviews-slider" data-rr-reviews-slider>
-    <div class="swiper rr-reviews-slider__viewport">
-    <div class="swiper-wrapper">
-    <?php foreach ($testimonials as $testimonial) : ?>
-      <figure class="<?php echo esc_attr(trim($section_args['card_class'] . ' ' . $section_args['card_reveal_class'] . ' swiper-slide')); ?>">
-        <h3 class="<?php echo esc_attr($section_args['card_heading_class']); ?>"><?php echo esc_html($testimonial['title']); ?></h3>
-        <blockquote class="<?php echo esc_attr($section_args['quote_class']); ?>">
-          <span class="<?php echo esc_attr($section_args['text_class']); ?>" data-review-quote><?php echo esc_html($testimonial['quote']); ?></span>
-          <button class="rr-review-read-more" type="button" aria-expanded="false" hidden>Read more</button>
-        </blockquote>
-        <figcaption class="<?php echo esc_attr($section_args['profile_class']); ?>">
-          <?php if ($section_args['simple_profile']) : ?>
-            <strong class="<?php echo esc_attr($section_args['name_class']); ?>"><?php echo esc_html($testimonial['name']); ?></strong>
-            <span class="<?php echo esc_attr($section_args['role_class']); ?>"><?php echo esc_html($testimonial['role']); ?></span>
-          <?php else : ?>
-            <span class="<?php echo esc_attr($section_args['meta_class']); ?>">
-              <strong class="<?php echo esc_attr($section_args['name_class']); ?>"><?php echo esc_html($testimonial['name']); ?></strong>
-              <span class="<?php echo esc_attr($section_args['role_class']); ?>"><?php echo esc_html($testimonial['role']); ?></span>
-            </span>
-          <?php endif; ?>
-        </figcaption>
-      </figure>
-    <?php endforeach; ?>
-    </div>
-    </div>
-    <?php $rr_reviews_controls(); ?>
-    </div>
   </div>
 </section>

@@ -94,6 +94,8 @@ function ravirao_theme_enqueue_reviews_slider() {
 add_action('wp_enqueue_scripts', function () {
     // Pages that show the reviews section load the slider in the <head> (no flash of unstyled slides).
     if (is_front_page() || is_page_template('front-page.php') || ravirao_theme_is_template([
+        'templates/residential-vaastu.php',
+        'templates/corporate-vaastu.php',
         'templates/industrial-vaastu.php',
         'templates/about-publications.php',
         'templates/page-publications.php',

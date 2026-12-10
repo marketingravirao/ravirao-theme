@@ -376,8 +376,6 @@ get_header();
   <?php
   get_template_part('template-parts/sections/industry-testimonials', null, [
       'id' => 'rr-iv-industry-testimonials-title',
-      'section_class' => 'industrial-vaastu__testimonials',
-      'variant' => 'industrial',
       'title' => 'Industrial client perspectives',
   ]);
   ?>

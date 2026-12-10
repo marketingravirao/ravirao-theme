@@ -281,7 +281,7 @@ html {
 
 .primary-navigation .sub-menu li.current-menu-item a{
   color:#d5a677;
-}
+} 
 
 .primary-navigation .sub-menu .menu-item-has-children > a::after {
   flex: 0 0 auto;

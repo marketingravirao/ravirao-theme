@@ -264,8 +264,6 @@ get_header();
       'id' => 'rr-corporate-client-testimonials-title',
       'title' => 'Corporate client perspectives',
       'eyebrow' => 'Client experiences',
-      'variant' => 'corporate',
-      'section_class' => 'residential-vaastu__client-testimonials',
   ]);
   ?>
 

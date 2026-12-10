@@ -262,8 +262,6 @@ get_header();
       'id' => 'rr-residential-client-testimonials-title',
       'title' => 'Residential client perspectives',
       'eyebrow' => 'Client experiences',
-      'variant' => 'residential',
-      'section_class' => 'residential-vaastu__client-testimonials',
   ]);
   ?>
 

@@ -1,9 +1,137 @@
-/* ==========================================================================
-   Reviews slider (template-parts/sections/industry-testimonials.php).
-   Swiper handles the sliding; this file only places it inside each page's
-   existing review grid and styles the controls. Colors come from base.css;
-   the controls use currentColor so they suit light and dark sections.
-   ========================================================================== */
+/* Shared reviews section and carousel. */
+.rr-reviews {
+  --rr-reviews-navy: #0e2038;
+  --rr-reviews-gold: var(--rr-eyebrow-light, #d5a677);
+  --rr-reviews-muted: #e8e0d0;
+  position: relative;
+  overflow: hidden;
+  padding-block: 88px;
+  background: var(--rr-reviews-navy);
+  color: var(--rr-white);
+}
+
+.rr-reviews::before {
+  position: absolute;
+  top: -220px;
+  right: -160px;
+  width: 560px;
+  height: 560px;
+  border: 1px solid rgba(var(--rr-white-rgb), 0.18);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 70px rgba(var(--rr-white-rgb), 0.06),
+    0 0 0 140px rgba(var(--rr-white-rgb), 0.04);
+  pointer-events: none;
+  content: "";
+}
+
+.rr-reviews__inner {
+  position: relative;
+  width: min(1180px, 90%);
+  margin-inline: auto;
+}
+
+.rr-reviews__heading {
+  display: flow-root;
+  margin-bottom: 35px;
+  text-align: left;
+}
+
+.rr-reviews .rr-reviews__title {
+  max-width: 760px;
+  margin: 0 0 22px;
+  color: var(--rr-white);
+}
+
+.rr-reviews__card {
+  flex-direction: column;
+  align-items: stretch;
+  margin: 0;
+  padding: 34px 30px 28px;
+  border: 1px solid rgba(var(--rr-white-rgb), 0.24);
+  border-top: 3px solid var(--rr-reviews-gold);
+  background: rgba(var(--rr-white-rgb), 0.11);
+  transition: transform 0.25s, background-color 0.25s;
+}
+
+.rr-reviews__card:hover {
+  transform: translateY(-4px);
+  background-color: rgba(var(--rr-white-rgb), 0.16);
+}
+
+.rr-reviews__mark {
+  height: 34px;
+  color: var(--rr-reviews-gold);
+  font: 72px/0.6 var(--font-serif);
+}
+
+.rr-reviews .rr-reviews__card-title {
+  margin: 18px 0 14px;
+  color: var(--rr-reviews-gold);
+  font: 800 11px var(--font-body);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.rr-reviews__quote {
+  margin: 0 0 26px;
+  color: var(--rr-white);
+  font: italic 400 clamp(18px, 1.6vw, 21px)/1.55 var(--font-serif);
+}
+
+.rr-reviews__byline {
+  display: grid;
+  gap: 3px;
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid rgba(var(--rr-white-rgb), 0.25);
+}
+
+.rr-reviews__name {
+  color: var(--rr-white);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.rr-reviews__role {
+  color: var(--rr-reviews-muted);
+  font-size: 12px;
+}
+
+.rr-reviews__actions {
+  margin-top: 28px;
+  text-align: center;
+}
+
+.rr-reviews .rr-reviews__cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 19px 30px;
+  border-radius: 8px;
+  background: var(--rr-coral);
+  color: var(--rr-white);
+  font: 800 16px/1.5 var(--font-body);
+  text-decoration: none;
+  transition: transform 0.2s;
+}
+
+.rr-reviews__cta:hover {
+  transform: translateY(-2px);
+}
+
+@media (max-width: 1000px) {
+  .rr-reviews__card {
+    padding: 28px 24px 24px;
+  }
+}
+
+@media (max-width: 760px) {
+  .rr-reviews {
+    padding-block: 60px;
+  }
+}
 
 .rr-reviews-slider {
   --swiper-pagination-color: var(--rr-coral);
@@ -11,8 +139,6 @@
   --swiper-pagination-bullet-inactive-opacity: .35;
   --swiper-pagination-bullet-size: 9px;
   --swiper-pagination-bullet-horizontal-gap: 5px;
-  /* The section's old grid wrapper stays; the slider spans all of its columns. */
-  grid-column: 1 / -1;
   width: 100%;
   min-width: 0;
 }
@@ -36,45 +162,6 @@
   height: auto;
   align-self: stretch;
   text-align: left;
-}
-
-.rr-reviews-slider .testimonial-card-sketch,
-.rr-reviews-slider .tq {
-  width: 100%;
-  margin-inline: auto;
-  align-items: flex-start;
-  justify-content: center;
-  text-align: left;
-}
-
-.rr-reviews-slider .testimonial-card-sketch>*,
-.rr-reviews-slider .tq>* {
-  width: 100%;
-  margin-inline: auto;
-  text-align: left;
-}
-
-.rr-reviews-slider .testimonial-card-heading,
-.rr-reviews-slider .testimonial-card-quote-block,
-.rr-reviews-slider .testimonial-card-text,
-.rr-reviews-slider .tq-mark,
-.rr-reviews-slider .tq-title,
-.rr-reviews-slider .tq blockquote,
-.rr-reviews-slider .tq-by {
-  text-align: left;
-}
-
-.rr-reviews-slider .testimonial-card-profile,
-.rr-reviews-slider .testimonial-card-meta,
-.rr-reviews-slider .tq-by {
-  align-items: flex-start;
-  justify-content: flex-start;
-  width: 100%;
-  text-align: left;
-}
-
-.rr-reviews-slider .testimonial-card-profile {
-  margin-top: 18px;
 }
 
 .rr-reviews-slider [data-review-quote] {
@@ -182,6 +269,8 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .rr-reviews__card,
+  .rr-reviews .rr-reviews__cta,
   .rr-reviews-slider__arrow {
     transition: none;
   }
