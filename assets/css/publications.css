@@ -6,6 +6,17 @@
   --pub-line: #d3c3a5;
 }
 
+@media (min-width: 1001px) {
+  .rr-pub-page .ab-hero-bg {
+    width: 100%;
+    mask-image: none;
+  }
+
+  .rr-pub-page .ab-hero-bg img {
+    object-position: right center;
+  }
+}
+
 .rr-pub-page.rr-about-dr-page .ab-explore {
   background: var(--pub-card);
   border-bottom-color: var(--pub-line);

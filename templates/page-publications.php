@@ -68,7 +68,7 @@ get_header();
 <div class="rr-pub-page rr-about-dr-page">
   <section class="rr-hero rr-hero--full ab-hero" id="top" aria-labelledby="rr-pub-title">
     <figure class="ab-hero-bg">
-      <img src="<?php echo esc_url(get_theme_file_uri('/assets/images/homepage-design/books-author.webp')); ?>" alt="Dr. Ravi Rao with his books A Nation's Prophecy and Sports Astrology" width="1280" height="853" fetchpriority="high">
+      <img src="<?php echo esc_url(get_theme_file_uri($press_images . 'hero-image-press-publications.webp')); ?>" alt="Collage of Dr. Ravi Rao at public talks, interviews and award ceremonies" width="2400" height="1132" fetchpriority="high">
     </figure>
     <div class="ab-hero-ornament" aria-hidden="true"></div>
     <div class="ab-wrap rr-hero__inner--fill ab-hero-grid">
