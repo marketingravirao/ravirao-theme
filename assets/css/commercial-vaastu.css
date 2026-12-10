@@ -5,6 +5,8 @@
   --cv-line: #d3c3a5;
   --cv-muted: #4b5c6d;
   --cv-hero-photo: url("../images/commercial-vaastu/hero-section-commercial.jpg");
+  --rv-coral-light: var(--rr-eyebrow-light);
+  --rv-compass-label: var(--cv-cream);
 }
 
 .commercial-vaastu-page .residential-vaastu__hero,
@@ -25,6 +27,14 @@
   background-size: cover;
 }
 
+.commercial-vaastu-page .residential-vaastu__compass-label {
+  fill: var(--rv-compass-label);
+}
+
+.commercial-vaastu-page .residential-vaastu__compass-label--north {
+  fill: var(--rv-coral-light);
+}
+
 .commercial-vaastu-page .residential-vaastu__text--hero:not(:last-of-type) {
   margin-bottom: 14px;
 }
@@ -41,7 +51,10 @@
   background: var(--cv-sand);
 }
 
-.commercial-vaastu-page .residential-vaastu__highlights,
+.commercial-vaastu-page .residential-vaastu__highlights {
+  border-bottom-color: var(--cv-line);
+}
+
 .commercial-vaastu-page .residential-vaastu__highlight,
 .commercial-vaastu-page .residential-vaastu__trust,
 .commercial-vaastu-page .residential-vaastu__service-grid,
@@ -59,6 +72,10 @@
 
 .commercial-vaastu-page .residential-vaastu__feature {
   height: 560px;
+}
+
+.commercial-vaastu-page .residential-vaastu__feature img {
+  object-position: center;
 }
 
 .commercial-vaastu-page .residential-vaastu__service-card {

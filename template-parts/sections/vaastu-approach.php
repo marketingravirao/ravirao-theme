@@ -14,7 +14,7 @@
       </ol>
       <div class="residential-vaastu__expert">
         <img src="<?php echo esc_url(get_theme_file_uri('/assets/images/homepage-design/dr-ravi-rao.webp')); ?>" alt="<?php esc_attr_e('Dr. Ravi Rao', 'ravirao-theme'); ?>" loading="lazy" width="1000" height="1000">
-        <span><?php echo esc_html($args['expert']); ?> <a href="<?php echo esc_url(home_url('/about-dr-ravi-rao/')); ?>"><?php echo esc_html($args['expert_link_label'] ?? 'About Dr. Rao'); ?></a></span>
+        <span><?php echo esc_html($args['expert']); ?> <a href="<?php echo esc_url($args['expert_url'] ?? home_url('/about-dr-ravi-rao/')); ?>"><?php echo esc_html($args['expert_link_label'] ?? 'About Dr. Rao'); ?></a></span>
       </div>
     </div>
     <figure class="residential-vaastu__approach-visual">

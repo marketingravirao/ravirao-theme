@@ -261,19 +261,6 @@ get_header();
     </div>
   </section>
 
-  <section class="residential-vaastu__section residential-vaastu__section--cream" aria-labelledby="commercial-vaastu-projects-title">
-    <div class="residential-vaastu__container">
-      <div class="residential-vaastu__section-heading">
-        <div>
-          <p class="rr-eyebrow residential-vaastu__eyebrow">Selected Commercial Projects</p>
-          <h2 class="residential-vaastu__title" id="commercial-vaastu-projects-title">Commercial Vaastu Projects</h2>
-        </div>
-      </div>
-      <p class="residential-vaastu__text">Dr. Ravi Rao’s work encompasses hospitality developments, commercial complexes, townships, and architectural projects across India and international markets.</p>
-      <p class="residential-vaastu__text">Each project reflects the application of traditional Vaastu principles to its unique architectural characteristics, location, and commercial purpose.</p>
-    </div>
-  </section>
-
   <section class="residential-vaastu__planning" aria-labelledby="residential-vaastu-planning-title">
     <div class="residential-vaastu__container residential-vaastu__planning-layout">
       <h2 class="residential-vaastu__title" id="residential-vaastu-planning-title">Plan Your Project with Expert Vaastu Guidance</h2>
@@ -301,6 +288,7 @@ get_header();
           ['Develop Tailored Recommendations', 'Provide project-specific Vaastu guidance that can be coordinated with developers, architects and project teams.'],
       ],
       'expert' => 'More than three decades of Vaastu experience in India and internationally.',
+      'expert_url' => home_url('/about-us/about-dr-ravi-rao/'),
   ]); ?>
 
   <?php get_template_part('template-parts/sections/industry-testimonials', null, [
@@ -309,6 +297,7 @@ get_header();
       'eyebrow' => '06 / Testimonials',
       'title' => 'Clients & architects on working with Dr. Rao',
       'cta_label' => 'Request a Consultation',
+      'exclude_reviewers' => ['Mrs. Jyoti Kediya'],
   ]); ?>
 
   <?php get_template_part('template-parts/sections/vaastu-faq', null, [

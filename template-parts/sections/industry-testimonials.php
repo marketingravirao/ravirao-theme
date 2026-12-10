@@ -12,6 +12,7 @@ $section_args = wp_parse_args($args ?? [], [
     'reveal_heading' => false,
     'cta_label' => '',
     'cta_tracking' => '',
+    'exclude_reviewers' => [],
 ]);
 
 $is_homepage = $section_args['variant'] === 'homepage-design';
@@ -101,6 +102,12 @@ $testimonials = $is_homepage
             'role' => 'Director and Honorary Joint Secretary, Managing Committee, Karnavati Club, Ahmedabad',
         ],
     ];
+
+if ($section_args['exclude_reviewers']) {
+    $testimonials = array_filter($testimonials, static function ($testimonial) use ($section_args) {
+        return !in_array($testimonial['name'], $section_args['exclude_reviewers'], true);
+    });
+}
 
 // Reviews are shown in a Swiper slider (see ravirao_theme_enqueue_reviews_slider() in functions.php).
 ravirao_theme_enqueue_reviews_slider();

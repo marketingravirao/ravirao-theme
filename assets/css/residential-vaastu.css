@@ -763,7 +763,7 @@
 }
 
 @keyframes residential-vaastu-compass-label {
-  0%, 10%, 100% { opacity: 0.6; fill: #fff; }
+  0%, 10%, 100% { opacity: 0.6; fill: var(--rv-compass-label, #fff); }
   5% { opacity: 1; fill: var(--rv-coral-light); }
 }
 
