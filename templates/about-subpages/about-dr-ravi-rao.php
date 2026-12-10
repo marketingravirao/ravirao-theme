@@ -18,16 +18,16 @@ $gallery_url = get_post_type_archive_link('gallery');
 get_header();
 ?>
 <main class="ravirao-homepage rr-about-dr-page">
-    <section class="ab-hero" id="top" aria-labelledby="rr-about-dr-title">
+    <section class="rr-hero rr-hero--full ab-hero" id="top" aria-labelledby="rr-about-dr-title">
         <figure class="ab-hero-bg">
             <img src="<?php echo esc_url($asset('about-dr-ravi-rao/about-dr-ravi-rao-hero-iamge.jpeg')); ?>"
                 alt="Dr. Ravi Rao looking out over a city and the sea" fetchpriority="high">
         </figure>
         <div class="ab-hero-ornament" aria-hidden="true"></div>
-        <div class="ab-wrap ab-hero-grid">
+        <div class="ab-wrap rr-hero__inner--fill ab-hero-grid">
             <div class="ab-hero-copy">
                 <p class="eyebrow">About Dr. Ravi Rao</p>
-                <h1 id="rr-about-dr-title" class="serif rr-hero-worded">Dr. Ravi Rao — A Legacy of Wisdom, Vision &amp; Astro-Vaastu Excellence</h1>
+                <h1 id="rr-about-dr-title" class="rr-hero__title serif rr-hero-worded">Dr. Ravi Rao — A Legacy of Wisdom, Vision &amp; Astro-Vaastu Excellence</h1>
                 <p class="ab-sub">Over 30 Years of Expertise in Corporate and Industrial Astro-Vaastu, Vedic Astrology, and Strategic Business Consulting</p>
                 <p class="ab-lead">Dr. Ravi Rao is a distinguished Indian Astro-Vaastu expert, Vedic astrologer, author, and founder of Astro-Vaastu Research Centre. For more than three decades, he has advised corporate leaders, industrialists, entrepreneurs, and private clients, bringing the traditional wisdom of Vaastu Shastra and Jyotisha into the context of contemporary life and business.</p>
                 <p>Throughout his professional career, Dr. Rao has earned recognition for his work with corporate and industrial properties, his deep understanding of traditional disciplines, and his individualized approach to every project. His consulting practice spans diverse industries, regions of India, and international markets.</p>

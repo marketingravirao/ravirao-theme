@@ -17,10 +17,10 @@ if ($is_archive) {
 }
 ?>
 <div class="rr-blog-page rr-blog-archive">
-  <header class="rr-blog-archive-hero">
+  <header class="rr-hero rr-hero--full rr-blog-archive-hero">
     <div class="rr-blog-container">
       <p class="rr-blog-eyebrow"><?php esc_html_e('Ravi Rao Journal', 'ravirao-theme'); ?></p>
-      <h1><?php echo $is_archive ? wp_kses_post($archive_title) : esc_html($archive_title); ?></h1>
+      <h1 class="rr-hero__title"><?php echo $is_archive ? wp_kses_post($archive_title) : esc_html($archive_title); ?></h1>
       <?php if ($archive_description) : ?>
         <div class="rr-blog-archive-description">
           <?php echo $is_archive ? wp_kses_post($archive_description) : wp_kses_post(wpautop($archive_description)); ?>

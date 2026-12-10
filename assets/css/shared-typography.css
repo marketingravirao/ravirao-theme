@@ -7,8 +7,8 @@
   --rr-type-copy-line-height: 1.85;
 }
 
-body.page h1,
-body.home h1,
+body.page h1:not(.rr-hero__title),
+body.home h1:not(.rr-hero__title),
 body.page h2,
 body.home h2,
 body.page h3,
@@ -20,8 +20,8 @@ body.home h3 {
   line-height: 1.2 !important;
 }
 
-body.page h1,
-body.home h1 {
+body.page h1:not(.rr-hero__title),
+body.home h1:not(.rr-hero__title) {
   font-size: var(--rr-type-display-size) !important;
   line-height: 1.02 !important;
 }
@@ -68,56 +68,28 @@ body.home p.lead {
   }
 }
 
-body.page header[class*="hero"],
-body.page section[class*="hero"],
-body.home header[class*="hero"],
-body.home section[class*="hero"],
-.rr-blog-archive-hero,
-.rrj-hero {
+.rr-hero {
   box-sizing: border-box;
+}
+
+.rr-hero--full {
   min-height: calc(100vh - var(--rr-hero-header-offset)) !important;
 }
 
 @supports (height: 100svh) {
-  body.page header[class*="hero"],
-  body.page section[class*="hero"],
-  body.home header[class*="hero"],
-  body.home section[class*="hero"],
-  .rr-blog-archive-hero,
-  .rrj-hero {
+  .rr-hero--full {
     min-height: calc(100svh - var(--rr-hero-header-offset)) !important;
   }
 }
 
-body.home .hero.hero--full-background .hero-grid,
-body.page .ab-hero-grid,
-body.page .rr-client-hero-inner,
-body.page .rr-muhurat__hero-inner,
-.rrj-hero__inner {
+.rr-hero__inner--fill {
   min-height: inherit !important;
 }
 
-body.page header[class*="hero"] h1,
-body.page section[class*="hero"] h1,
-body.home header[class*="hero"] h1,
-body.home section[class*="hero"] h1 {
-  font-size: clamp(38px, calc(4vw + 10px), 68px) !important;
-}
-
-.rr-blog-archive-hero h1 {
-  font-size: clamp(50px, calc(5vw + 10px), 68px) !important;
-}
-
-.rrj-hero h1 {
-  font-size: clamp(42px, calc(4vw + 10px), 68px) !important;
-}
-
-.rrj-hero--compact h1 {
-  font-size: clamp(56px, calc(6vw + 10px), 68px) !important;
-}
-
-@media (max-width: 760px) {
-  .rrj-hero h1 {
-    font-size: clamp(54px, calc(10vw + 10px), 68px) !important;
-  }
+.rr-hero__title {
+  font-family: "Instrument Serif", serif !important;
+  font-size: clamp(2.375rem, calc(4vw + 0.625rem), 4.25rem) !important;
+  font-weight: 400 !important;
+  line-height: 1.02 !important;
+  letter-spacing: -0.02em !important;
 }

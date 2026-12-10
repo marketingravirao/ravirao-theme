@@ -35,7 +35,7 @@ $rr_rv_image = static function ($file) {
 get_header();
 ?>
 <div class="residential-vaastu rr-vaastu-template rr-vaastu-template--corporate corporate-vaastu-page">
-  <section class="residential-vaastu__hero" aria-labelledby="corporate-vaastu-title">
+  <section class="rr-hero rr-hero--full residential-vaastu__hero" aria-labelledby="corporate-vaastu-title">
     <div class="residential-vaastu__container residential-vaastu__hero-layout">
       <div class="residential-vaastu__hero-copy">
         <nav class="residential-vaastu__breadcrumb" aria-label="<?php esc_attr_e('Breadcrumb', 'ravirao-theme'); ?>">
@@ -44,7 +44,7 @@ get_header();
           <span aria-current="page">Corporate Astro-Vaastu</span>
         </nav>
         <p class="residential-vaastu__eyebrow residential-vaastu__eyebrow--light">Comprehensive Corporate Consulting</p>
-        <h1 class="residential-vaastu__hero-title" id="corporate-vaastu-title">Corporate <em>Astro-Vaastu</em></h1>
+        <h1 class="rr-hero__title residential-vaastu__hero-title" id="corporate-vaastu-title">Corporate <em>Astro-Vaastu</em></h1>
         <p class="residential-vaastu__lead">Integrating the principles of Vaastu Shastra, Vedic Astrology and Numerology for business success.</p>
         <p class="residential-vaastu__text residential-vaastu__text--hero">With over 35 years of professional experience, Dr. Ravi Rao provides comprehensive Corporate Astro-Vaastu consulting for business owners, corporate leaders and enterprises, supporting establishment, development, expansion and revival.</p>
         <a class="residential-vaastu__button residential-vaastu__button--large" href="#business-enquiry">Discuss Your Business Requirements <span aria-hidden="true">→</span></a>

@@ -3,11 +3,11 @@ if (!defined('ABSPATH')) { exit; }
 get_header();
 ?>
 <main class="ravirao-homepage rr-about-academic-page">
-  <section class="rr-academic-hero rr-section-soft" aria-labelledby="rr-academic-title">
+  <section class="rr-hero rr-hero--full rr-academic-hero rr-section-soft" aria-labelledby="rr-academic-title">
     <div class="rr-academic-hero-inner rr-container">
       <div class="rr-academic-hero-copy rr-reveal rr-reveal-up">
         <p class="rr-about-dr-eyebrow">Learning with Dr. Ravi Rao</p>
-        <h1 id="rr-academic-title">Astrology Courses, Online Training &amp; Workshops</h1>
+        <h1 class="rr-hero__title" id="rr-academic-title">Astrology Courses, Online Training &amp; Workshops</h1>
         <p>Unlock the timeless science of astrology with Dr. Ravi Rao. Learn predictive methods, cosmic insights, and practical techniques through programs for beginners and advanced seekers.</p>
       </div>
       <a class="rr-academic-platform rr-reveal rr-reveal-right" href="https://onlineastrologyclasses.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit OnlineAstrologyClasses.com">

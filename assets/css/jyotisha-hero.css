@@ -107,10 +107,6 @@
     font-size: clamp(11px, .95vw, 20px);
   }
 
-  .jyotisha-hero .jyotisha-hero__title {
-    font-size: clamp(40px, 4.9vw, 100px);
-  }
-
   .jyotisha-hero .jyotisha-hero__sub {
     font-size: clamp(21px, 2.3vw, 48px);
   }
@@ -148,10 +144,4 @@
   .jyotisha-hero .jh-ro-foot {
     font-size: .93em;
   }
-}
-
-.rr-education-page .jyotisha-hero__title {
-  font-family: "Instrument Serif",serif !important;
-  font-size: clamp(40px, 4.9vw, 100px) !important;
-  line-height: 1.03 !important;
 }

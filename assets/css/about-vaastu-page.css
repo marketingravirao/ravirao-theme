@@ -11,62 +11,19 @@
     font-family: "Satoshi", sans-serif;
 }
 
-.rr-about-vaastu-design .ab-wrap {
-    width: min(1180px, 90%);
-    margin-inline: auto;
-}
-
-.rr-about-vaastu-design .serif {
-    font-family: "Instrument Serif", serif;
-    font-weight: 400;
-    letter-spacing: -0.045em;
-}
-
-.rr-about-vaastu-design .eyebrow {
-    margin: 0 0 1rem;
-    color: var(--ab-red);
-    font-size: 0.6875rem;
-    font-weight: 800;
-    letter-spacing: 0.19em;
-    text-transform: uppercase;
-}
-
 .rr-about-vaastu-design .ab-hero {
-    position: relative;
-    min-height: 75vh;
-    overflow: hidden;
-    isolation: isolate;
-    border-bottom: 5px solid var(--ab-red);
     background: #172d47;
-    color: #fff;
 }
 
 .rr-about-vaastu-design .ab-hero::before {
-    position: absolute;
-    z-index: 2;
-    inset: 0;
     background: linear-gradient(90deg, rgba(23, 45, 71, 0.93) 0%, rgba(23, 45, 71, 0.84) 46%, rgba(23, 45, 71, 0.52) 64%, rgba(23, 45, 71, 0.12) 80%, rgba(23, 45, 71, 0) 100%);
-    content: "";
-    pointer-events: none;
 }
 
 .rr-about-vaastu-design .ab-hero-bg {
-    position: absolute;
-    z-index: 1;
-    top: 0;
-    right: 0;
-    bottom: 0;
     width: 56%;
-    margin: 0;
-    -webkit-mask-image: linear-gradient(90deg, transparent 0, rgba(0, 0, 0, 0.5) 20%, #000 50%);
-    mask-image: linear-gradient(90deg, transparent 0, rgba(0, 0, 0, 0.5) 20%, #000 50%);
 }
 
 .rr-about-vaastu-design .ab-hero-bg img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
     object-position: 35% 42%;
 }
 
@@ -82,11 +39,6 @@
 }
 
 .rr-about-vaastu-design .ab-hero-grid {
-    position: relative;
-    z-index: 3;
-    display: flex;
-    align-items: center;
-    min-height: 75vh;
     padding-block: 3.625rem 3.875rem;
 }
 
@@ -94,41 +46,8 @@
     max-width: min(700px, 58%);
 }
 
-.rr-about-vaastu-design .ab-hero .eyebrow {
-    color: #ffd0c8;
-}
-
-.rr-about-vaastu-design .ab-hero h1 {
-    max-width: 760px;
-    margin: 0 0 1.25rem;
-    color: #fff;
-    font-size: clamp(2.25rem, 4.3vw, 3.875rem);
-    line-height: 1.05;
-}
-
 .rr-about-vaastu-design .ab-hero .ab-sub {
     max-width: none;
-    margin: 0 0 1.125rem;
-    color: #fff;
-    font-family: "Instrument Serif",serif;
-    font-size: clamp(1.1875rem, 1.8vw, 1.5625rem);
-    letter-spacing: -0.02em;
-    line-height: 1.3;
-}
-
-.rr-about-vaastu-design .ab-hero-copy > p:not(.eyebrow, .ab-sub) {
-    max-width: 680px;
-    margin: 0 0 0.75rem;
-    color: #e9f1fb;
-    font-size: 0.96875rem;
-    line-height: 1.72;
-}
-
-.rr-about-vaastu-design .ab-hero-copy > p.ab-lead {
-    color: #fff;
-    font-size: 1.03125rem;
-    font-weight: 700;
-    line-height: 1.62;
 }
 
 .rr-about-vaastu-design .ab-more {
@@ -151,39 +70,6 @@
     transform: rotate(180deg);
 }
 
-.rr-about-vaastu-design .ab-hero .chip {
-    position: absolute;
-    right: 0;
-    bottom: 2.125rem;
-    z-index: 3;
-    padding: 0.75rem 1.125rem;
-    background: var(--ab-red);
-    color: #fff;
-    font-size: 0.65625rem;
-    font-weight: 800;
-    letter-spacing: 0.15em;
-    text-transform: uppercase;
-}
-
-.rr-about-vaastu-design .ab-explore {
-    border-bottom: 1px solid #d9dedf;
-    background: #fff;
-}
-
-.rr-about-vaastu-design .ab-explore .ab-wrap {
-    display: flex;
-    align-items: center;
-    gap: 1.75rem;
-    overflow-x: auto;
-    padding-block: 1rem;
-    scrollbar-width: none;
-    white-space: nowrap;
-}
-
-.rr-about-vaastu-design .ab-explore .ab-wrap::-webkit-scrollbar {
-    display: none;
-}
-
 .rr-about-vaastu-design .ab-explore b {
     color: var(--ab-red);
     font-size: 0.6875rem;
@@ -199,49 +85,12 @@
     transition: color 0.2s ease;
 }
 
-.rr-about-vaastu-design .ab-explore a span {
-    margin-right: 0.4375rem;
-    color: var(--ab-red);
-    font-weight: 800;
-}
-
-.rr-about-vaastu-design .ab-explore a:hover {
-    color: var(--ab-red);
-}
-
-.rr-about-vaastu-design .ab-sec {
-    padding-block: 6rem;
-    scroll-margin-top: 6rem;
-}
-
-.rr-about-vaastu-design .ab-sec.be {
-    background: var(--ab-beige);
-}
-
 .rr-about-vaastu-design .ab-sec h2 {
     max-width: 860px;
     margin: 0 0 2.875rem;
     color: #172d47;
     font-size: clamp(2.125rem, 4vw, 3.5rem);
     line-height: 1.08;
-}
-
-.rr-about-vaastu-design .ab-grid {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    align-items: start;
-    gap: clamp(2.25rem, 6vw, 5.5rem);
-}
-
-.rr-about-vaastu-design .ab-sec.rev .ab-vis {
-    order: -1;
-}
-
-.rr-about-vaastu-design .ab-tx p {
-    margin: 0 0 1.125rem;
-    color: var(--ab-text);
-    font-size: 1rem;
-    line-height: 1.85;
 }
 
 .rr-about-vaastu-design .ab-vis {
@@ -674,14 +523,6 @@ html:not(.js) .rr-about-vaastu-design :is(.av, .av-i) .lp {
     animation: avping2 2.8s ease-out infinite;
 }
 
-.rr-about-vaastu-design .ab-vis figcaption {
-    margin-top: 0.75rem;
-    color: #637384;
-    font-size: 0.6875rem;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-}
-
 .rr-about-vaastu-design .ab-biz {
     background: linear-gradient(118deg, #172d47 0%, #0b1f3a 100%);
     color: #fff;
@@ -974,10 +815,6 @@ html:not(.js) .rr-about-vaastu-design :is(.av, .av-i) .lp {
 }
 
 @media (max-width: 640px) {
-    .rr-about-vaastu-design .ab-hero h1 {
-        font-size: clamp(2.0625rem, 8.4vw, 3rem);
-    }
-
     .rr-about-vaastu-design .ab-hero-copy > p:not(.eyebrow, .ab-sub) {
         font-size: 0.90625rem;
         line-height: 1.62;

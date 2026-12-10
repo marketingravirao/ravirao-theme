@@ -35,7 +35,7 @@ $rr_rv_image = static function ($file) {
 get_header();
 ?>
 <div class="residential-vaastu rr-vaastu-template rr-vaastu-template--township-public township-public-vaastu-page">
-  <section class="residential-vaastu__hero" aria-labelledby="township-public-vaastu-title">
+  <section class="rr-hero rr-hero--full residential-vaastu__hero" aria-labelledby="township-public-vaastu-title">
     <div class="residential-vaastu__container residential-vaastu__hero-layout">
       <div class="residential-vaastu__hero-copy">
         <nav class="residential-vaastu__breadcrumb" aria-label="<?php esc_attr_e('Breadcrumb', 'ravirao-theme'); ?>">
@@ -44,7 +44,7 @@ get_header();
           <span aria-current="page">Townships &amp; Public Places</span>
         </nav>
         <p class="residential-vaastu__eyebrow residential-vaastu__eyebrow--light">Specialized Vaastu Consultation / Townships &amp; Public Places</p>
-        <h1 class="residential-vaastu__hero-title" id="township-public-vaastu-title">Vaastu for Townships <em>&amp; Public Places</em></h1>
+        <h1 class="rr-hero__title residential-vaastu__hero-title" id="township-public-vaastu-title">Vaastu for Townships <em>&amp; Public Places</em></h1>
         <p class="residential-vaastu__lead">Traditional Vaastu wisdom for large-scale developments and shared environments.</p>
         <p class="residential-vaastu__text residential-vaastu__text--hero">Dr. Ravi Rao provides specialized Vaastu guidance for townships, integrated developments and public spaces, bringing the ancient principles of Vaastu Shastra into contemporary master planning, architecture and spatial organization.</p>
         <a class="residential-vaastu__button residential-vaastu__button--large" href="#business-enquiry">Discuss Your Development Project <span aria-hidden="true">→</span></a>

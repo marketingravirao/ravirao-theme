@@ -28,7 +28,7 @@
   margin-top: 0;
 }
 
-.rr-education-page h1,
+.rr-education-page h1:not(.rr-hero__title),
 .rr-education-page h2,
 .rr-education-page h3 {
   color: inherit;
@@ -38,8 +38,6 @@
 }
 
 .rr-education-page h1 {
-  font-size: clamp(42px, 5vw, 68px) !important;
-  line-height: 1.02 !important;
   text-wrap: balance;
 }
 
@@ -92,7 +90,7 @@
   min-height: calc(100svh - var(--rr-hero-header-offset, 137px));
 }
 
-.rr-education-hero--compact {
+.rr-education-hero.rr-hero--compact {
   min-height: 62svh;
 }
 
@@ -1201,7 +1199,7 @@
 @media (max-width: 900px) {
   .rr-education-hero,
   .rr-education-hero--subpage,
-  .rr-education-hero--compact {
+  .rr-education-hero.rr-hero--compact {
     min-height: 0;
   }
 
@@ -1310,10 +1308,6 @@
 
   .rr-education-hero__inner {
     padding-block: 48px;
-  }
-
-  .rr-education-hero h1 {
-    font-size: clamp(38px, 12vw, 52px) !important;
   }
 
   .rr-education-discipline {

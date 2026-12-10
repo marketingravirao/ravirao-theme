@@ -60,16 +60,16 @@ $principles = [
 get_header();
 ?>
 <main class="ravirao-about-page rr-about-shell rr-vaastu-page rr-about-vaastu-design">
-    <section class="ab-hero" id="top" aria-labelledby="rr-vaastu-title">
+    <section class="rr-hero rr-hero--full ab-hero" id="top" aria-labelledby="rr-vaastu-title">
         <figure class="ab-hero-bg">
             <img src="<?php echo esc_url($asset('hero-vaastu-site.jpg')); ?>"
                 alt="Dr. Ravi Rao at a building-site excavation" fetchpriority="high">
         </figure>
         <?php $render_svg('rose-light.svg'); ?>
-        <div class="ab-wrap ab-hero-grid">
+        <div class="ab-wrap rr-hero__inner--fill ab-hero-grid">
             <div class="ab-hero-copy">
                 <p class="eyebrow">About Vaastu</p>
-                <h1 id="rr-vaastu-title" class="serif rr-hero-worded">Vaastu Shastra — The Ancient Indian Wisdom of Space and Architecture</h1>
+                <h1 id="rr-vaastu-title" class="rr-hero__title serif rr-hero-worded">Vaastu Shastra — The Ancient Indian Wisdom of Space and Architecture</h1>
                 <p class="ab-sub">Timeless Wisdom for Modern Architecture and Business</p>
                 <p class="ab-lead">A traditional Indian system of architectural knowledge that brings together the principles of direction, proportion, spatial order, and harmony between human life, the environment, and natural forces.</p>
                 <div class="ab-more-wrap" id="vaastu-hero-more">

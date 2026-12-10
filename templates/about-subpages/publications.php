@@ -56,11 +56,11 @@ $blogs = [
 get_header();
 ?>
 <main class="ravirao-homepage rr-about-publications-page">
-  <section class="rr-publications-books rr-section-soft" aria-labelledby="rr-publications-title">
+  <section class="rr-hero rr-publications-books rr-section-soft" aria-labelledby="rr-publications-title">
     <div class="rr-publications-books-inner rr-container">
       <header class="rr-publications-books-heading rr-reveal rr-reveal-up">
         <p class="rr-about-dr-eyebrow">Books &amp; publications</p>
-        <h1 id="rr-publications-title">Explore Dr. Ravi Rao’s Bestselling Books</h1>
+        <h1 class="rr-hero__title" id="rr-publications-title">Explore Dr. Ravi Rao’s Bestselling Books</h1>
         <p>Research and practical perspectives on astrology, sport, and Vaastu.</p>
       </header>
       <div class="rr-publications-book-grid">

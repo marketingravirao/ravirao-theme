@@ -65,18 +65,18 @@ $publication_schema = [
 get_header();
 ?>
 <div class="rr-pub-page rr-about-dr-page">
-  <section class="ab-hero" id="top" aria-labelledby="rr-pub-title">
+  <section class="rr-hero rr-hero--full ab-hero" id="top" aria-labelledby="rr-pub-title">
     <figure class="ab-hero-bg">
       <img src="<?php echo esc_url(get_theme_file_uri('/assets/images/homepage-design/books-author.jpg')); ?>" alt="Dr. Ravi Rao with his books A Nation's Prophecy and Sports Astrology" width="1280" height="853" fetchpriority="high">
     </figure>
     <div class="ab-hero-ornament" aria-hidden="true"></div>
-    <div class="ab-wrap ab-hero-grid">
+    <div class="ab-wrap rr-hero__inner--fill ab-hero-grid">
       <div class="ab-hero-copy">
         <nav class="rr-pub-crumbs" aria-label="Breadcrumb">
           <a href="<?php echo esc_url(home_url('/')); ?>">Home</a> <span aria-hidden="true">/</span> <a href="<?php echo esc_url(home_url('/about-us/')); ?>">About Us</a> <span aria-hidden="true">/</span> <span aria-current="page">Publications &amp; Press</span>
         </nav>
         <p class="eyebrow">About Us</p>
-        <h1 id="rr-pub-title" class="serif rr-hero-worded">Publications &amp; Press</h1>
+        <h1 id="rr-pub-title" class="rr-hero__title serif rr-hero-worded">Publications &amp; Press</h1>
         <p class="ab-sub">Three books on Vaastu Shastra, mundane and sports astrology, and features in the press since 2003.</p>
         <p class="ab-lead">Dr. Ravi Rao writes both for practitioners and for readers new to the subject. His two books on astrology set out an inclusive methodology for reading the events of nations and the outcome of sports. His book on Vaastu Shastra brings the classical principles of space into everyday homes and workplaces.</p>
         <p>Alongside the books, his work has been featured in India's business and national press for more than two decades.</p>

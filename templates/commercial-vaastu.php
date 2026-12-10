@@ -35,7 +35,7 @@ $rr_rv_image = static function ($file) {
 get_header();
 ?>
 <div class="residential-vaastu rr-vaastu-template rr-vaastu-template--commercial commercial-vaastu-page">
-  <section class="residential-vaastu__hero" aria-labelledby="commercial-vaastu-title">
+  <section class="rr-hero rr-hero--full residential-vaastu__hero" aria-labelledby="commercial-vaastu-title">
     <div class="residential-vaastu__container residential-vaastu__hero-layout">
       <div class="residential-vaastu__hero-copy">
         <nav class="residential-vaastu__breadcrumb" aria-label="<?php esc_attr_e('Breadcrumb', 'ravirao-theme'); ?>">
@@ -44,7 +44,7 @@ get_header();
           <span aria-current="page">Commercial Vaastu</span>
         </nav>
         <p class="residential-vaastu__eyebrow residential-vaastu__eyebrow--light">Specialized Vaastu Consultation / Commercial</p>
-        <h1 class="residential-vaastu__hero-title" id="commercial-vaastu-title">Commercial Vaastu <em>Consultation</em></h1>
+        <h1 class="rr-hero__title residential-vaastu__hero-title" id="commercial-vaastu-title">Commercial Vaastu <em>Consultation</em></h1>
         <p class="residential-vaastu__lead">Traditional Vaastu wisdom for modern homes.</p>
         <p class="residential-vaastu__text residential-vaastu__text--hero">Specialized guidance for villas, bungalows, independent houses and apartments — from plot selection to existing-home assessment.</p>
         <a class="residential-vaastu__button residential-vaastu__button--large" href="#business-enquiry">Discuss Your Residential Project <span aria-hidden="true">→</span></a>

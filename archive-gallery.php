@@ -40,12 +40,12 @@ $rrj_gallery = new WP_Query([
 get_header();
 ?>
 <main class="rr-journal rrj-gallery-archive">
-  <section class="rrj-hero rrj-hero--compact" aria-labelledby="rrj-gallery-title">
+  <section class="rr-hero rr-hero--compact rrj-hero rrj-hero--compact" aria-labelledby="rrj-gallery-title">
     <div class="rr-container rrj-hero__inner">
       <div class="rrj-hero__copy">
         <p class="rrj-breadcrumb"><a href="<?php echo esc_url(home_url('/')); ?>"><?php esc_html_e('Home', 'ravirao-theme'); ?></a><span aria-hidden="true">/</span><a href="<?php echo esc_url(get_post_type_archive_link('journal')); ?>"><?php esc_html_e('Journal', 'ravirao-theme'); ?></a><span aria-hidden="true">/</span><strong><?php esc_html_e('Gallery', 'ravirao-theme'); ?></strong></p>
         <p class="rrj-eyebrow"><?php esc_html_e('Photo albums · Videos', 'ravirao-theme'); ?></p>
-        <h1 id="rrj-gallery-title"><?php esc_html_e('The journey in', 'ravirao-theme'); ?> <em><?php esc_html_e('pictures and film', 'ravirao-theme'); ?></em></h1>
+        <h1 class="rr-hero__title" id="rrj-gallery-title"><?php esc_html_e('The journey in', 'ravirao-theme'); ?> <em><?php esc_html_e('pictures and film', 'ravirao-theme'); ?></em></h1>
       </div>
     </div>
   </section>

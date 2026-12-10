@@ -143,7 +143,7 @@ $client_industries = [
 get_header();
 ?>
 <div class="rr-client-page" id="top">
-    <section class="rr-client-hero" aria-labelledby="rr-client-title">
+    <section class="rr-hero rr-hero--full rr-client-hero" aria-labelledby="rr-client-title">
         <svg class="rr-client-hero-dial" viewBox="0 0 400 400" aria-hidden="true" focusable="false">
             <circle cx="200" cy="200" r="190" fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="10" stroke-dasharray="1.5 13"/>
             <circle cx="200" cy="200" r="170" fill="none" stroke="#fff" stroke-opacity=".55"/>
@@ -157,7 +157,7 @@ get_header();
             <text x="200" y="388" text-anchor="middle">S</text>
             <text x="20" y="205" text-anchor="middle">W</text>
         </svg>
-        <div class="rr-client-hero-inner">
+        <div class="rr-hero__inner--fill rr-client-hero-inner">
             <div class="rr-client-hero-copy">
                 <p class="rr-client-breadcrumb">
                     <a href="<?php echo esc_url(home_url('/')); ?>">Home</a>
@@ -165,7 +165,7 @@ get_header();
                     <span class="rr-client-breadcrumb-current" aria-current="page">Clients</span>
                 </p>
                 <p class="rr-client-hero-eyebrow"><span aria-hidden="true"></span>Clients across India and overseas</p>
-                <h1 class="serif" id="rr-client-title">Boundaries are <em>no bar</em> for Vaastu</h1>
+                <h1 class="rr-hero__title serif" id="rr-client-title">Boundaries are <em>no bar</em> for Vaastu</h1>
                 <p class="rr-client-hero-description">Dr. Ravi Rao proves that Vaastu is universally applicable. Clients from around the world consult him on properties in any country and any city.</p>
                 <div class="rr-client-hero-actions">
                     <a class="rr-client-primary-link" href="#business-enquiry">Request a Consultation</a>

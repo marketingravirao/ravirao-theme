@@ -150,7 +150,7 @@ foreach ($workshop_entries as $workshop_entry) {
         'format' => ravirao_education_meta_value($workshop_entry->ID, '_education_item_format', ''),
     ];
 }
-$hero_size_class = $kind === 'workshops' ? 'rr-education-hero--compact' : '';
+$hero_size_class = $kind === 'workshops' ? 'rr-hero--compact' : 'rr-hero--full';
 $hero_is_dark = in_array($kind, ['jyotish', 'workshops'], true);
 
 get_header();
@@ -163,7 +163,7 @@ if ($kind === 'jyotish') {
 }
 ?>
 <main class="rr-education-page rr-education-page--<?php echo esc_attr($kind); ?>" id="main-content">
-  <section class="rr-education-hero rr-education-hero--subpage <?php echo esc_attr($hero_size_class); ?> <?php echo $hero_is_dark ? 'rr-education-hero--dark' : 'rr-education-hero--cream'; ?>" aria-labelledby="rr-education-subpage-title">
+  <section class="rr-hero rr-education-hero rr-education-hero--subpage <?php echo esc_attr($hero_size_class); ?> <?php echo $hero_is_dark ? 'rr-education-hero--dark' : 'rr-education-hero--cream'; ?>" aria-labelledby="rr-education-subpage-title">
     <div class="rr-education-hero__art" aria-hidden="true">
       <?php if ($kind === 'vaastu') : ?>
         <svg viewBox="0 0 180 180" fill="none"><g><rect x="1" y="1" width="178" height="178"/><path d="M20 0V180M0 20H180M40 0V180M0 40H180M60 0V180M0 60H180M80 0V180M0 80H180M100 0V180M0 100H180M120 0V180M0 120H180M140 0V180M0 140H180M160 0V180M0 160H180"/><rect x="60" y="60" width="60" height="60" stroke-width="2"/></g></svg>
@@ -177,7 +177,7 @@ if ($kind === 'jyotish') {
       <div class="rr-education-hero__copy">
         <p class="rr-education-breadcrumb"><a href="<?php echo esc_url(home_url('/')); ?>">Home</a><span>/</span><a href="<?php echo esc_url($education_overview_url); ?>">Education</a><span>/</span><span aria-current="page"><?php echo esc_html(get_the_title()); ?></span></p>
         <p class="rr-education-eyebrow <?php echo $hero_is_dark ? 'rr-education-eyebrow--light' : ''; ?>"><?php echo esc_html($hero_eyebrow); ?></p>
-        <h1 id="rr-education-subpage-title"><?php echo esc_html($hero_title); ?></h1>
+        <h1 class="rr-hero__title" id="rr-education-subpage-title"><?php echo esc_html($hero_title); ?></h1>
         <?php if ($hero_lead) : ?><p class="rr-education-hero__lead"><?php echo esc_html($hero_lead); ?></p><?php endif; ?>
         <?php if ($hero_description) : ?><p class="rr-education-hero__description"><?php echo esc_html($hero_description); ?></p><?php endif; ?>
         <?php if ($primary_label) : ?>

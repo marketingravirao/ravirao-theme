@@ -43,7 +43,7 @@ $rr_iv_contact = '#business-enquiry';
 get_header();
 ?>
 <div class="industrial-vaastu">
-  <section class="industrial-vaastu__hero" aria-labelledby="rr-iv-title">
+  <section class="rr-hero rr-hero--full industrial-vaastu__hero" aria-labelledby="rr-iv-title">
     <div
       class="industrial-vaastu__container industrial-vaastu__layout industrial-vaastu__layout--two-column industrial-vaastu__hero-content">
       <div>
@@ -53,7 +53,7 @@ get_header();
         </nav>
         <p class="industrial-vaastu__eyebrow industrial-vaastu__eyebrow--light">Specialized Vaastu Consultation /
           Industry</p>
-        <h1 id="rr-iv-title">Industrial Vaastu <span>Consultation</span></h1>
+        <h1 class="rr-hero__title" id="rr-iv-title">Industrial Vaastu <span>Consultation</span></h1>
         <p class="industrial-vaastu__lead">Traditional Vaastu wisdom for modern industrial environments.</p>
         <p class="industrial-vaastu__body-text">Specialized guidance for factories, manufacturing plants, warehouses and
           industrial developments — from site selection to existing-facility assessment.</p>

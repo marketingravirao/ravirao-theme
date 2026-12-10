@@ -85,8 +85,6 @@
 .rr-page-directory__title {
   max-width: 800px;
   color: #fff;
-  font-size: clamp(44px, 6vw, 76px);
-  line-height: 1.03;
   text-wrap: balance;
 }
 
@@ -337,10 +335,6 @@
 
   .rr-page-directory__hero {
     padding: 56px 0;
-  }
-
-  .rr-page-directory__title {
-    font-size: clamp(40px, 12vw, 56px);
   }
 
   .rr-page-directory__grid {

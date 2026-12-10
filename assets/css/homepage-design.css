@@ -3523,10 +3523,6 @@ html {
   font-family: "Satoshi", sans-serif;
 }
 
-.hero.hero--full-background .hero-copy :is(h1, h2, h3, h4, h5, h6) {
-  font-family: "Instrument Serif", serif !important;
-}
-
 .hero .eyebrow {
   color: var(--rr-coral-pale);
   margin-bottom: 22px;
@@ -3534,10 +3530,6 @@ html {
 }
 
 .hero.hero--full-background h1 {
-  font:
-    400 clamp(42px, 4.2vw, 68px)/1.08 "Instrument Serif",
-    serif;
-  letter-spacing: -0.035em;
   margin: 6px 0 24px;
   max-width: min(880px, 62vw);
 }
@@ -3638,10 +3630,6 @@ html {
 
   .hero.hero--full-background .hero-copy {
     padding: 56px 0;
-  }
-
-  .hero.hero--full-background h1 {
-    font-size: clamp(38px, 10.5vw, 56px);
   }
 
   .hero.hero--full-background .hero-regions {

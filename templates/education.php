@@ -12,7 +12,7 @@ get_header();
 <div class="rr-education-page">
 
   <!-- 1. Hero: H1, subtitle, byline -->
-  <section class="rr-education-hero rr-education-hero--overview rr-education-hero--hub" aria-labelledby="rr-education-title">
+  <section class="rr-hero rr-hero--full rr-education-hero rr-education-hero--overview rr-education-hero--hub" aria-labelledby="rr-education-title">
     <div class="rr-education-hero__art" aria-hidden="true">
       <svg viewBox="0 0 620 500" fill="none">
         <g transform="translate(210 0) scale(2)"><rect x="1" y="1" width="198" height="198"></rect><path d="M1 1L199 199M199 1L1 199M100 1L199 100L100 199L1 100Z"></path></g>
@@ -23,7 +23,7 @@ get_header();
       <div class="rr-education-hero__copy">
         <p class="rr-education-breadcrumb"><a href="<?php echo esc_url(home_url('/')); ?>">Home</a><span>/</span><span aria-current="page">Education</span></p>
         <p class="rr-education-eyebrow rr-education-eyebrow--light">Education</p>
-        <h1 id="rr-education-title">Why Study Vaastu and Jyotish</h1>
+        <h1 class="rr-hero__title" id="rr-education-title">Why Study Vaastu and Jyotish</h1>
         <p class="rr-education-hero__lead">Ancient knowledge of the relationship between human life, space and time for personal well-being, spiritual growth, professional development and business success.</p>
         <p class="rr-education-byline"><a href="<?php echo esc_url(home_url('/about-us/about-dr-ravi-rao/')); ?>" rel="author">By Dr. Ravi Rao</a></p>
         <div class="rr-education-actions">

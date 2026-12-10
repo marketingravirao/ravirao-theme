@@ -12,8 +12,8 @@ get_header();
 <main class="rr-muhurat" id="main-content">
   <?php while (have_posts()) : the_post(); ?>
     <article <?php post_class('rr-muhurat__page'); ?>>
-      <section class="rr-muhurat__hero" aria-labelledby="rr-muhurat-title">
-        <div class="rr-container rr-muhurat__hero-inner">
+      <section class="rr-hero rr-hero--full rr-muhurat__hero" aria-labelledby="rr-muhurat-title">
+        <div class="rr-container rr-hero__inner--fill rr-muhurat__hero-inner">
           <nav class="rr-muhurat__breadcrumb" aria-label="<?php esc_attr_e('Breadcrumb', 'ravirao-theme'); ?>">
             <a href="<?php echo esc_url(home_url('/')); ?>"><?php esc_html_e('Home', 'ravirao-theme'); ?></a>
             <span aria-hidden="true">/</span>
@@ -21,7 +21,7 @@ get_header();
           </nav>
           <div class="rr-muhurat__hero-copy">
             <p class="rr-muhurat__eyebrow"><?php esc_html_e('Auspicious dates and timings', 'ravirao-theme'); ?></p>
-            <h1 id="rr-muhurat-title"><?php the_title(); ?></h1>
+            <h1 class="rr-hero__title" id="rr-muhurat-title"><?php the_title(); ?></h1>
             <p><?php esc_html_e('Explore auspicious dates for your important beginnings and ceremonies.', 'ravirao-theme'); ?></p>
           </div>
           <div class="rr-muhurat__ornament" aria-hidden="true"><span>ॐ</span></div>

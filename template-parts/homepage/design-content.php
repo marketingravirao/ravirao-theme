@@ -91,7 +91,7 @@ $homepage_upcoming_events = get_posts([
 ]);
 ?>
 <div class="ravirao-homepage">
-    <header class="hero hero--full-background" id="top">
+    <header class="rr-hero rr-hero--full hero hero--full-background" id="top">
         <div aria-hidden="true" class="hero-background-layer">
             <div class="hc-scene"><img alt="" width="1672" height="941" fetchpriority="high" decoding="async"
                     src="<?php echo esc_url($homepage_design_assets . '/hero-compass-plans.jpg'); ?>" /><span
@@ -100,10 +100,10 @@ $homepage_upcoming_events = get_posts([
                     class="hc-fx hc-rim"><i></i></span><span class="hc-fx hc-glass"><i></i></span></div>
         </div>
         <div aria-hidden="true" class="hero-overlay-layer"></div>
-        <div class="wrap hero-grid">
+        <div class="wrap rr-hero__inner--fill hero-grid">
             <div class="hero-copy">
                 <div class="eyebrow">DR. RAVI RAO </div>
-                <h1 class="serif">Strategic Astro-Vaastu for Enterprises, Developers and Leaders Worldwide</h1>
+                <h1 class="rr-hero__title serif">Strategic Astro-Vaastu for Enterprises, Developers and Leaders Worldwide</h1>
                 <p class="hero-intro">For over 35 years, Dr. Ravi Rao has advised industrial groups, developers, entrepreneurs and business families across the globe on site, layout and timing — combining Vaastu Shastra and Jyotisha, India's classical sciences of space and time. The result: stability, profitability and lasting growth.</p>
                 <p class="hero-regions">Advising clients in India, the UAE, the UK, the USA, Canada, Australia, Africa
                     and South-East Asia.</p>

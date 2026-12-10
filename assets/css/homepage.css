@@ -902,12 +902,6 @@
   content: "";
 }
 
-.ravirao-homepage .rr-section-heading {
-  width: min(100%, var(--rr-content-width));
-  margin: 0 auto var(--rr-section-heading-gap);
-  text-align: center;
-}
-
 .ravirao-homepage .rr-section-tagline {
   margin-top: var(--rr-title-tagline-gap);
   margin-bottom: 0;

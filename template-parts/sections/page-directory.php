@@ -28,7 +28,7 @@ $directory_image = $directory_args['hero_image']
     : '';
 ?>
 <div class="rr-page-directory">
-  <section class="rr-page-directory__hero" aria-labelledby="rr-page-directory-title">
+  <section class="rr-hero rr-hero--full rr-page-directory__hero" aria-labelledby="rr-page-directory-title">
     <?php if ($directory_image) : ?>
       <img class="rr-page-directory__hero-image" src="<?php echo esc_url($directory_image); ?>" alt="" fetchpriority="high">
     <?php endif; ?>
@@ -36,7 +36,7 @@ $directory_image = $directory_args['hero_image']
       <?php if ($directory_args['eyebrow'] !== '') : ?>
         <p class="rr-page-directory__eyebrow rr-page-directory__eyebrow--light"><?php echo esc_html($directory_args['eyebrow']); ?></p>
       <?php endif; ?>
-      <h1 class="rr-page-directory__title" id="rr-page-directory-title"><?php echo esc_html($directory_title); ?></h1>
+      <h1 class="rr-hero__title rr-page-directory__title" id="rr-page-directory-title"><?php echo esc_html($directory_title); ?></h1>
       <?php if ($directory_description !== '') : ?>
         <p class="rr-page-directory__lead"><?php echo esc_html($directory_description); ?></p>
       <?php endif; ?>

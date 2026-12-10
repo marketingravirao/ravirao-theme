@@ -46,10 +46,10 @@ $rr_tv_img = static function ($file) {
 get_header();
 ?>
 <div class="temple-vaastu">
-<section class="temple-vaastu__hero"><div class="temple-vaastu__container temple-vaastu__split temple-vaastu__hero-inner"><div class="temple-vaastu__hero-text">
+<section class="rr-hero rr-hero--full temple-vaastu__hero" aria-labelledby="temple-vaastu-title"><div class="temple-vaastu__container temple-vaastu__split temple-vaastu__hero-inner"><div class="temple-vaastu__hero-text">
 <p class="temple-vaastu__breadcrumb">Services / Temple Vaastu</p>
 <p class="temple-vaastu__eyebrow temple-vaastu__eyebrow--light temple-vaastu__eyebrow--icon">Specialized Vaastu Consultation / Temple Architecture</p>
-<h1 class="temple-vaastu__title">Vaastu for <em>Temples and<br class="temple-vaastu__break"> Sacred Places</em></h1>
+<h1 class="rr-hero__title temple-vaastu__title" id="temple-vaastu-title">Vaastu for <em>Temples and<br class="temple-vaastu__break"> Sacred Places</em></h1>
 <p class="temple-vaastu__lead">Sacred Architecture, Vedic Wisdom &amp; Temple Consecration</p>
 <p class="temple-vaastu__text">Dr. Ravi Rao provides specialized Astro-Vaastu consultations for the planning, construction, restoration and consecration of Hindu temples.</p>
 <p class="temple-vaastu__text">Combining Vaastu Shastra and Jyotisha, he guides temple projects from the selection of sacred land to Prana Pratishtha, conducting the sacred rituals together with his team of Brahmin priests.</p>

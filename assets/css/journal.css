@@ -32,14 +32,14 @@
   max-width: 100%;
 }
 
-.rr-journal h1,
+.rr-journal h1:not(.rr-hero__title),
 .rr-journal h2,
 .rr-journal h3,
 .rr-journal p {
   margin: 0;
 }
 
-.rr-journal h1,
+.rr-journal h1:not(.rr-hero__title),
 .rr-journal h2,
 .rr-journal h3,
 .rr-journal .rrj-serif {
@@ -247,10 +247,6 @@
 .rrj-hero--compact .rrj-hero__inner {
   padding-top: 48px;
   padding-bottom: 64px;
-}
-
-.rrj-hero--compact h1 {
-  font-size: clamp(46px, 6vw, 72px);
 }
 
 .rrj-nav {
@@ -1520,10 +1516,6 @@
   .rrj-hero__copy {
     flex: none;
     gap: 20px;
-  }
-
-  .rrj-hero h1 {
-    font-size: clamp(44px, 10vw, 66px);
   }
 
   .rrj-hero__art {

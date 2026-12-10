@@ -45,9 +45,9 @@ get_header();
 <main class="ravirao-homepage rr-about-workshops-page">
   <section class="rr-workshops-section rr-section-soft" aria-labelledby="rr-workshops-title">
     <div class="rr-workshops-inner rr-container">
-      <header class="rr-workshops-heading rr-reveal rr-reveal-up">
+      <header class="rr-hero rr-workshops-heading rr-reveal rr-reveal-up">
         <p class="rr-about-dr-eyebrow">Seminars &amp; workshops</p>
-        <h1 id="rr-workshops-title">Snapshots of Dr. Rao’s Worldwide Seminars</h1>
+        <h1 class="rr-hero__title" id="rr-workshops-title">Snapshots of Dr. Rao’s Worldwide Seminars</h1>
         <p>Explore selected talks, conferences, and workshops from Dr. Rao’s academic journey.</p>
         <p class="rr-workshops-count"><?php echo esc_html(count($seminars)); ?> selected events</p>
       </header>

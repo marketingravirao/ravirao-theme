@@ -112,12 +112,12 @@ $rrj_press_query = $rrj_query_type('press', 3);
 
 ?>
 <main class="rr-journal">
-  <section class="rrj-hero" aria-labelledby="rrj-title">
-    <div class="rrj-hero__inner rr-container">
+  <section class="rr-hero rr-hero--full rrj-hero" aria-labelledby="rrj-title">
+    <div class="rr-hero__inner--fill rrj-hero__inner rr-container">
       <div class="rrj-hero__copy">
         <p class="rrj-breadcrumb"><a href="<?php echo esc_url(home_url('/')); ?>"><?php esc_html_e('Home', 'ravirao-theme'); ?></a><span aria-hidden="true">/</span><strong><?php esc_html_e('Journal', 'ravirao-theme'); ?></strong></p>
         <p class="rrj-eyebrow"><span aria-hidden="true"></span><?php esc_html_e('Articles · News · Gallery · Press', 'ravirao-theme'); ?></p>
-        <h1 id="rrj-title"><?php esc_html_e('Astro-Vaastu Research Centre’s', 'ravirao-theme'); ?> <em><?php esc_html_e('Journal', 'ravirao-theme'); ?></em></h1>
+        <h1 class="rr-hero__title" id="rrj-title"><?php esc_html_e('Astro-Vaastu Research Centre’s', 'ravirao-theme'); ?> <em><?php esc_html_e('Journal', 'ravirao-theme'); ?></em></h1>
         <div class="rrj-hero__actions">
           <?php if ($rrj_filtered) : ?>
             <a class="rrj-button" href="#results"><?php esc_html_e('View search results', 'ravirao-theme'); ?></a>

@@ -154,6 +154,14 @@ add_action('wp_enqueue_scripts', function () {
         ravirao_theme_style('ravirao-theme-about-subpages', '/assets/css/about-subpages.css', ['ravirao-theme-base', 'ravirao-theme-about-page']);
         if (ravirao_theme_is_template([
             'templates/about-dr-ravi-rao.php',
+            'templates/about-vaastu.php',
+            'templates/about-publications.php',
+            'templates/page-publications.php',
+        ])) {
+            ravirao_theme_style('ravirao-theme-about-components', '/assets/css/about-components.css', ['ravirao-theme-about-subpages']);
+        }
+        if (ravirao_theme_is_template([
+            'templates/about-dr-ravi-rao.php',
             'templates/about-publications.php',
             'templates/page-publications.php',
         ])) {
@@ -167,7 +175,7 @@ add_action('wp_enqueue_scripts', function () {
             ravirao_theme_style(
                 'ravirao-theme-about-dr-ravi-rao',
                 '/assets/css/about-dr-ravi-rao.css',
-                ['ravirao-theme-base', 'ravirao-theme-about-page', 'ravirao-theme-about-subpages', 'ravirao-theme-homepage']
+                ['ravirao-theme-about-components', 'ravirao-theme-homepage']
             );
         }
         if (ravirao_theme_is_template(['templates/about-publications.php', 'templates/page-publications.php'])) {
@@ -181,7 +189,7 @@ add_action('wp_enqueue_scripts', function () {
             ravirao_theme_style(
                 'ravirao-theme-about-vaastu',
                 '/assets/css/about-vaastu-page.css',
-                ['ravirao-theme-base', 'ravirao-theme-about-page', 'ravirao-theme-about-subpages']
+                ['ravirao-theme-about-components']
             );
             ravirao_theme_script('ravirao-theme-about-vaastu', '/assets/js/about-vaastu.js');
         }
