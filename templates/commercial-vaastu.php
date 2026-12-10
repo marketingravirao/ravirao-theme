@@ -240,14 +240,6 @@ get_header();
               'description' => 'Vaastu guidance for office complexes, corporate buildings, and business centres to support organisational stability, productivity, and harmonious professional relationships.',
           ],
           [
-              'image' => get_theme_file_uri('/assets/images/township-vaastu/hero-section-township.webp'),
-              'alt' => __('Aerial view of a planned neighbourhood with green spaces', 'ravirao-theme'),
-              'width' => 4000,
-              'height' => 2250,
-              'title' => 'Commercial Townships & Mixed-Use Developments',
-              'description' => 'Integrated Vaastu planning for large-scale developments, considering the relationship between buildings, roads, open spaces, and functional zones.',
-          ],
-          [
               'image' => $rr_commercial_image('commercial-real-estate.jpg'),
               'alt' => __('Hand resting on architectural plans for a commercial building', 'ravirao-theme'),
               'title' => 'Commercial Real Estate Projects',
@@ -258,7 +250,7 @@ get_header();
       <div class="residential-vaastu__space-grid">
         <?php foreach ($rr_commercial_properties as $property) : ?>
           <article class="residential-vaastu__space-card">
-            <img src="<?php echo esc_url($property['image']); ?>" alt="<?php echo esc_attr($property['alt']); ?>" loading="lazy" width="<?php echo esc_attr($property['width'] ?? 900); ?>" height="<?php echo esc_attr($property['height'] ?? 600); ?>">
+            <img src="<?php echo esc_url($property['image']); ?>" alt="<?php echo esc_attr($property['alt']); ?>" loading="lazy" width="900" height="600">
             <div>
               <h3 class="residential-vaastu__space-title"><?php echo esc_html($property['title']); ?></h3>
               <p class="residential-vaastu__space-description"><?php echo esc_html($property['description']); ?></p>
