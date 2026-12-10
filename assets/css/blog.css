@@ -21,15 +21,6 @@
     background: linear-gradient(120deg, rgba(54, 99, 171, 0.1), rgba(var(--rr-coral-rgb), 0.08));
 }
 
-.rr-blog-eyebrow {
-    margin: 0 0 1rem;
-    color: var(--blog-coral);
-    font-size: 0.8rem;
-    font-weight: 800;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-}
-
 .rr-blog-archive-hero h1 {
     max-width: 58rem;
     margin: 0;

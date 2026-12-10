@@ -28,7 +28,7 @@ $poster_url = $args['poster_url'] ?: 'https://i.ytimg.com/vi/' . rawurlencode($a
     <div class="wrap">
         <?php if ($args['eyebrow'] || $args['title'] || $args['description']) : ?>
             <div class="video-heading">
-                <?php if ($args['eyebrow']) : ?><div class="eyebrow"><?php echo esc_html($args['eyebrow']); ?></div><?php endif; ?>
+                <?php if ($args['eyebrow']) : ?><div class="rr-eyebrow eyebrow"><?php echo esc_html($args['eyebrow']); ?></div><?php endif; ?>
                 <?php if ($args['title']) : ?>
                     <?php if ($args['compact']) : ?>
                         <h3 class="serif" id="<?php echo esc_attr($args['heading_id']); ?>"><?php echo esc_html($args['title']); ?></h3>

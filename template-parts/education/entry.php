@@ -43,7 +43,7 @@ $external_label = $item_kind === 'past-session'
           <a href="<?php echo esc_url(get_permalink($parent_id)); ?>"><?php echo esc_html(get_the_title($parent_id)); ?></a><span>/</span>
           <span aria-current="page"><?php echo esc_html(get_the_title($post_id)); ?></span>
         </p>
-        <p class="rr-education-eyebrow <?php echo $parent_slug === 'jyotish-courses' ? 'rr-education-eyebrow--light' : ''; ?>"><?php echo esc_html($entry_label); ?></p>
+        <p class="rr-eyebrow rr-education-eyebrow <?php echo $parent_slug === 'jyotish-courses' ? 'rr-education-eyebrow--light' : ''; ?>"><?php echo esc_html($entry_label); ?></p>
         <h1 class="rr-hero__title" id="rr-education-entry-title"><?php echo esc_html(get_the_title($post_id)); ?></h1>
         <?php if ($excerpt) : ?><p class="rr-education-hero__lead"><?php echo esc_html($excerpt); ?></p><?php endif; ?>
         <div class="rr-education-actions">
@@ -59,7 +59,7 @@ $external_label = $item_kind === 'past-session'
   <section class="rr-education-section" aria-labelledby="rr-education-entry-content-title">
     <div class="rr-education-container rr-education-row">
       <div class="rr-education-row__intro">
-        <p class="rr-education-eyebrow">Details</p>
+        <p class="rr-eyebrow rr-education-eyebrow">Details</p>
         <h2 id="rr-education-entry-content-title"><?php echo esc_html($item_kind === 'past-session' ? 'Event archive' : 'About this ' . strtolower($entry_label)); ?></h2>
       </div>
       <div class="rr-education-row__content">

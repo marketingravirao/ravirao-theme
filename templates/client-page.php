@@ -164,7 +164,7 @@ get_header();
                     <span aria-hidden="true"> / </span>
                     <span class="rr-client-breadcrumb-current" aria-current="page">Clients</span>
                 </p>
-                <p class="rr-client-hero-eyebrow"><span aria-hidden="true"></span>Clients across India and overseas</p>
+                <p class="rr-eyebrow rr-eyebrow--light">Clients across India and overseas</p>
                 <h1 class="rr-hero__title serif" id="rr-client-title">Boundaries are <em>no bar</em> for Vaastu</h1>
                 <p class="rr-client-hero-description">Dr. Ravi Rao proves that Vaastu is universally applicable. Clients from around the world consult him on properties in any country and any city.</p>
                 <div class="rr-client-hero-actions">
@@ -197,7 +197,7 @@ get_header();
         <div class="rr-client-section-inner">
             <div class="rr-client-section-heading">
                 <div class="rr-client-section-heading-copy">
-                    <p class="rr-client-eyebrow">01 / Client logos</p>
+                    <p class="rr-eyebrow rr-client-eyebrow">01 / Client logos</p>
                     <h2 class="serif" id="rr-client-logos-title">Trusted by leading brands</h2>
                     <p>Organizations across industries have placed their trust in Dr. Ravi Rao’s Vaastu expertise.</p>
                 </div>
@@ -245,7 +245,7 @@ get_header();
             <div class="rr-client-sheet">
                 <div class="rr-client-sheet-head">
                     <div class="rr-client-sheet-title">
-                        <p class="rr-client-eyebrow rr-client-eyebrow-gold">02 / Across industries</p>
+                        <p class="rr-eyebrow rr-eyebrow--light rr-client-eyebrow">02 / Across industries</p>
                         <h2 class="serif" id="rr-client-industries-title">Industries thriving with Vaastu guidance</h2>
                         <p>Vaastu guidance for businesses across a wide range of industries.</p>
                     </div>
@@ -296,7 +296,7 @@ get_header();
         <div class="rr-client-section-inner">
             <div class="rr-client-section-heading">
                 <div class="rr-client-section-heading-copy">
-                    <p class="rr-client-eyebrow">03 / Sectors</p>
+                    <p class="rr-eyebrow rr-client-eyebrow">03 / Sectors</p>
                     <h2 class="serif" id="rr-client-sectors-title">Our core sectors</h2>
                     <p>Specialized consulting and implementation across multiple industries and domains.</p>
                 </div>

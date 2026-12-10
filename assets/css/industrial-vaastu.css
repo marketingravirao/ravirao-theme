@@ -46,11 +46,6 @@
   margin: 0 0 20px;
 }
 
-.industrial-vaastu h2 em {
-  color: var(--iv-coral-text);
-  font-family: var(--iv-font-serif) !important;
-}
-
 .industrial-vaastu h3 {
   margin: 0 0 8px;
 }
@@ -70,18 +65,6 @@
   grid-template-columns: 1fr 1fr;
   gap: 7%;
   align-items: center;
-}
-
-.industrial-vaastu__eyebrow {
-  color: var(--iv-coral-text);
-}
-
-.industrial-vaastu__eyebrow--light {
-  color: var(--iv-coral-light);
-}
-
-.industrial-vaastu__eyebrow--inverse {
-  color: #fff;
 }
 
 .industrial-vaastu__body-text {
@@ -148,10 +131,6 @@
 .industrial-vaastu__hero h1 {
   margin: 6px 0 24px;
   color: #fff;
-}
-
-.industrial-vaastu__hero h1 span {
-  color: var(--iv-coral-light);
 }
 
 .industrial-vaastu__lead {

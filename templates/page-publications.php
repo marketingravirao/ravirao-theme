@@ -75,7 +75,7 @@ get_header();
         <nav class="rr-pub-crumbs" aria-label="Breadcrumb">
           <a href="<?php echo esc_url(home_url('/')); ?>">Home</a> <span aria-hidden="true">/</span> <a href="<?php echo esc_url(home_url('/about-us/')); ?>">About Us</a> <span aria-hidden="true">/</span> <span aria-current="page">Publications &amp; Press</span>
         </nav>
-        <p class="eyebrow">About Us</p>
+        <p class="rr-eyebrow rr-eyebrow--light eyebrow">About Us</p>
         <h1 id="rr-pub-title" class="rr-hero__title serif rr-hero-worded">Publications &amp; Press</h1>
         <p class="ab-sub">Three books on Vaastu Shastra, mundane and sports astrology, and features in the press since 2003.</p>
         <p class="ab-lead">Dr. Ravi Rao writes both for practitioners and for readers new to the subject. His two books on astrology set out an inclusive methodology for reading the events of nations and the outcome of sports. His book on Vaastu Shastra brings the classical principles of space into everyday homes and workplaces.</p>
@@ -98,7 +98,7 @@ get_header();
     <div class="ab-wrap">
       <div class="ab-grid rr-pub-book">
         <div class="ab-tx rr-pub-book__tx rr-reveal rr-reveal-up">
-          <p class="eyebrow">01 / Mundane Astrology</p>
+          <p class="rr-eyebrow eyebrow">01 / Mundane Astrology</p>
           <h2 class="serif" id="rr-pub-np-title">A Nation's Prophecy</h2>
           <p class="rr-pub-sub">Inclusive Methodology of Mundane Astrology</p>
           <p class="rr-pub-lead">A comprehensive guide to predicting the events of nations, and a reference work for students and practitioners of mundane astrology.</p>
@@ -130,7 +130,7 @@ get_header();
     <div class="ab-wrap">
       <div class="ab-grid rr-pub-book">
         <div class="ab-tx rr-pub-book__tx rr-reveal rr-reveal-up">
-          <p class="eyebrow">02 / Sports Astrology</p>
+          <p class="rr-eyebrow eyebrow">02 / Sports Astrology</p>
           <h2 class="serif" id="rr-pub-sa-title">Sports Astrology</h2>
           <p class="rr-pub-sub">The Inclusive Methodology of Game Analysis</p>
           <p class="rr-pub-lead">How to apply the principles of Jyotish to sports events, from the starting time of a match to the strength of each team.</p>
@@ -157,7 +157,7 @@ get_header();
     <div class="ab-wrap">
       <div class="ab-grid rr-pub-book">
         <div class="ab-tx rr-pub-book__tx rr-reveal rr-reveal-up">
-          <p class="eyebrow">03 / Vaastu Shastra</p>
+          <p class="rr-eyebrow eyebrow">03 / Vaastu Shastra</p>
           <h2 class="serif" id="rr-pub-ve-title">Vaastu Shastra for Everyone</h2>
           <p class="rr-pub-lead">The principles of Vaastu Shastra, written for every reader rather than for specialists.</p>
           <p>The book introduces the foundations of Vaastu Shastra and shows how to apply them in the homes and workplaces people actually live and work in. Instead of an ideal plan, it helps readers work with their own circumstances and bring Vaastu into the spaces they already have.</p>
@@ -185,7 +185,7 @@ get_header();
 
   <section class="ab-sec nv rr-pub-press" id="press" aria-labelledby="rr-pub-press-title">
     <div class="ab-wrap">
-      <p class="eyebrow">04 / Press</p>
+      <p class="rr-eyebrow eyebrow">04 / Press</p>
       <h2 class="serif" id="rr-pub-press-title">In the Press</h2>
       <p class="rr-pub-lead">Features and interviews in India's business and national press since 2003.</p>
 

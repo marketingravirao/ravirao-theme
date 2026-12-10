@@ -245,7 +245,7 @@ $rrtc_url = function ($month_start, $category_id = 0) use ($rrtc_page_url, $rrtc
       </div>
     </div>
     <div class="tc-side">
-      <div class="eyebrow"><?php esc_html_e('Schedule', 'ravirao-theme'); ?></div>
+      <div class="rr-eyebrow eyebrow"><?php esc_html_e('Schedule', 'ravirao-theme'); ?></div>
       <h3 class="tc-sub serif"><?php echo esc_html(sprintf(__('Events in %s', 'ravirao-theme'), wp_date('F Y', $rrtc_month_start->getTimestamp()))); ?></h3>
       <?php if ($rrtc_calendar_events) : ?>
         <ul class="tc-list">

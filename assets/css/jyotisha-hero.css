@@ -9,9 +9,7 @@
 .jyotisha-hero__copy{max-width:min(46%,640px)}
 .jyotisha-hero__crumbs{margin:0 0 clamp(18px,2vw,30px);font:500 clamp(14px,1.05vw,16px)/1.4 "Satoshi",sans-serif;color:#fff}
 .jyotisha-hero__crumbs a{color:inherit;text-decoration:none}.jyotisha-hero__crumbs a:hover{text-decoration:underline}
-.jyotisha-hero__eyebrow{margin:0;font-weight:600;font-size:clamp(11px,.95vw,14px);letter-spacing:.2em;text-transform:uppercase;color:var(--jh-gold)}
 .jyotisha-hero__title{margin:clamp(10px,1.2vw,18px) 0 0;color:var(--jh-cream)}
-.jyotisha-hero__title em{background:linear-gradient(180deg,#f6dcae 10%,#d29a5c 90%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
 .jyotisha-hero__sub{margin:clamp(12px,1.4vw,20px) 0 0;font-style:italic;font-weight:400;font-size:clamp(21px,2.3vw,31px);line-height:1.2;color:#fff}
 .jyotisha-hero__lead{margin:clamp(14px,1.5vw,22px) 0 0;max-width:34em;font-size:clamp(16px,1.45vw,20px);line-height:1.5;color:rgba(246,239,224,.93)}
 .jyotisha-hero__tags{display:flex;flex-wrap:wrap;gap:12px;margin:clamp(20px,2vw,28px) 0 0;padding:0;list-style:none}
@@ -101,10 +99,6 @@
 
   .jyotisha-hero .jyotisha-hero__crumbs {
     font-size: clamp(14px, 1.05vw, 22px);
-  }
-
-  .jyotisha-hero .jyotisha-hero__eyebrow {
-    font-size: clamp(11px, .95vw, 20px);
   }
 
   .jyotisha-hero .jyotisha-hero__sub {

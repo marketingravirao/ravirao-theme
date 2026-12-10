@@ -34,7 +34,7 @@ $directory_image = $directory_args['hero_image']
     <?php endif; ?>
     <div class="rr-page-directory__container rr-page-directory__hero-content">
       <?php if ($directory_args['eyebrow'] !== '') : ?>
-        <p class="rr-page-directory__eyebrow rr-page-directory__eyebrow--light"><?php echo esc_html($directory_args['eyebrow']); ?></p>
+        <p class="rr-eyebrow rr-eyebrow--light rr-page-directory__eyebrow"><?php echo esc_html($directory_args['eyebrow']); ?></p>
       <?php endif; ?>
       <h1 class="rr-hero__title rr-page-directory__title" id="rr-page-directory-title"><?php echo esc_html($directory_title); ?></h1>
       <?php if ($directory_description !== '') : ?>
@@ -47,7 +47,7 @@ $directory_image = $directory_args['hero_image']
     <div class="rr-page-directory__container">
       <div class="rr-page-directory__heading">
         <?php if ($directory_args['section_eyebrow'] !== '') : ?>
-          <p class="rr-page-directory__eyebrow"><?php echo esc_html($directory_args['section_eyebrow']); ?></p>
+          <p class="rr-eyebrow rr-page-directory__eyebrow"><?php echo esc_html($directory_args['section_eyebrow']); ?></p>
         <?php endif; ?>
         <h2 class="rr-page-directory__section-title" id="rr-page-directory-subpages-title">
           <?php echo esc_html($directory_args['section_title']); ?>

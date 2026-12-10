@@ -60,20 +60,6 @@
   z-index: 1;
 }
 
-.rr-page-directory__eyebrow {
-  margin: 0 0 14px;
-  color: var(--directory-coral);
-  font-size: 12px;
-  font-weight: 800;
-  line-height: 1.4;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-}
-
-.rr-page-directory__eyebrow--light {
-  color: var(--rr-coral-light);
-}
-
 .rr-page-directory__title,
 .rr-page-directory__section-title {
   margin: 0;
@@ -105,10 +91,6 @@
   max-width: 760px;
   margin: 0 auto 42px;
   text-align: center;
-}
-
-.rr-page-directory__heading .rr-page-directory__eyebrow {
-  margin-bottom: 12px;
 }
 
 .rr-page-directory__section-title {

@@ -60,14 +60,6 @@ body.front-page {
   transform: translateY(-2px);
 }
 
-.eyebrow {
-  text-transform: uppercase;
-  letter-spacing: 0.19em;
-  font-weight: 800;
-  color: var(--rr-coral);
-  margin: 0 0 16px;
-}
-
 .serif {
   font-family: "Instrument Serif", serif;
   letter-spacing: -0.045em;
@@ -226,9 +218,8 @@ body .ravirao-homepage h3.serif {
   color: var(--rr-navy);
 }
 
-#services .section-heading .eyebrow,
 #services .section-heading h2,
-#services .section-heading p {
+#services .section-heading p:not(.rr-eyebrow) {
   color: var(--rr-navy);
 }
 
@@ -589,10 +580,6 @@ body .ravirao-homepage h3.serif {
   text-align: center;
 }
 
-.home-film__heading .eyebrow {
-  color: var(--rr-coral-light);
-}
-
 .home-film__heading h2 {
   margin: 0;
   color: var(--rr-white);
@@ -827,11 +814,6 @@ body .ravirao-homepage h3.serif {
   letter-spacing: -0.035em;
   --font-body: "Instrument Serif", serif;
   --font-serif: "Instrument Serif", serif;
-}
-
-:where(.ravirao-homepage) .about h2 em {
-  font-style: italic;
-  font-weight: 400;
 }
 
 :where(.ravirao-homepage) .about .text-link {
@@ -2507,10 +2489,6 @@ html {
   pointer-events: none;
 }
 
-.testi .eyebrow {
-  color: var(--rr-coral-pale);
-}
-
 .testi h2 {
   color: var(--rr-white);
   max-width: 760px;
@@ -2637,11 +2615,6 @@ html {
 
 .research__heading-copy {
   flex: 1 1 460px;
-}
-
-.research__heading-copy .eyebrow {
-  margin-bottom: 14px;
-  letter-spacing: 0.16em;
 }
 
 .research__heading-copy h2 {
@@ -3298,10 +3271,6 @@ html {
       var(--rr-navy) 68%);
 }
 
-.video-feature .eyebrow {
-  color: var(--rr-coral-light);
-}
-
 .video-feature h2 {
   color: var(--rr-white);
 }
@@ -3339,10 +3308,6 @@ html {
 #media {
   background: var(--rr-navy);
   color: var(--rr-white);
-}
-
-#media .eyebrow {
-  color: var(--rr-coral-light);
 }
 
 #media .section-heading h2 {
@@ -3521,12 +3486,6 @@ html {
   max-width: 900px;
   padding: 72px 0;
   font-family: "Satoshi", sans-serif;
-}
-
-.hero .eyebrow {
-  color: var(--rr-coral-pale);
-  margin-bottom: 22px;
-  letter-spacing: 0.14em;
 }
 
 .hero.hero--full-background h1 {
@@ -3961,11 +3920,6 @@ html {
   margin: 0 auto 34px;
 }
 
-#media .cio-section-heading .eyebrow {
-  margin-bottom: 14px;
-  color: var(--rr-coral-light);
-}
-
 #media .cio-section-heading h2 {
   margin: 0;
   color: var(--rr-white);
@@ -4006,14 +3960,6 @@ html {
   align-self: center;
   min-width: 0;
   padding: clamp(24px, 5vw, 65px);
-}
-
-#media .cio-card__eyebrow {
-  color: var(--rr-coral-light);
-  font-weight: 800;
-  letter-spacing: 0.16em;
-  line-height: 1.4;
-  text-transform: uppercase;
 }
 
 #media .cio-card__issue {

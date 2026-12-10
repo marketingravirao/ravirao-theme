@@ -70,21 +70,6 @@
 .temple-vaastu h3 {
   margin: 0 0 8px;
 }
-.temple-vaastu .temple-vaastu__eyebrow {
-  color: #c8281e;
-}
-.temple-vaastu .temple-vaastu__eyebrow.temple-vaastu__eyebrow--light {
-  color: #ffd479;
-}
-.temple-vaastu .temple-vaastu__eyebrow.temple-vaastu__eyebrow--icon:before {
-  content: "";
-  display: inline-block;
-  width: 10px;
-  height: 16px;
-  margin-right: 10px;
-  vertical-align: -3px;
-  background: var(--i-trishula-icon-sm) center/contain no-repeat;
-}
 .temple-vaastu .temple-vaastu__button {
   display: inline-flex;
   align-items: center;
@@ -159,9 +144,6 @@
 .temple-vaastu .temple-vaastu__hero h1 {
   color: #fffaf0;
   margin: 6px 0 24px;
-}
-.temple-vaastu .temple-vaastu__hero h1 em {
-  color: #ffd479;
 }
 .temple-vaastu .temple-vaastu__lead {
   font:
@@ -1510,7 +1492,6 @@
   .temple-vaastu__header
   .temple-vaastu__eyebrow {
   max-width: none;
-  margin: 0 0 16px;
 }
 
 .temple-vaastu .temple-vaastu__section--perspective {
@@ -1614,12 +1595,6 @@
   .temple-vaastu__header
   .temple-vaastu__ornament {
   margin: 14px 0 18px;
-}
-.temple-vaastu
-  .temple-vaastu__section--video
-  .temple-vaastu__header
-  .temple-vaastu__eyebrow {
-  color: #ffd479;
 }
 .temple-vaastu
   .temple-vaastu__section--video

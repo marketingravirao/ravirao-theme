@@ -11,7 +11,7 @@ if (!$rr_privacy_policy_url) {
 <section class="business-enquiry-section<?php echo $rr_is_temple_vaastu_page ? '' : ' business-enquiry-section--standard'; ?>" id="business-enquiry" aria-labelledby="business-enquiry-heading">
     <?php if ($rr_is_temple_vaastu_page) : ?>
       <div class="business-enquiry-section__heading rr-container">
-        <p class="business-enquiry-section__eyebrow">11 / Start a conversation</p>
+        <p class="rr-eyebrow rr-eyebrow--light business-enquiry-section__eyebrow">11 / Start a conversation</p>
         <h2 class="rr-section-title" id="business-enquiry-heading">Let’s Discuss Your Temple Project</h2>
         <div class="business-enquiry-section__ornament" aria-hidden="true">
           <svg viewBox="0 0 260 30" role="presentation">
@@ -31,7 +31,7 @@ if (!$rr_privacy_policy_url) {
       </div>
     <?php else : ?>
       <div class="business-enquiry-section__heading business-enquiry-section__heading--standard rr-container">
-        <p class="business-enquiry-section__eyebrow">Consultation</p>
+        <p class="rr-eyebrow rr-eyebrow--light business-enquiry-section__eyebrow">Consultation</p>
         <h2 class="rr-section-title" id="business-enquiry-heading">Let’s discuss your next project</h2>
       </div>
     <?php endif; ?>
@@ -165,7 +165,7 @@ if (!$rr_privacy_policy_url) {
         </a>
         <p class="rr-site-footer__description">Specialized Astro-Vaastu guidance for businesses, industries, institutions and individuals.</p>
         <div class="rr-site-footer__follow">
-          <span class="rr-site-footer__eyebrow">Follow</span>
+          <span class="rr-eyebrow rr-eyebrow--light rr-site-footer__eyebrow">Follow</span>
           <ul class="rr-site-footer__social">
             <li>
               <a href="https://www.facebook.com/DrRaviRaoOfficial/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">

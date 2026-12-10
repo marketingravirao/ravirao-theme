@@ -6,7 +6,7 @@ get_header();
   <section class="rr-hero rr-hero--full rr-academic-hero rr-section-soft" aria-labelledby="rr-academic-title">
     <div class="rr-academic-hero-inner rr-container">
       <div class="rr-academic-hero-copy rr-reveal rr-reveal-up">
-        <p class="rr-about-dr-eyebrow">Learning with Dr. Ravi Rao</p>
+        <p class="rr-eyebrow rr-about-dr-eyebrow">Learning with Dr. Ravi Rao</p>
         <h1 class="rr-hero__title" id="rr-academic-title">Astrology Courses, Online Training &amp; Workshops</h1>
         <p>Unlock the timeless science of astrology with Dr. Ravi Rao. Learn predictive methods, cosmic insights, and practical techniques through programs for beginners and advanced seekers.</p>
       </div>
@@ -20,7 +20,7 @@ get_header();
   <section class="rr-academic-programs" aria-labelledby="rr-academic-programs-title">
     <div class="rr-academic-programs-inner rr-container">
       <header class="rr-academic-programs-heading rr-reveal rr-reveal-up">
-        <p class="rr-about-dr-eyebrow">Two ways to learn</p>
+        <p class="rr-eyebrow rr-about-dr-eyebrow">Two ways to learn</p>
         <h2 id="rr-academic-programs-title">Build your knowledge at your pace</h2>
       </header>
       <div class="rr-academic-program-grid">

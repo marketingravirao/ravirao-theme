@@ -70,10 +70,6 @@
     color: #fff;
 }
 
-.rr-about-dr-page .ab-sec.nv .eyebrow {
-    color: #ffd0c8;
-}
-
 .rr-about-dr-page .ab-sec h2 {
     max-width: 860px;
     margin: 0 0 2.875rem;
@@ -162,20 +158,11 @@
     margin-bottom: 2.75rem;
 }
 
-.rr-about-dr-page .ab-gal .eyebrow {
-    color: #ffd0c8;
-}
-
 .rr-about-dr-page .ab-gal-head h2 {
     margin: 0;
     color: #fff;
     font-size: clamp(2.125rem, 4vw, 3.5rem);
     line-height: 1.08;
-}
-
-.rr-about-dr-page .ab-gal-head h2 em {
-    color: #f4e6c8;
-    font-style: italic;
 }
 
 .rr-about-dr-page .ab-gal-head p:not(.eyebrow) {
@@ -311,21 +298,11 @@
     position: relative;
 }
 
-.rr-about-dr-page .ab-quote .eyebrow {
-    margin-bottom: 1.375rem;
-}
-
 .rr-about-dr-page .ab-quote h2 {
     margin: 0;
     color: var(--ab-navy);
     font-size: clamp(2.25rem, 5vw, 4.5rem);
     line-height: 1.08;
-}
-
-.rr-about-dr-page .ab-quote h2 em {
-    display: block;
-    color: #c8412f;
-    font-style: italic;
 }
 
 @media (max-width: 1000px) {

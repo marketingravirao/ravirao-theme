@@ -43,7 +43,7 @@ get_header();
           <span aria-hidden="true">/</span>
           <span aria-current="page">Townships &amp; Public Places</span>
         </nav>
-        <p class="residential-vaastu__eyebrow residential-vaastu__eyebrow--light">Specialized Vaastu Consultation / Townships &amp; Public Places</p>
+        <p class="rr-eyebrow rr-eyebrow--light residential-vaastu__eyebrow">Specialized Vaastu Consultation / Townships &amp; Public Places</p>
         <h1 class="rr-hero__title residential-vaastu__hero-title" id="township-public-vaastu-title">Vaastu for Townships <em>&amp; Public Places</em></h1>
         <p class="residential-vaastu__lead">Traditional Vaastu wisdom for large-scale developments and shared environments.</p>
         <p class="residential-vaastu__text residential-vaastu__text--hero">Dr. Ravi Rao provides specialized Vaastu guidance for townships, integrated developments and public spaces, bringing the ancient principles of Vaastu Shastra into contemporary master planning, architecture and spatial organization.</p>
@@ -129,8 +129,8 @@ get_header();
   <section class="residential-vaastu__section residential-vaastu__perspective" aria-labelledby="residential-vaastu-perspective-title">
     <div class="residential-vaastu__container residential-vaastu__perspective-layout">
       <div class="residential-vaastu__perspective-copy">
-        <p class="residential-vaastu__eyebrow">01 / The perspective</p>
-        <h2 class="residential-vaastu__title" id="residential-vaastu-perspective-title">Beyond individual buildings. <em>An integrated spatial system.</em></h2>
+        <p class="rr-eyebrow residential-vaastu__eyebrow">01 / The perspective</p>
+        <h2 class="rr-heading-accent rr-heading-accent--light residential-vaastu__title" id="residential-vaastu-perspective-title">Beyond individual buildings. <em>An integrated spatial system.</em></h2>
         <p class="residential-vaastu__text">In Vaastu for Townships and Public Places, the focus of consultation extends beyond individual buildings to the entire development as an integrated spatial system — its land, architecture, infrastructure, public spaces and the relationships between them.</p>
         <p class="residential-vaastu__text">Every township or public development brings together residential and commercial buildings, road networks, open spaces, water bodies, natural landscapes and community facilities. Drawing upon over 35 years of professional experience, Dr. Ravi Rao integrates the ancient wisdom of Vaastu Shastra with contemporary master planning, architecture and urban development.</p>
       </div>
@@ -145,7 +145,7 @@ get_header();
     <div class="residential-vaastu__container">
       <div class="residential-vaastu__section-heading residential-vaastu__section-heading--dark">
         <div>
-          <p class="residential-vaastu__eyebrow residential-vaastu__eyebrow--light">02 / Video</p>
+          <p class="rr-eyebrow rr-eyebrow--light residential-vaastu__eyebrow">02 / Video</p>
           <h2 class="residential-vaastu__title" id="residential-vaastu-video-title">Vaastu for Large-Scale Developments</h2>
         </div>
         <p><?php echo esc_html($rr_rv_video_description ?: 'Explore Dr. Ravi Rao’s perspectives on Vaastu Shastra and its application to contemporary architecture and spatial planning.'); ?></p>
@@ -172,7 +172,7 @@ get_header();
     <div class="residential-vaastu__container">
       <div class="residential-vaastu__section-heading">
         <div>
-          <p class="residential-vaastu__eyebrow">03 / Scope of consultation</p>
+          <p class="rr-eyebrow residential-vaastu__eyebrow">03 / Scope of consultation</p>
           <h2 class="residential-vaastu__title" id="residential-vaastu-scope-title">Every element has its place within the larger whole.</h2>
         </div>
         <p>The consultation considers the development as an integrated spatial system, addressing the relationship between its natural setting, built environment, infrastructure and functional requirements.</p>
@@ -210,7 +210,7 @@ get_header();
     <div class="residential-vaastu__container">
       <div class="residential-vaastu__section-heading">
         <div>
-          <p class="residential-vaastu__eyebrow">04 / Spaces</p>
+          <p class="rr-eyebrow residential-vaastu__eyebrow">04 / Spaces</p>
           <h2 class="residential-vaastu__title" id="residential-vaastu-spaces-title">Developments &amp; Public Spaces We Serve</h2>
         </div>
         <p>Specialized Vaastu guidance for diverse environments that bring people, architecture and infrastructure together.</p>
@@ -235,7 +235,7 @@ get_header();
   <section class="residential-vaastu__planning" aria-labelledby="residential-vaastu-planning-title">
     <div class="residential-vaastu__container residential-vaastu__planning-layout">
       <div>
-        <p class="residential-vaastu__eyebrow residential-vaastu__eyebrow--inverse">An important consideration</p>
+        <p class="rr-eyebrow rr-eyebrow--inverse residential-vaastu__eyebrow">An important consideration</p>
         <h2 class="residential-vaastu__title" id="residential-vaastu-planning-title">The scale of a project makes early planning essential.</h2>
       </div>
       <p>In large-scale developments, decisions concerning land use, orientation, road networks, building placement and infrastructure can influence the entire project.<br><br><strong>Integrating Vaastu considerations at the master planning stage</strong> allows recommendations to be evaluated alongside architectural, engineering and infrastructure requirements before major development decisions are finalized. Early consultation provides greater flexibility and can help minimize the need for complex and costly alterations at later stages.</p>
@@ -245,7 +245,7 @@ get_header();
   <section class="residential-vaastu__section residential-vaastu__section--cream residential-vaastu__approach" aria-labelledby="residential-vaastu-approach-title">
     <div class="residential-vaastu__container residential-vaastu__approach-layout">
       <div>
-        <p class="residential-vaastu__eyebrow">05 / The expert behind the consultation</p>
+        <p class="rr-eyebrow residential-vaastu__eyebrow">05 / The expert behind the consultation</p>
         <h2 class="residential-vaastu__title" id="residential-vaastu-approach-title">Dr. Ravi Rao’s Approach</h2>
         <p class="residential-vaastu__text">Dr. Ravi Rao approaches each development as a distinct spatial environment, considering the characteristics of the land, the intended purpose of the project and the relationship between its individual components.</p>
         <p class="residential-vaastu__text">His approach brings the traditional principles of Vaastu Shastra into dialogue with contemporary planning and architectural requirements, developing recommendations tailored to the specific scale, function and context of each project.</p>
@@ -268,7 +268,7 @@ get_header();
 
   <section class="residential-vaastu__section residential-vaastu__faq-section" aria-labelledby="residential-vaastu-faq-title">
     <div class="residential-vaastu__container residential-vaastu__faq">
-      <p class="residential-vaastu__eyebrow">06 / Questions</p>
+      <p class="rr-eyebrow residential-vaastu__eyebrow">06 / Questions</p>
       <h2 class="residential-vaastu__title" id="residential-vaastu-faq-title">Before you get in touch</h2>
       <details class="residential-vaastu__faq-item">
         <summary class="residential-vaastu__faq-question">When is the best stage to involve Vaastu in a township development?</summary>

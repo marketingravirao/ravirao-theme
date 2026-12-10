@@ -366,14 +366,6 @@
     max-width: 50rem;
 }
 
-.rr-about-dr-eyebrow {
-    margin: 0 0 1rem;
-    color: var(--rr-coral);
-    font-size: 0.875rem;
-    font-weight: 800;
-    text-transform: uppercase;
-}
-
 .rr-about-dr-hero h1 {
     margin: 0;
     color: var(--rr-blue);
@@ -432,11 +424,6 @@
     font-weight: 800;
     line-height: 1.15;
     text-wrap: balance;
-}
-
-.rr-about-dr-biography .rr-about-dr-eyebrow {
-    margin: 0 0 0.75rem;
-    color: var(--rr-coral);
 }
 
 .rr-about-dr-biography-copy {

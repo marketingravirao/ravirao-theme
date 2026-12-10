@@ -40,11 +40,11 @@ $rrj_gallery = new WP_Query([
 get_header();
 ?>
 <main class="rr-journal rrj-gallery-archive">
-  <section class="rr-hero rr-hero--compact rrj-hero rrj-hero--compact" aria-labelledby="rrj-gallery-title">
+  <section class="rr-hero rr-hero--compact rr-hero--light rrj-hero rrj-hero--compact" aria-labelledby="rrj-gallery-title">
     <div class="rr-container rrj-hero__inner">
       <div class="rrj-hero__copy">
         <p class="rrj-breadcrumb"><a href="<?php echo esc_url(home_url('/')); ?>"><?php esc_html_e('Home', 'ravirao-theme'); ?></a><span aria-hidden="true">/</span><a href="<?php echo esc_url(get_post_type_archive_link('journal')); ?>"><?php esc_html_e('Journal', 'ravirao-theme'); ?></a><span aria-hidden="true">/</span><strong><?php esc_html_e('Gallery', 'ravirao-theme'); ?></strong></p>
-        <p class="rrj-eyebrow"><?php esc_html_e('Photo albums · Videos', 'ravirao-theme'); ?></p>
+        <p class="rr-eyebrow rrj-eyebrow"><?php esc_html_e('Photo albums · Videos', 'ravirao-theme'); ?></p>
         <h1 class="rr-hero__title" id="rrj-gallery-title"><?php esc_html_e('The journey in', 'ravirao-theme'); ?> <em><?php esc_html_e('pictures and film', 'ravirao-theme'); ?></em></h1>
       </div>
     </div>
@@ -65,7 +65,7 @@ get_header();
   <div id="rrj-live-results">
   <section class="rrj-section rrj-results" id="results" data-result-count="<?php echo esc_attr($rrj_gallery->found_posts); ?>">
     <div class="rr-container">
-      <div class="rrj-section-heading"><div><p class="rrj-eyebrow"><?php esc_html_e('Gallery', 'ravirao-theme'); ?></p><h2><?php esc_html_e('Albums and videos', 'ravirao-theme'); ?></h2></div><p><?php echo esc_html(sprintf(_n('%s item', '%s items', (int) $rrj_gallery->found_posts, 'ravirao-theme'), number_format_i18n($rrj_gallery->found_posts))); ?></p></div>
+      <div class="rrj-section-heading"><div><p class="rr-eyebrow rrj-eyebrow"><?php esc_html_e('Gallery', 'ravirao-theme'); ?></p><h2><?php esc_html_e('Albums and videos', 'ravirao-theme'); ?></h2></div><p><?php echo esc_html(sprintf(_n('%s item', '%s items', (int) $rrj_gallery->found_posts, 'ravirao-theme'), number_format_i18n($rrj_gallery->found_posts))); ?></p></div>
       <?php if ($rrj_gallery->have_posts()) : ?>
         <div class="rrj-results__grid">
           <?php while ($rrj_gallery->have_posts()) : $rrj_gallery->the_post(); get_template_part('template-parts/journal/card', null, ['variant' => 'result']); endwhile; ?>

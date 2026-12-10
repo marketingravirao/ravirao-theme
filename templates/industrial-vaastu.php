@@ -51,9 +51,9 @@ get_header();
           <a href="<?php echo esc_url(home_url('/services/')); ?>">Services</a> <span
             aria-hidden="true">/</span> <span aria-current="page">Industrial Vaastu</span>
         </nav>
-        <p class="industrial-vaastu__eyebrow industrial-vaastu__eyebrow--light">Specialized Vaastu Consultation /
+        <p class="rr-eyebrow rr-eyebrow--light industrial-vaastu__eyebrow">Specialized Vaastu Consultation /
           Industry</p>
-        <h1 class="rr-hero__title" id="rr-iv-title">Industrial Vaastu <span>Consultation</span></h1>
+        <h1 class="rr-hero__title" id="rr-iv-title">Industrial Vaastu <em>Consultation</em></h1>
         <p class="industrial-vaastu__lead">Traditional Vaastu wisdom for modern industrial environments.</p>
         <p class="industrial-vaastu__body-text">Specialized guidance for factories, manufacturing plants, warehouses and
           industrial developments — from site selection to existing-facility assessment.</p>
@@ -161,8 +161,8 @@ get_header();
           alt="Dr. Ravi Rao at an industrial facility" loading="lazy" width="1086" height="1448">
         <figcaption>Site / Structure / Function</figcaption>
       </figure>
-      <p class="industrial-vaastu__eyebrow">Industrial Vaastu / The Perspective</p>
-      <h2 id="rr-iv-perspective">A factory is more than a building. <em>It is an interconnected system</em></h2>
+      <p class="rr-eyebrow industrial-vaastu__eyebrow">Industrial Vaastu / The Perspective</p>
+      <h2 class="rr-heading-accent rr-heading-accent--light" id="rr-iv-perspective">A factory is more than a building. <em>It is an interconnected system</em></h2>
       <div class="industrial-vaastu__perspective-intro">
         <p class="industrial-vaastu__body-text industrial-vaastu__perspective-copy">Every industrial property brings
           together land, structures, machinery, materials, people and processes. In the Vaastu tradition, their
@@ -200,7 +200,7 @@ get_header();
       <div class="industrial-vaastu__container">
         <div class="industrial-vaastu__section-heading">
           <div>
-            <p class="industrial-vaastu__eyebrow industrial-vaastu__eyebrow--light">Video</p>
+            <p class="rr-eyebrow rr-eyebrow--light industrial-vaastu__eyebrow">Video</p>
             <h2 id="rr-iv-video-title">Industrial Vaastu on video</h2>
           </div>
           <?php if ($rr_iv_video_text): ?>
@@ -227,7 +227,7 @@ get_header();
     <div class="industrial-vaastu__container">
       <div class="industrial-vaastu__section-heading">
         <div>
-          <p class="industrial-vaastu__eyebrow">Scope of consultation</p>
+          <p class="rr-eyebrow industrial-vaastu__eyebrow">Scope of consultation</p>
           <h2 id="rr-iv-scope">Every part of the facility<br>has its place</h2>
         </div>
         <p class="industrial-vaastu__body-text">The consultation considers the property as a whole, while addressing the
@@ -291,7 +291,7 @@ get_header();
     <div class="industrial-vaastu__container">
       <div class="industrial-vaastu__section-heading">
         <div>
-          <p class="industrial-vaastu__eyebrow">Industries</p>
+          <p class="rr-eyebrow industrial-vaastu__eyebrow">Industries</p>
           <h2 id="rr-iv-sectors">Where Industrial Vaastu Applies</h2>
         </div>
         <p class="industrial-vaastu__body-text">Specialized spatial guidance for diverse industrial environments, from
@@ -328,7 +328,7 @@ get_header();
   <section class="industrial-vaastu__planning-banner" aria-labelledby="rr-iv-plan">
     <div class="industrial-vaastu__container">
       <div>
-        <p class="industrial-vaastu__eyebrow industrial-vaastu__eyebrow--inverse">An important consideration</p>
+        <p class="rr-eyebrow rr-eyebrow--inverse industrial-vaastu__eyebrow">An important consideration</p>
         <h2 id="rr-iv-plan">Plan early. Avoid costly changes later</h2>
       </div>
       <p>Industrial layouts involve substantial long-term investment. <strong>Considering Vaastu at the planning
@@ -340,7 +340,7 @@ get_header();
   <section class="industrial-vaastu__section industrial-vaastu__section--cream" aria-labelledby="rr-iv-approach">
     <div class="industrial-vaastu__container industrial-vaastu__layout industrial-vaastu__layout--two-column">
       <div class="rr-reveal rr-reveal-left">
-        <p class="industrial-vaastu__eyebrow">The expert behind the consultation</p>
+        <p class="rr-eyebrow industrial-vaastu__eyebrow">The expert behind the consultation</p>
         <h2 id="rr-iv-approach">Dr. Ravi Rao’s Approach</h2>
         <p class="industrial-vaastu__body-text">Dr. Ravi Rao brings traditional Vaastu principles into dialogue with the
           practical requirements of industrial projects. Each consultation considers the site, the operational purpose
@@ -384,7 +384,7 @@ get_header();
 
   <section class="industrial-vaastu__section" aria-labelledby="industrial-vaastu__faq">
     <div class="industrial-vaastu__container industrial-vaastu__faq">
-      <p class="industrial-vaastu__eyebrow">Questions</p>
+      <p class="rr-eyebrow industrial-vaastu__eyebrow">Questions</p>
       <h2 id="industrial-vaastu__faq">Before you get in touch</h2>
       <details>
         <summary>Can Vaastu be applied to an existing factory?</summary>

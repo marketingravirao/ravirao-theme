@@ -26,7 +26,7 @@ get_header();
         <div class="ab-hero-ornament" aria-hidden="true"></div>
         <div class="ab-wrap rr-hero__inner--fill ab-hero-grid">
             <div class="ab-hero-copy">
-                <p class="eyebrow">About Dr. Ravi Rao</p>
+                <p class="rr-eyebrow rr-eyebrow--light eyebrow">About Dr. Ravi Rao</p>
                 <h1 id="rr-about-dr-title" class="rr-hero__title serif rr-hero-worded">Dr. Ravi Rao — A Legacy of Wisdom, Vision &amp; Astro-Vaastu Excellence</h1>
                 <p class="ab-sub">Over 30 Years of Expertise in Corporate and Industrial Astro-Vaastu, Vedic Astrology, and Strategic Business Consulting</p>
                 <p class="ab-lead">Dr. Ravi Rao is a distinguished Indian Astro-Vaastu expert, Vedic astrologer, author, and founder of Astro-Vaastu Research Centre. For more than three decades, he has advised corporate leaders, industrialists, entrepreneurs, and private clients, bringing the traditional wisdom of Vaastu Shastra and Jyotisha into the context of contemporary life and business.</p>
@@ -50,7 +50,7 @@ get_header();
 
     <section class="ab-sec be" id="experience" aria-labelledby="rr-about-dr-experience-title">
         <div class="ab-wrap">
-            <p class="eyebrow">01 / Experience</p>
+            <p class="rr-eyebrow eyebrow">01 / Experience</p>
             <h2 class="serif" id="rr-about-dr-experience-title">Over Three Decades of Experience and Trust</h2>
             <div class="ab-grid">
                 <div class="ab-tx rr-reveal rr-reveal-up">
@@ -69,7 +69,7 @@ get_header();
 
     <section class="ab-sec nv rev" id="approach" aria-labelledby="rr-about-dr-approach-title">
         <div class="ab-wrap">
-            <p class="eyebrow">02 / Approach</p>
+            <p class="rr-eyebrow eyebrow">02 / Approach</p>
             <h2 class="serif" id="rr-about-dr-approach-title">A Strategic Approach to Astro-Vaastu for Business and Industry</h2>
             <div class="ab-grid">
                 <div class="ab-tx rr-reveal rr-reveal-up">
@@ -90,7 +90,7 @@ get_header();
 
     <section class="ab-sec be" id="centre" aria-labelledby="rr-about-dr-centre-title">
         <div class="ab-wrap">
-            <p class="eyebrow">03 / Research Centre</p>
+            <p class="rr-eyebrow eyebrow">03 / Research Centre</p>
             <h2 class="serif" id="rr-about-dr-centre-title">Founder of </h2>
             <div class="ab-grid">
                 <div class="ab-tx rr-reveal rr-reveal-up">
@@ -112,7 +112,7 @@ get_header();
 
     <section class="ab-sec nv rev" id="books" aria-labelledby="rr-about-dr-books-title">
         <div class="ab-wrap">
-            <p class="eyebrow">04 / Astrology &amp; Books</p>
+            <p class="rr-eyebrow eyebrow">04 / Astrology &amp; Books</p>
             <h2 class="serif" id="rr-about-dr-books-title">An Author and Expert in Vedic Astrology</h2>
             <div class="ab-grid">
                 <div class="ab-tx rr-reveal rr-reveal-up">
@@ -140,7 +140,7 @@ get_header();
 
     <section class="ab-sec be" id="journey" aria-labelledby="rr-about-dr-journey-title">
         <div class="ab-wrap">
-            <p class="eyebrow">05 / His Journey</p>
+            <p class="rr-eyebrow eyebrow">05 / His Journey</p>
             <h2 class="serif" id="rr-about-dr-journey-title">A Life Dedicated to Knowledge and Professional Service</h2>
             <div class="ab-grid">
                 <div class="ab-tx rr-reveal rr-reveal-up">
@@ -163,8 +163,8 @@ get_header();
         <div class="ab-wrap">
             <div class="ab-gal-head">
                 <div>
-                    <p class="eyebrow">A life in practice</p>
-                    <h2 class="serif" id="rr-about-dr-albums-title">The journey <em>in pictures</em></h2>
+                    <p class="rr-eyebrow rr-eyebrow--light eyebrow">A life in practice</p>
+                    <h2 class="rr-heading-accent serif" id="rr-about-dr-albums-title">The journey <em>in pictures</em></h2>
                     <p>A growing collection of photo albums gathered over the years.</p>
                 </div>
                 <?php if ($gallery_url) : ?>
@@ -203,8 +203,8 @@ get_header();
 
     <section class="ab-quote" aria-labelledby="rr-about-dr-quote-title">
         <div class="ab-wrap">
-            <p class="eyebrow">A guiding principle</p>
-            <h2 class="serif" id="rr-about-dr-quote-title">Rooted in Tradition.<br>Guided by Knowledge.<em>Driven by Vision.</em></h2>
+            <p class="rr-eyebrow eyebrow">A guiding principle</p>
+            <h2 class="rr-heading-accent rr-heading-accent--light serif" id="rr-about-dr-quote-title">Rooted in Tradition.<br>Guided by Knowledge.<br><em>Driven by Vision.</em></h2>
         </div>
     </section>
 </main>

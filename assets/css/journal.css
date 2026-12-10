@@ -135,36 +135,10 @@
   color: var(--rrj-navy);
 }
 
-.rrj-eyebrow {
-  color: var(--rrj-red);
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 0.16em;
-  line-height: 1.5;
-  text-transform: uppercase;
-}
-
-.rrj-eyebrow > span {
-  display: inline-block;
-  width: 40px;
-  height: 2px;
-  margin: 0 14px 4px 0;
-  background: currentColor;
-}
-
 .rrj-hero h1 {
   max-width: 780px;
   color: var(--rrj-navy);
   text-wrap: balance;
-}
-
-.rrj-hero h1 em,
-.rrj-section-heading h2 em {
-  color: var(--rrj-red);
-}
-
-.rrj-section-heading h2 em {
-  font-style: italic;
 }
 
 .rrj-hero__actions {
@@ -804,14 +778,6 @@
 .rrj-gallery .rrj-section-heading h2,
 .rrj-gallery .rrj-section-heading > div > p:last-child {
   color: var(--rr-white);
-}
-
-.rrj-gallery .rrj-section-heading h2 em {
-  color: var(--rrj-gold-light);
-}
-
-.rrj-gallery .rrj-eyebrow {
-  color: var(--rrj-gold-light);
 }
 
 .rrj-gallery__grid {

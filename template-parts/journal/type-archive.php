@@ -55,11 +55,11 @@ $rrj_type_query = new WP_Query([
 
 ?>
 <main class="rr-journal rrj-type-archive">
-  <section class="rr-hero rr-hero--full rrj-hero" aria-labelledby="rrj-type-title">
+  <section class="rr-hero rr-hero--full rr-hero--light rrj-hero" aria-labelledby="rrj-type-title">
     <div class="rr-hero__inner--fill rrj-hero__inner rr-container">
       <div class="rrj-hero__copy">
         <p class="rrj-breadcrumb"><a href="<?php echo esc_url(home_url('/')); ?>"><?php esc_html_e('Home', 'ravirao-theme'); ?></a><span aria-hidden="true">/</span><a href="<?php echo esc_url($rrj_archive_url); ?>"><?php esc_html_e('Journal', 'ravirao-theme'); ?></a><span aria-hidden="true">/</span><strong><?php echo esc_html($rrj_type_label); ?></strong></p>
-        <p class="rrj-eyebrow"><span aria-hidden="true"></span><?php esc_html_e('Journal archive', 'ravirao-theme'); ?></p>
+        <p class="rr-eyebrow rrj-eyebrow"><?php esc_html_e('Journal archive', 'ravirao-theme'); ?></p>
         <h1 class="rr-hero__title" id="rrj-type-title"><?php esc_html_e('Explore', 'ravirao-theme'); ?> <em><?php echo esc_html($rrj_type_label); ?></em></h1>
         <div class="rrj-hero__actions">
           <a class="rrj-button" href="<?php echo esc_url($rrj_archive_url); ?>"><?php esc_html_e('Back to the Journal', 'ravirao-theme'); ?></a>
@@ -96,7 +96,7 @@ $rrj_type_query = new WP_Query([
       <div class="rr-container">
         <div class="rrj-section-heading">
           <div>
-            <p class="rrj-eyebrow"><?php echo esc_html($rrj_type_label); ?></p>
+            <p class="rr-eyebrow rrj-eyebrow"><?php echo esc_html($rrj_type_label); ?></p>
             <h2 id="rrj-type-results-title"><?php echo esc_html(sprintf(__('All %s', 'ravirao-theme'), $rrj_type_label)); ?></h2>
           </div>
           <p><?php echo esc_html(sprintf(_n('%s item', '%s items', (int) $rrj_type_query->found_posts, 'ravirao-theme'), number_format_i18n($rrj_type_query->found_posts))); ?></p>

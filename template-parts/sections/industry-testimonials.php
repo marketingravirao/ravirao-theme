@@ -126,7 +126,7 @@ if ($section_args['variant'] === 'homepage-design') :
     <section class="section testi" id="testimonials" aria-labelledby="testimonials-heading">
       <div class="wrap section-heading">
         <div>
-          <div class="eyebrow">06 / Testimonials</div>
+          <div class="rr-eyebrow eyebrow">06 / Testimonials</div>
           <h2 class="serif" id="testimonials-heading">Clients &amp; architects on working with Dr. Rao</h2>
         </div>
       </div>
@@ -167,7 +167,7 @@ endif;
   aria-labelledby="<?php echo esc_attr($section_args['id']); ?>">
   <div class="<?php echo esc_attr($section_args['heading_class']); ?>"<?php if ($section_args['reveal_heading']) : ?> data-reveal<?php endif; ?>>
     <?php if ($section_args['eyebrow']) : ?>
-      <p class="<?php echo esc_attr($section_args['eyebrow_class']); ?>"><?php echo esc_html($section_args['eyebrow']); ?></p>
+      <p class="rr-eyebrow <?php echo esc_attr($section_args['eyebrow_class']); ?>"><?php echo esc_html($section_args['eyebrow']); ?></p>
     <?php endif; ?>
     <h2 class="<?php echo esc_attr($section_args['title_class']); ?>"
       id="<?php echo esc_attr($section_args['id']); ?>"><?php echo esc_html($section_args['title']); ?></h2>

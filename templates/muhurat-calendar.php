@@ -20,7 +20,7 @@ get_header();
             <span aria-current="page"><?php the_title(); ?></span>
           </nav>
           <div class="rr-muhurat__hero-copy">
-            <p class="rr-muhurat__eyebrow"><?php esc_html_e('Auspicious dates and timings', 'ravirao-theme'); ?></p>
+            <p class="rr-eyebrow rr-eyebrow--light rr-muhurat__eyebrow"><?php esc_html_e('Auspicious dates and timings', 'ravirao-theme'); ?></p>
             <h1 class="rr-hero__title" id="rr-muhurat-title"><?php the_title(); ?></h1>
             <p><?php esc_html_e('Explore auspicious dates for your important beginnings and ceremonies.', 'ravirao-theme'); ?></p>
           </div>
@@ -31,7 +31,7 @@ get_header();
       <section class="rr-muhurat__calendar-section" aria-labelledby="rr-muhurat-calendar-title">
         <div class="rr-container">
           <header class="rr-muhurat__section-heading">
-            <p class="rr-muhurat__eyebrow"><?php esc_html_e('Plan with confidence', 'ravirao-theme'); ?></p>
+            <p class="rr-eyebrow rr-muhurat__eyebrow"><?php esc_html_e('Plan with confidence', 'ravirao-theme'); ?></p>
             <h2 id="rr-muhurat-calendar-title"><?php esc_html_e('Find an auspicious date', 'ravirao-theme'); ?></h2>
             <p><?php esc_html_e('Choose a month to explore available dates and their details.', 'ravirao-theme'); ?></p>
           </header>

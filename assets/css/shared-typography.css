@@ -3,6 +3,7 @@
   --rr-type-section-size: clamp(1.5rem, 3.2vw, 36px);
   --rr-type-subheading-size: clamp(1.125rem, 2.2vw, 28px);
   --rr-type-eyebrow-size: 12px;
+  --rr-eyebrow-light: #d5a677;
   --rr-type-copy-size: 16px;
   --rr-type-copy-line-height: 1.85;
 }
@@ -32,14 +33,22 @@ body.home h2 {
   line-height: 1.08 !important;
 }
 
-body.page [class*="eyebrow"],
-body.home [class*="eyebrow"] {
+.rr-eyebrow {
+  color: var(--rr-eyebrow-color, var(--rr-coral)) !important;
   font-size: var(--rr-type-eyebrow-size) !important;
   font-weight: 800 !important;
   line-height: 1 !important;
   letter-spacing: 0.2em !important;
   text-transform: uppercase !important;
-  margin-bottom: 0.65rem !important;
+  margin: 0 0 0.65rem;
+}
+
+.rr-eyebrow--light {
+  --rr-eyebrow-color: var(--rr-eyebrow-light);
+}
+
+.rr-eyebrow--inverse {
+  --rr-eyebrow-color: var(--rr-white);
 }
 
 body.page p[class*="__body-text"],
@@ -95,11 +104,26 @@ body.home p.lead {
   letter-spacing: -0.02em !important;
 }
 
+.rr-hero__title em,
+.rr-heading-accent em {
+  color: var(--rr-beige);
+  font-family: inherit !important;
+}
+
 .rr-hero__title em {
   font: inherit;
 }
 
-/* Keep the hero font on emphasized text and the spans added by the word animation. */
-.rr-hero__title :is(em, .rr-hero-word-wrap, .rr-hero-word) {
+/* Keep the hero font on spans added by the word animation. */
+.rr-hero__title :is(.rr-hero-word-wrap, .rr-hero-word) {
   font-family: inherit !important;
+}
+
+/* Keep the beige accent legible over light backgrounds. */
+.rr-hero--light .rr-hero__title em,
+.rr-heading-accent--light em {
+  padding-inline: 0.12em;
+  background: var(--rr-navy);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }

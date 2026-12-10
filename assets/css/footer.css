@@ -826,16 +826,6 @@
     text-align: center;
 }
 
-.business-enquiry-section--standard .business-enquiry-section__eyebrow {
-    margin: 0 0 10px;
-    color: #d5a677;
-    font-size: 11px;
-    font-weight: 800;
-    letter-spacing: 0.19em;
-    line-height: 1.4;
-    text-transform: uppercase;
-}
-
 .business-enquiry-section--standard .business-enquiry-section__heading .rr-section-title {
     margin: 0;
     color: #f6f0e4;
@@ -1153,12 +1143,6 @@
 
 .rr-site-footer__eyebrow {
     display: block;
-    margin-bottom: 10px;
-    color: #d5a677;
-    font-size: 10px;
-    font-weight: 700;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
 }
 
 .rr-site-footer__social {

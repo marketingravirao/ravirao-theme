@@ -57,20 +57,6 @@
   margin-inline: auto;
 }
 
-.rr-education-eyebrow {
-  margin-bottom: 14px;
-  color: var(--education-gold);
-  font-size: var(--rr-type-eyebrow-size) !important;
-  font-weight: 800 !important;
-  letter-spacing: 0.2em !important;
-  line-height: 1 !important;
-  text-transform: uppercase;
-}
-
-.rr-education-eyebrow--light {
-  color: var(--education-gold) !important;
-}
-
 .rr-education-hero {
   position: relative;
   display: flex;
@@ -519,7 +505,6 @@
   color: rgba(246, 239, 224, 0.92);
 }
 
-.rr-jyotisha__eyebrow,
 .rr-jyotisha__card-number,
 .rr-jyotisha__programme-level,
 .rr-jyotisha__programme-meta,
@@ -594,16 +579,6 @@
 
 .rr-jyotisha__hero .rr-education-breadcrumb {
   color: var(--education-cream);
-}
-
-.rr-jyotisha__eyebrow {
-  margin-bottom: 14px;
-  color: var(--education-gold-light);
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 0.2em;
-  line-height: 1.4;
-  text-transform: uppercase;
 }
 
 .rr-jyotisha__title {
@@ -1441,16 +1416,6 @@
   font-family: "Instrument Serif",serif !important;
   font-size: clamp(21px, 2.2vw, 30px) !important;
   line-height: 1.2 !important;
-}
-
-.rr-jyotisha__eyebrow {
-  margin-bottom: 10px;
-  color: var(--education-gold-light);
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.2em;
-  line-height: 1.3;
-  text-transform: uppercase;
 }
 
 .rr-jyotisha__section-lead {

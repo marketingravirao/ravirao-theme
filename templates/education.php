@@ -22,7 +22,7 @@ get_header();
     <div class="rr-education-container rr-education-hero__inner">
       <div class="rr-education-hero__copy">
         <p class="rr-education-breadcrumb"><a href="<?php echo esc_url(home_url('/')); ?>">Home</a><span>/</span><span aria-current="page">Education</span></p>
-        <p class="rr-education-eyebrow rr-education-eyebrow--light">Education</p>
+        <p class="rr-eyebrow rr-eyebrow--light rr-education-eyebrow">Education</p>
         <h1 class="rr-hero__title" id="rr-education-title">Why Study Vaastu and Jyotish</h1>
         <p class="rr-education-hero__lead">Ancient knowledge of the relationship between human life, space and time for personal well-being, spiritual growth, professional development and business success.</p>
         <p class="rr-education-byline"><a href="<?php echo esc_url(home_url('/about-us/about-dr-ravi-rao/')); ?>" rel="author">By Dr. Ravi Rao</a></p>
@@ -37,7 +37,7 @@ get_header();
   <section class="rr-education-section" aria-labelledby="rr-education-why-title">
     <div class="rr-education-container rr-education-row rr-education-row--article">
       <div class="rr-education-row__intro">
-        <p class="rr-education-eyebrow">Introduction</p>
+        <p class="rr-eyebrow rr-education-eyebrow">Introduction</p>
         <h2 id="rr-education-why-title">Why People Study Vaastu and Jyotish</h2>
       </div>
       <div class="rr-education-row__content rr-education-prose">
@@ -54,7 +54,7 @@ get_header();
   <section class="rr-education-disciplines rr-education-disciplines--article" id="disciplines" aria-label="Why study Jyotish and Vaastu Shastra">
     <article class="rr-education-discipline rr-education-discipline--cream" aria-labelledby="rr-education-jyotish-title">
       <div>
-        <p class="rr-education-eyebrow">Vedic astrology</p>
+        <p class="rr-eyebrow rr-education-eyebrow">Vedic astrology</p>
         <h2 id="rr-education-jyotish-title">Why Study Jyotish?</h2>
         <p>Jyotish, also known as Jyotisha or Vedic astrology, is an ancient discipline of Vedic knowledge and one of the six Vedangas. It explores the relationship between planetary influences, time, karma and the events of human life.</p>
         <p>Studying Jyotish provides a deeper understanding of one's individual nature, abilities, purpose in life, underlying challenges and the significance of different periods of life.</p>
@@ -74,7 +74,7 @@ get_header();
     </article>
     <article class="rr-education-discipline rr-education-discipline--dark" aria-labelledby="rr-education-vaastu-title">
       <div>
-        <p class="rr-education-eyebrow rr-education-eyebrow--light">Spatial science</p>
+        <p class="rr-eyebrow rr-eyebrow--light rr-education-eyebrow">Spatial science</p>
         <h2 id="rr-education-vaastu-title">Why Study Vaastu Shastra?</h2>
         <p>Vaastu Shastra is the traditional Indian science of space. Its classical sources include the Sthapatya Veda and the Mānasāra. Its working language is the interaction of the five fundamental elements (earth, water, fire, air and space) with the eight directions. New to the subject? Begin with <a href="<?php echo esc_url(home_url('/about-us/about-vaastu/')); ?>">About Vaastu</a>.</p>
         <p>Human beings are an integral part of the surrounding universe and do not exist in isolation from it. According to Vaastu Shastra, the organisation of the spaces in which we live and work is closely connected with our well-being, inner harmony, family relationships and professional life.</p>
@@ -97,7 +97,7 @@ get_header();
   <section class="rr-education-section" aria-labelledby="rr-education-together-title">
     <div class="rr-education-container rr-education-row rr-education-row--article">
       <div class="rr-education-row__intro">
-        <p class="rr-education-eyebrow">Together</p>
+        <p class="rr-eyebrow rr-education-eyebrow">Together</p>
         <h2 id="rr-education-together-title">Two Independent Yet Complementary Disciplines</h2>
         <svg class="rr-education-venn" viewBox="34 36 316 228" role="img" aria-labelledby="rr-education-venn-title">
           <title id="rr-education-venn-title">Jyotish (time) and Vaastu (space) are two independent disciplines that meet in Astro-Vaastu</title>
@@ -124,7 +124,7 @@ get_header();
   <section class="rr-education-section rr-education-section--sand" aria-labelledby="rr-education-who-title">
     <div class="rr-education-container rr-education-row rr-education-row--article">
       <div class="rr-education-row__intro">
-        <p class="rr-education-eyebrow">Audience</p>
+        <p class="rr-eyebrow rr-education-eyebrow">Audience</p>
         <h2 id="rr-education-who-title">Who This Is For</h2>
         <p>My aim is to make the knowledge of the classical Shastras accessible to people with different personal, spiritual and professional aspirations.</p>
       </div>
@@ -145,7 +145,7 @@ get_header();
   <section class="rr-education-section rr-education-paths" id="paths" aria-labelledby="rr-education-paths-title">
     <div class="rr-education-container">
       <div class="rr-education-section-heading">
-        <p class="rr-education-eyebrow">Pathways</p>
+        <p class="rr-eyebrow rr-education-eyebrow">Pathways</p>
         <h2 id="rr-education-paths-title">Choose Your Path of Study</h2>
         <p>The programmes are rooted in the knowledge of the classical Shastras and in my own practical experience. You may study either discipline independently or explore both.</p>
       </div>

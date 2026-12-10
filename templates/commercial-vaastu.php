@@ -43,7 +43,7 @@ get_header();
           <span aria-hidden="true">/</span>
           <span aria-current="page">Commercial Vaastu</span>
         </nav>
-        <p class="residential-vaastu__eyebrow residential-vaastu__eyebrow--light">Specialized Vaastu Consultation / Commercial</p>
+        <p class="rr-eyebrow rr-eyebrow--light residential-vaastu__eyebrow">Specialized Vaastu Consultation / Commercial</p>
         <h1 class="rr-hero__title residential-vaastu__hero-title" id="commercial-vaastu-title">Commercial Vaastu <em>Consultation</em></h1>
         <p class="residential-vaastu__lead">Traditional Vaastu wisdom for modern homes.</p>
         <p class="residential-vaastu__text residential-vaastu__text--hero">Specialized guidance for villas, bungalows, independent houses and apartments — from plot selection to existing-home assessment.</p>
@@ -129,8 +129,8 @@ get_header();
   <section class="residential-vaastu__section residential-vaastu__perspective" aria-labelledby="residential-vaastu-perspective-title">
     <div class="residential-vaastu__container residential-vaastu__perspective-layout">
       <div class="residential-vaastu__perspective-copy">
-        <p class="residential-vaastu__eyebrow">01 / The perspective</p>
-        <h2 class="residential-vaastu__title" id="residential-vaastu-perspective-title">A home is more than a floor plan. <em>It shapes the rhythm of daily life.</em></h2>
+        <p class="rr-eyebrow residential-vaastu__eyebrow">01 / The perspective</p>
+        <h2 class="rr-heading-accent rr-heading-accent--light residential-vaastu__title" id="residential-vaastu-perspective-title">A home is more than a floor plan. <em>It shapes the rhythm of daily life.</em></h2>
         <p class="residential-vaastu__text">Every home brings together the plot, the entrance, living areas, kitchen, bedrooms and the people who live in them. In the Vaastu tradition, the orientation and arrangement of these elements are considered in relation to the purpose of each space.</p>
         <p class="residential-vaastu__text">Dr. Ravi Rao provides Residential Vaastu consultations tailored to the needs of each family and home, combining traditional spatial principles with the practical requirements of residential planning.</p>
       </div>
@@ -145,7 +145,7 @@ get_header();
     <div class="residential-vaastu__container">
       <div class="residential-vaastu__section-heading residential-vaastu__section-heading--dark">
         <div>
-          <p class="residential-vaastu__eyebrow residential-vaastu__eyebrow--light">02 / Video</p>
+          <p class="rr-eyebrow rr-eyebrow--light residential-vaastu__eyebrow">02 / Video</p>
           <h2 class="residential-vaastu__title" id="residential-vaastu-video-title">Residential Vaastu on video</h2>
         </div>
         <p><?php echo esc_html($rr_rv_video_description ?: 'Dr. Ravi Rao on applying Vaastu principles to the planning and assessment of homes.'); ?></p>
@@ -172,7 +172,7 @@ get_header();
     <div class="residential-vaastu__container">
       <div class="residential-vaastu__section-heading">
         <div>
-          <p class="residential-vaastu__eyebrow">03 / Scope of consultation</p>
+          <p class="rr-eyebrow residential-vaastu__eyebrow">03 / Scope of consultation</p>
           <h2 class="residential-vaastu__title" id="residential-vaastu-scope-title">Every part of the home has its place.</h2>
         </div>
         <p>The consultation considers the home as a whole, while addressing the functional requirements of each room.</p>
@@ -210,7 +210,7 @@ get_header();
     <div class="residential-vaastu__container">
       <div class="residential-vaastu__section-heading">
         <div>
-          <p class="residential-vaastu__eyebrow">04 / Spaces</p>
+          <p class="rr-eyebrow residential-vaastu__eyebrow">04 / Spaces</p>
           <h2 class="residential-vaastu__title" id="residential-vaastu-spaces-title">Residential Spaces We Serve</h2>
         </div>
         <p>Specialized spatial guidance for homes at every stage, from the plot to the finished house.</p>
@@ -235,7 +235,7 @@ get_header();
   <section class="residential-vaastu__planning" aria-labelledby="residential-vaastu-planning-title">
     <div class="residential-vaastu__container residential-vaastu__planning-layout">
       <div>
-        <p class="residential-vaastu__eyebrow residential-vaastu__eyebrow--inverse">An important consideration</p>
+        <p class="rr-eyebrow rr-eyebrow--inverse residential-vaastu__eyebrow">An important consideration</p>
         <h2 class="residential-vaastu__title" id="residential-vaastu-planning-title">Plan early. Avoid costly changes later.</h2>
       </div>
       <p>A home is a long-term investment of time and money. <strong>Considering Vaastu at the planning stage</strong> allows recommendations to be reviewed alongside architectural and interior plans — before construction makes changes more difficult.</p>
@@ -245,7 +245,7 @@ get_header();
   <section class="residential-vaastu__section residential-vaastu__section--cream residential-vaastu__approach" aria-labelledby="residential-vaastu-approach-title">
     <div class="residential-vaastu__container residential-vaastu__approach-layout">
       <div>
-        <p class="residential-vaastu__eyebrow">05 / The expert behind the consultation</p>
+        <p class="rr-eyebrow residential-vaastu__eyebrow">05 / The expert behind the consultation</p>
         <h2 class="residential-vaastu__title" id="residential-vaastu-approach-title">Dr. Ravi Rao’s Approach</h2>
         <p class="residential-vaastu__text">Dr. Ravi Rao brings traditional Vaastu principles into dialogue with the practical requirements of each home. Each consultation considers the plot, the layout, the needs of the family and the opportunities for feasible improvements.</p>
         <ol class="residential-vaastu__steps">
@@ -267,7 +267,7 @@ get_header();
 
   <section class="residential-vaastu__section residential-vaastu__faq-section" aria-labelledby="residential-vaastu-faq-title">
     <div class="residential-vaastu__container residential-vaastu__faq">
-      <p class="residential-vaastu__eyebrow">06 / Questions</p>
+      <p class="rr-eyebrow residential-vaastu__eyebrow">06 / Questions</p>
       <h2 class="residential-vaastu__title" id="residential-vaastu-faq-title">Before you get in touch</h2>
       <details class="residential-vaastu__faq-item">
         <summary class="residential-vaastu__faq-question">Can Vaastu be applied to an apartment or a rented home?</summary>

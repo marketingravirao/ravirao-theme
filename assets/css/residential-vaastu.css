@@ -152,24 +152,6 @@
   text-underline-offset: 3px;
 }
 
-.residential-vaastu__eyebrow {
-  margin: 0 0 16px;
-  color: var(--rv-coral);
-  font-size: 11px;
-  font-weight: 800;
-  line-height: 1.3;
-  letter-spacing: 0.19em;
-  text-transform: uppercase;
-}
-
-.residential-vaastu__eyebrow--light {
-  color: #ffd1c9;
-}
-
-.residential-vaastu__eyebrow--inverse {
-  color: #fff;
-}
-
 .residential-vaastu__hero-title,
 .residential-vaastu__title {
   margin: 0;
@@ -182,10 +164,6 @@
 .residential-vaastu__hero-title {
   margin: 6px 0 24px;
   color: #fff;
-}
-
-.residential-vaastu__hero-title em {
-  color: var(--rv-coral-light);
 }
 
 .residential-vaastu__lead {
@@ -443,10 +421,6 @@
   line-height: 1.08;
 }
 
-.residential-vaastu__title em {
-  color: var(--rv-coral);
-}
-
 .residential-vaastu__perspective-copy .residential-vaastu__title {
   margin-bottom: 20px;
 }
@@ -676,10 +650,6 @@
   grid-template-columns: 1fr 1.45fr;
   align-items: center;
   gap: 8%;
-}
-
-.residential-vaastu__planning .residential-vaastu__eyebrow {
-  margin-bottom: 10px;
 }
 
 .residential-vaastu__planning .residential-vaastu__title {

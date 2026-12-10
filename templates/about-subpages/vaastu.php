@@ -68,7 +68,7 @@ get_header();
         <?php $render_svg('rose-light.svg'); ?>
         <div class="ab-wrap rr-hero__inner--fill ab-hero-grid">
             <div class="ab-hero-copy">
-                <p class="eyebrow">About Vaastu</p>
+                <p class="rr-eyebrow rr-eyebrow--light eyebrow">About Vaastu</p>
                 <h1 id="rr-vaastu-title" class="rr-hero__title serif rr-hero-worded">Vaastu Shastra — The Ancient Indian Wisdom of Space and Architecture</h1>
                 <p class="ab-sub">Timeless Wisdom for Modern Architecture and Business</p>
                 <p class="ab-lead">A traditional Indian system of architectural knowledge that brings together the principles of direction, proportion, spatial order, and harmony between human life, the environment, and natural forces.</p>
@@ -100,7 +100,7 @@ get_header();
 
     <section class="ab-sec be" id="heritage" aria-labelledby="rr-vaastu-heritage-title">
         <div class="ab-wrap">
-            <p class="eyebrow">01 / Heritage</p>
+            <p class="rr-eyebrow eyebrow">01 / Heritage</p>
             <h2 class="serif" id="rr-vaastu-heritage-title">A Heritage of Architectural Knowledge</h2>
             <div class="ab-grid">
                 <div class="ab-tx rr-reveal rr-reveal-up">
@@ -122,7 +122,7 @@ get_header();
 
     <section class="ab-sec rev" id="elements" aria-labelledby="rr-vaastu-elements-title">
         <div class="ab-wrap">
-            <p class="eyebrow">02 / Elements</p>
+            <p class="rr-eyebrow eyebrow">02 / Elements</p>
             <h2 class="serif" id="rr-vaastu-elements-title">The Five Elements and Eight Directions</h2>
             <div class="ab-grid">
                 <div class="ab-tx rr-reveal rr-reveal-up">
@@ -145,7 +145,7 @@ get_header();
 
     <section class="ab-sec be" id="mandala" aria-labelledby="rr-vaastu-mandala-title">
         <div class="ab-wrap">
-            <p class="eyebrow">03 / Mandala</p>
+            <p class="rr-eyebrow eyebrow">03 / Mandala</p>
             <h2 class="serif" id="rr-vaastu-mandala-title">Vaastu Purusha Mandala and Spatial Order</h2>
             <div class="ab-grid">
                 <div class="ab-tx rr-reveal rr-reveal-up">
@@ -170,7 +170,7 @@ get_header();
 
     <section class="ab-sec rev" id="industry" aria-labelledby="rr-vaastu-industry-title">
         <div class="ab-wrap">
-            <p class="eyebrow">04 / Modern Industry</p>
+            <p class="rr-eyebrow eyebrow">04 / Modern Industry</p>
             <h2 class="serif" id="rr-vaastu-industry-title">Vaastu in Modern Architecture and Industry</h2>
             <div class="ab-grid">
                 <div class="ab-tx rr-reveal rr-reveal-up">
@@ -194,7 +194,7 @@ get_header();
 
     <section class="ab-sec ab-biz" id="business" aria-labelledby="rr-vaastu-business-title">
         <div class="ab-wrap">
-            <p class="eyebrow">05 / Business</p>
+            <p class="rr-eyebrow eyebrow">05 / Business</p>
             <h2 class="serif" id="rr-vaastu-business-title">Why Vaastu Matters for Business and Industry</h2>
             <div class="ab-biz-intro">
                 <div class="ab-tx rr-reveal rr-reveal-up">
@@ -228,8 +228,8 @@ get_header();
     <section class="ab-cta" aria-labelledby="rr-vaastu-closing-title">
         <?php $render_svg('rose-blue.svg'); ?>
         <div class="ab-wrap">
-            <p class="eyebrow">A timeless perspective</p>
-            <h2 class="serif" id="rr-vaastu-closing-title">Ancient Wisdom.<br>Spatial Harmony.<em>Business Prosperity.</em></h2>
+            <p class="rr-eyebrow eyebrow">A timeless perspective</p>
+            <h2 class="rr-heading-accent rr-heading-accent--light serif" id="rr-vaastu-closing-title">Ancient Wisdom.<br>Spatial Harmony.<br><em>Business Prosperity.</em></h2>
         </div>
     </section>
 </main>

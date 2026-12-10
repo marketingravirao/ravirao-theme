@@ -141,7 +141,7 @@ $latest_article_fallbacks = [
     <div class="jyotisha-hero__inner">
       <div class="jyotisha-hero__copy">
         <p class="jyotisha-hero__crumbs"><a href="<?php echo esc_url($education_overview_url); ?>">Education</a> / Vedic Astrology</p>
-        <p class="jyotisha-hero__eyebrow">Jyotisha &middot; Vedic Astrology Education</p>
+        <p class="rr-eyebrow rr-eyebrow--light jyotisha-hero__eyebrow">Jyotisha &middot; Vedic Astrology Education</p>
         <h1 class="rr-hero__title jyotisha-hero__title" id="jyotisha-hero-title">The Ancient Wisdom of <em>Jyotisha</em></h1>
         <p class="jyotisha-hero__sub">Study Classical Vedic Astrology Online</p>
         <p class="jyotisha-hero__lead">Four progressive levels of learning &mdash; from authentic foundations to professional horoscope interpretation, predictive techniques and advanced specialisation.</p>
@@ -158,7 +158,7 @@ $latest_article_fallbacks = [
   <section class="rr-jyotisha__section rr-jyotisha__teacher" aria-labelledby="rr-jyotisha-teacher-title">
     <div class="rr-education-container rr-jyotisha__teacher-layout">
       <header class="rr-jyotisha__teacher-head">
-        <p class="rr-jyotisha__eyebrow">Rooted in Tradition</p>
+        <p class="rr-eyebrow rr-eyebrow--light rr-jyotisha__eyebrow">Rooted in Tradition</p>
         <h2 id="rr-jyotisha-teacher-title">Dr. Ravi Rao &mdash; A Legacy of Knowledge and Teaching</h2>
       </header>
       <figure class="rr-jyotisha__teacher-photo">
@@ -180,7 +180,7 @@ $latest_article_fallbacks = [
   <section class="rr-jyotisha__section rr-jyotisha__study" aria-labelledby="rr-jyotisha-study-title">
     <span class="rr-jyotisha__study-moon" aria-hidden="true"><img src="<?php echo esc_url($assets_url . 'study-moon.webp'); ?>" width="720" height="815" alt=""></span>
     <div class="rr-education-container rr-jyotisha__study-content">
-      <p class="rr-jyotisha__eyebrow">What the Study Covers</p>
+      <p class="rr-eyebrow rr-eyebrow--light rr-jyotisha__eyebrow">What the Study Covers</p>
       <h2 id="rr-jyotisha-study-title">The Knowledge and Practice of Jyotisha</h2>
       <p class="rr-jyotisha__section-lead">Our <a href="<?php echo esc_url($education_overview_url); ?>" data-cta="covers_education">educational programmes</a> encompass the fundamental principles, classical predictive systems and specialised branches of Jyotisha, offering a comprehensive approach to the study and practical application of Vedic astrology.</p>
       <div class="rr-jyotisha__study-grid">
@@ -202,7 +202,7 @@ $latest_article_fallbacks = [
 
   <section class="rr-jyotisha__section rr-jyotisha__video-section" id="video" aria-labelledby="rr-jyotisha-video-title">
     <div class="rr-education-container rr-jyotisha__video-layout">
-      <p class="rr-jyotisha__eyebrow">Video Presentation</p>
+      <p class="rr-eyebrow rr-eyebrow--light rr-jyotisha__eyebrow">Video Presentation</p>
       <h2 id="rr-jyotisha-video-title">The Ancient Science of Jyotisha</h2>
       <p class="rr-jyotisha__section-lead">A short introduction to the programmes of Dr. Ravi Rao: the four levels of learning, what you will study and how the online format works.</p>
       <div class="rr-jyotisha__video-frame">
@@ -230,7 +230,7 @@ $latest_article_fallbacks = [
   <section class="rr-jyotisha__section rr-jyotisha__programmes" id="courses" aria-labelledby="rr-jyotisha-programmes-title">
     <div class="rr-education-container">
       <div class="rr-jyotisha__section-heading">
-        <p class="rr-jyotisha__eyebrow">Educational Programmes</p>
+        <p class="rr-eyebrow rr-eyebrow--light rr-jyotisha__eyebrow">Educational Programmes</p>
         <h2 id="rr-jyotisha-programmes-title">Four Programmes. One Tradition of Knowledge.</h2>
         <p>Explore four comprehensive six-month online programmes encompassing the fundamental principles, classical predictive systems and specialised branches of Vedic astrology.</p>
       </div>
@@ -267,7 +267,7 @@ $latest_article_fallbacks = [
     <div class="rr-education-container">
       <div class="rr-jyotisha__approach-layout">
         <div class="rr-jyotisha__section-heading">
-          <p class="rr-jyotisha__eyebrow">Our Educational Approach</p>
+          <p class="rr-eyebrow rr-eyebrow--light rr-jyotisha__eyebrow">Our Educational Approach</p>
           <h2 id="rr-jyotisha-approach-title">Ancient Knowledge. Modern Learning.</h2>
           <p>Our educational platform brings the traditional knowledge of Jyotisha into a contemporary learning environment, combining classical astrological education with modern technology and making the study of Vedic astrology accessible to students worldwide.</p>
         </div>
@@ -295,7 +295,7 @@ $latest_article_fallbacks = [
     <div class="rr-education-container">
       <div class="rr-jyotisha__journal-heading">
         <div>
-          <p class="rr-jyotisha__eyebrow">From the Journal</p>
+          <p class="rr-eyebrow rr-eyebrow--light rr-jyotisha__eyebrow">From the Journal</p>
           <h2 id="rr-jyotisha-journal-title">Articles on Jyotisha</h2>
         </div>
         <a class="rr-jyotisha__text-link" href="<?php echo esc_url(home_url('/journal/?j_type=article&j_topic=jyotish')); ?>" data-cta="journal_all">See all Jyotisha articles <span aria-hidden="true">&rarr;</span></a>
@@ -382,7 +382,7 @@ $latest_article_fallbacks = [
   <section class="rr-jyotisha__section rr-jyotisha__guidance" id="guidance" aria-labelledby="rr-jyotisha-guidance-title">
     <div class="rr-education-container rr-jyotisha__guidance-layout">
       <div>
-        <p class="rr-jyotisha__eyebrow">Your Educational Journey</p>
+        <p class="rr-eyebrow rr-eyebrow--light rr-jyotisha__eyebrow">Your Educational Journey</p>
         <h2 id="rr-jyotisha-guidance-title">Find Your Path in Jyotisha</h2>
         <p class="rr-jyotisha__section-lead">Whether you are taking your first steps into Vedic astrology, expanding your existing knowledge or pursuing advanced professional studies, our educational programmes offer different opportunities to explore the depth of Jyotisha.</p>
         <p class="rr-jyotisha__guidance-prompt">Tell us about your current knowledge, areas of interest and educational goals.</p>
@@ -398,7 +398,7 @@ $latest_article_fallbacks = [
     <img class="rr-jyotisha__star rr-jyotisha__star--two" src="<?php echo esc_url($assets_url . 'star-2.webp'); ?>" width="321" height="321" alt="" aria-hidden="true" loading="lazy">
     <img class="rr-jyotisha__star rr-jyotisha__star--three" src="<?php echo esc_url($assets_url . 'star-3.webp'); ?>" width="321" height="321" alt="" aria-hidden="true" loading="lazy">
     <div class="rr-education-container rr-jyotisha__final-content">
-      <p class="rr-jyotisha__eyebrow">Online Astrology Classes</p>
+      <p class="rr-eyebrow rr-eyebrow--light rr-jyotisha__eyebrow">Online Astrology Classes</p>
       <h2 id="rr-jyotisha-final-title">Discover the Depth of Jyotisha</h2>
       <p>Embark on a journey into the classical knowledge of Vedic astrology. Explore its fundamental principles, traditional predictive systems and specialised branches through the educational programmes of Dr. Ravi Rao.</p>
       <p>Visit our dedicated online learning platform to discover the complete curriculum, certification opportunities and enrolment details.</p>

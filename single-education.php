@@ -176,7 +176,7 @@ if ($kind === 'jyotish') {
     <div class="rr-education-container rr-education-hero__inner">
       <div class="rr-education-hero__copy">
         <p class="rr-education-breadcrumb"><a href="<?php echo esc_url(home_url('/')); ?>">Home</a><span>/</span><a href="<?php echo esc_url($education_overview_url); ?>">Education</a><span>/</span><span aria-current="page"><?php echo esc_html(get_the_title()); ?></span></p>
-        <p class="rr-education-eyebrow <?php echo $hero_is_dark ? 'rr-education-eyebrow--light' : ''; ?>"><?php echo esc_html($hero_eyebrow); ?></p>
+        <p class="rr-eyebrow rr-education-eyebrow <?php echo $hero_is_dark ? 'rr-eyebrow--light' : ''; ?>"><?php echo esc_html($hero_eyebrow); ?></p>
         <h1 class="rr-hero__title" id="rr-education-subpage-title"><?php echo esc_html($hero_title); ?></h1>
         <?php if ($hero_lead) : ?><p class="rr-education-hero__lead"><?php echo esc_html($hero_lead); ?></p><?php endif; ?>
         <?php if ($hero_description) : ?><p class="rr-education-hero__description"><?php echo esc_html($hero_description); ?></p><?php endif; ?>
@@ -200,7 +200,7 @@ if ($kind === 'jyotish') {
   <?php if ($kind === 'workshops') : ?>
     <section class="rr-education-section rr-education-upcoming" id="upcoming" aria-labelledby="rr-education-upcoming-title">
       <div class="rr-education-container">
-        <div class="rr-education-section-heading"><p class="rr-education-eyebrow">Sessions</p><h2 id="rr-education-upcoming-title">Upcoming</h2></div>
+        <div class="rr-education-section-heading"><p class="rr-eyebrow rr-education-eyebrow">Sessions</p><h2 id="rr-education-upcoming-title">Upcoming</h2></div>
         <?php if ($workshop_entries) : ?>
           <div class="rr-education-filter" role="group" aria-label="Filter workshops">
             <button type="button" class="is-active" data-session-filter="all">All</button>
@@ -244,7 +244,7 @@ if ($kind === 'jyotish') {
 
     <section class="rr-education-section rr-education-section--sand" id="register" aria-labelledby="rr-education-register-title">
       <div class="rr-education-container rr-education-row">
-        <div class="rr-education-row__intro"><p class="rr-education-eyebrow">Registration</p><h2 id="rr-education-register-title"><?php echo esc_html($guidance_title); ?></h2><p><?php echo esc_html($guidance_description); ?></p></div>
+        <div class="rr-education-row__intro"><p class="rr-eyebrow rr-education-eyebrow">Registration</p><h2 id="rr-education-register-title"><?php echo esc_html($guidance_title); ?></h2><p><?php echo esc_html($guidance_description); ?></p></div>
         <div class="rr-education-row__content">
           <?php if ($registration_sessions) : ?>
             <?php get_template_part('template-parts/education/forms', null, ['form' => $guidance_form, 'submit_label' => $guidance_submit, 'sessions' => $registration_sessions]); ?>
@@ -257,7 +257,7 @@ if ($kind === 'jyotish') {
 
     <section class="rr-education-request rr-education-request--dark" id="request" aria-labelledby="rr-education-request-title">
       <div class="rr-education-container rr-education-row">
-        <div class="rr-education-row__intro"><p class="rr-education-eyebrow rr-education-eyebrow--light">Custom programme</p><h2 id="rr-education-request-title"><?php echo esc_html($teacher_title); ?></h2><p><?php echo esc_html($teacher_text); ?></p></div>
+        <div class="rr-education-row__intro"><p class="rr-eyebrow rr-eyebrow--light rr-education-eyebrow">Custom programme</p><h2 id="rr-education-request-title"><?php echo esc_html($teacher_title); ?></h2><p><?php echo esc_html($teacher_text); ?></p></div>
         <div class="rr-education-row__content">
           <?php get_template_part('template-parts/education/forms', null, ['form' => 'workshop-request', 'submit_label' => 'Submit request']); ?>
         </div>
@@ -267,7 +267,7 @@ if ($kind === 'jyotish') {
     <?php if ($past_entries) : ?>
       <section class="rr-education-section" aria-labelledby="rr-education-past-title">
         <div class="rr-education-container rr-education-row">
-          <div class="rr-education-row__intro"><p class="rr-education-eyebrow">Archive</p><h2 id="rr-education-past-title">Past sessions</h2></div>
+          <div class="rr-education-row__intro"><p class="rr-eyebrow rr-education-eyebrow">Archive</p><h2 id="rr-education-past-title">Past sessions</h2></div>
           <div class="rr-education-row__content">
             <?php
             foreach ($past_entries as $past_entry) :
@@ -285,7 +285,7 @@ if ($kind === 'jyotish') {
   <?php else : ?>
     <section class="rr-education-section" aria-labelledby="rr-education-coverage-title">
       <div class="rr-education-container rr-education-row">
-        <div class="rr-education-row__intro"><p class="rr-education-eyebrow">Curriculum</p><h2 id="rr-education-coverage-title"><?php echo esc_html($coverage_title); ?></h2></div>
+        <div class="rr-education-row__intro"><p class="rr-eyebrow rr-education-eyebrow">Curriculum</p><h2 id="rr-education-coverage-title"><?php echo esc_html($coverage_title); ?></h2></div>
         <div class="rr-education-row__content">
           <?php if ($coverage_description) : ?><p class="rr-education-coverage-description"><?php echo esc_html($coverage_description); ?></p><?php endif; ?>
           <?php foreach ($highlights as $highlight) : ?>
@@ -298,7 +298,7 @@ if ($kind === 'jyotish') {
     <section class="rr-education-section rr-education-courses <?php echo $kind === 'jyotish' ? 'rr-education-section--sand' : 'rr-education-section--dark'; ?>" id="education-resources" aria-labelledby="rr-education-courses-title">
       <div class="rr-education-container">
         <div class="rr-education-section-heading">
-          <p class="rr-education-eyebrow <?php echo $kind === 'jyotish' ? '' : 'rr-education-eyebrow--light'; ?>"><?php echo $kind === 'vaastu' ? 'Study resources' : ($kind === 'jyotish' ? 'Educational Programmes' : 'Course catalogue'); ?></p>
+          <p class="rr-eyebrow rr-education-eyebrow <?php echo $kind === 'jyotish' ? '' : 'rr-education-eyebrow--light'; ?>"><?php echo $kind === 'vaastu' ? 'Study resources' : ($kind === 'jyotish' ? 'Educational Programmes' : 'Course catalogue'); ?></p>
           <h2 id="rr-education-courses-title"><?php echo $kind === 'vaastu' ? 'Vaastu learning resources' : ($kind === 'jyotish' ? 'Four Programmes. One Tradition of Knowledge.' : 'Jyotish courses'); ?></h2>
           <?php if ($kind === 'jyotish') : ?>
             <p class="rr-education-programmes-intro">Explore four comprehensive six-month online programmes encompassing the fundamental principles, classical predictive systems and specialised branches of Vedic astrology.</p>
@@ -340,7 +340,7 @@ if ($kind === 'jyotish') {
       <section class="rr-education-section rr-education-learning" aria-labelledby="rr-education-learning-title">
         <div class="rr-education-container">
           <div class="rr-education-section-heading">
-            <p class="rr-education-eyebrow">Our Educational Approach</p>
+            <p class="rr-eyebrow rr-education-eyebrow">Our Educational Approach</p>
             <h2 id="rr-education-learning-title">Ancient Knowledge. Modern Learning.</h2>
             <p>Our educational platform brings the traditional knowledge of Jyotisha into a contemporary learning environment, combining classical astrological education with modern technology and making the study of Vedic astrology accessible to students worldwide.</p>
           </div>
@@ -357,7 +357,7 @@ if ($kind === 'jyotish') {
 
       <section class="rr-education-section rr-education-teacher" aria-labelledby="rr-education-teacher-title">
         <div class="rr-education-container rr-education-row">
-          <div class="rr-education-row__intro"><p class="rr-education-eyebrow">Rooted in Tradition</p><h2 id="rr-education-teacher-title"><?php echo esc_html($teacher_title); ?></h2></div>
+          <div class="rr-education-row__intro"><p class="rr-eyebrow rr-education-eyebrow">Rooted in Tradition</p><h2 id="rr-education-teacher-title"><?php echo esc_html($teacher_title); ?></h2></div>
           <div class="rr-education-row__content">
             <?php foreach ($teacher_paragraphs as $paragraph) : ?><p><?php echo esc_html($paragraph); ?></p><?php endforeach; ?>
             <a class="rr-education-button" href="<?php echo esc_url($teacher_link_url); ?>"><?php echo esc_html($teacher_link_label); ?></a>
@@ -368,7 +368,7 @@ if ($kind === 'jyotish') {
 
     <section class="rr-education-section" id="guidance" aria-labelledby="rr-education-guidance-title">
       <div class="rr-education-container rr-education-row">
-        <div class="rr-education-row__intro"><p class="rr-education-eyebrow"><?php echo $kind === 'jyotish' ? 'Your Educational Journey' : 'Course guidance'; ?></p><h2 id="rr-education-guidance-title"><?php echo esc_html($guidance_title); ?></h2><p><?php echo esc_html($guidance_description); ?></p></div>
+        <div class="rr-education-row__intro"><p class="rr-eyebrow rr-education-eyebrow"><?php echo $kind === 'jyotish' ? 'Your Educational Journey' : 'Course guidance'; ?></p><h2 id="rr-education-guidance-title"><?php echo esc_html($guidance_title); ?></h2><p><?php echo esc_html($guidance_description); ?></p></div>
         <div class="rr-education-row__content">
           <?php get_template_part('template-parts/education/forms', null, ['form' => $guidance_form, 'submit_label' => $guidance_submit]); ?>
         </div>
@@ -377,7 +377,7 @@ if ($kind === 'jyotish') {
 
     <section class="rr-education-enrol <?php echo $kind === 'jyotish' ? 'rr-education-enrol--jyotish' : ''; ?>" aria-labelledby="rr-education-enrol-title">
       <div class="rr-education-container rr-education-row">
-        <div class="rr-education-row__intro"><p class="rr-education-eyebrow"><?php echo $kind === 'jyotish' ? 'Online Astrology Classes' : 'Enrolment'; ?></p><h2 id="rr-education-enrol-title"><?php echo esc_html($enrol_title); ?></h2></div>
+        <div class="rr-education-row__intro"><p class="rr-eyebrow rr-education-eyebrow"><?php echo $kind === 'jyotish' ? 'Online Astrology Classes' : 'Enrolment'; ?></p><h2 id="rr-education-enrol-title"><?php echo esc_html($enrol_title); ?></h2></div>
         <div class="rr-education-row__content">
           <p><?php echo esc_html($enrol_description); ?></p>
           <div class="rr-education-actions">

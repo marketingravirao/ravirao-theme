@@ -102,7 +102,7 @@ $homepage_upcoming_events = get_posts([
         <div aria-hidden="true" class="hero-overlay-layer"></div>
         <div class="wrap rr-hero__inner--fill hero-grid">
             <div class="hero-copy">
-                <div class="eyebrow">DR. RAVI RAO </div>
+                <div class="rr-eyebrow rr-eyebrow--light eyebrow">DR. RAVI RAO </div>
                 <h1 class="rr-hero__title serif">Strategic Astro-Vaastu for Enterprises, Developers and Leaders Worldwide</h1>
                 <p class="hero-intro">For over 35 years, Dr. Ravi Rao has advised industrial groups, developers, entrepreneurs and business families across the globe on site, layout and timing — combining Vaastu Shastra and Jyotisha, India's classical sciences of space and time. The result: stability, profitability and lasting growth.</p>
                 <p class="hero-regions">Advising clients in India, the UAE, the UK, the USA, Canada, Australia, Africa
@@ -119,7 +119,7 @@ $homepage_upcoming_events = get_posts([
     <section class="home-film" id="home-film" aria-labelledby="home-film-title">
         <div class="wrap">
             <div class="home-film__heading">
-                <p class="eyebrow">THE FILM</p>
+                <p class="rr-eyebrow rr-eyebrow--light eyebrow">THE FILM</p>
                 <h2 class="serif" id="home-film-title">The Work, Principles and Vision</h2>
             </div>
             <div class="home-film__frame" data-playback-id="8c2ZWhMPD8YIniVI3A100f3Wf1cw9PiRiFndFgiNtlmA">
@@ -141,7 +141,7 @@ $homepage_upcoming_events = get_posts([
                     src="<?php echo esc_url($homepage_design_assets . '/ravi-rao-portrait-2.jpg'); ?>" /><span
                     class="portrait-name">Dr. Ravi Rao</span></div>
             <div>
-                <div class="eyebrow">01 / DR. RAVI RAO</div>
+                <div class="rr-eyebrow eyebrow">01 / DR. RAVI RAO</div>
                 <h2 class="serif">A legacy of wisdom, vision &amp; Astro-Vaastu excellence</h2>
                 <p class="lead">Dr. Ravi Rao advises corporate leaders, industrialists, entrepreneurs and private
                     clients in India and abroad on Astro-Vaastu, Vedic astrology and strategic decisions. He founded
@@ -162,7 +162,7 @@ $homepage_upcoming_events = get_posts([
         <div class="wrap">
             <div class="section-heading">
                 <div>
-                    <div class="eyebrow">02 / Advisory</div>
+                    <div class="rr-eyebrow eyebrow">02 / Advisory</div>
                     <h2 class="serif">Advisory for every scale of decision</h2>
                 </div>
                 <p class="lead">From an executive office to an industrial campus or a township master plan, each
@@ -260,7 +260,7 @@ $homepage_upcoming_events = get_posts([
     <section class="section method" id="method">
         <div class="wrap method-grid">
             <div>
-                <div class="eyebrow">03 / Method</div>
+                <div class="rr-eyebrow eyebrow">03 / Method</div>
                 <h2 class="serif">Space and timing, in one advisory process</h2>
                 <p class="lead">Vaastu Shastra addresses where and how a space is planned. Jyotisha (Vedic astrology)
                     addresses when key steps are taken. Dr. Rao brings both together in one practical plan.</p>
@@ -304,7 +304,7 @@ $homepage_upcoming_events = get_posts([
     <section class="section philosophy" id="philosophy">
         <div class="wrap philosophy-grid">
             <div>
-                <div class="eyebrow">04 / Philosophy</div>
+                <div class="rr-eyebrow eyebrow">04 / Philosophy</div>
                 <h2 class="serif">The five elements at the heart of Vaastu</h2>
                 <p class="lead">Vaastu Shastra governs the relationship between a building, the five elements and the
                     directions of space. A plan that follows its principles brings stability, prosperity and harmony
@@ -408,8 +408,8 @@ $homepage_upcoming_events = get_posts([
             <div class="wrap">
                 <div class="section-heading home-gallery__heading">
                     <div>
-                        <div class="eyebrow">03 / Gallery</div>
-                        <h2 class="serif" id="selected-engagements-title">The journey in <em>pictures and film</em></h2>
+                        <div class="rr-eyebrow rr-eyebrow--light eyebrow">03 / Gallery</div>
+                        <h2 class="rr-heading-accent serif" id="selected-engagements-title">The journey in <em>pictures and film</em></h2>
                     </div>
                     <p class="lead">Recent moments from Dr. Rao's work, travels and life.</p>
                 </div>
@@ -449,7 +449,7 @@ $homepage_upcoming_events = get_posts([
         <div class="wrap">
             <div class="section-heading">
                 <div>
-                    <div class="eyebrow">07 / Recognition</div>
+                    <div class="rr-eyebrow eyebrow">07 / Recognition</div>
                     <h2 class="serif">Author and a voice in the press</h2>
                 </div>
                 <p class="lead">Three books on Vaastu Shastra, mundane and sports astrology, and features in leading
@@ -531,7 +531,7 @@ $homepage_upcoming_events = get_posts([
     <section class="recognition-press" id="media">
         <div class="wrap">
             <header class="section-heading cio-section-heading" aria-labelledby="cio-section-title">
-                <p class="eyebrow">Press &amp; Publications</p>
+                <p class="rr-eyebrow rr-eyebrow--light eyebrow">Press &amp; Publications</p>
                 <h2 class="serif" id="cio-section-title">In the Media</h2>
             </header>
             <article class="cio-card">
@@ -544,7 +544,7 @@ $homepage_upcoming_events = get_posts([
                     </a>
                 </div>
                 <div class="cio-card__content">
-                    <div class="eyebrow cio-card__eyebrow">Cover Feature</div>
+                    <div class="rr-eyebrow rr-eyebrow--light eyebrow cio-card__eyebrow">Cover Feature</div>
                     <p class="cio-card__issue">The Impact Leaders 2026</p>
                     <div class="cio-card__meta">THE CIO WORLD · MARCH 2026 · ISSUE 09</div>
                     <h2 class="serif">Dr. Ravi Rao: The Cosmic Architect</h2>
@@ -587,7 +587,7 @@ $homepage_upcoming_events = get_posts([
         <div class="wrap research__wrap">
             <header class="research__heading">
                 <div class="research__heading-copy">
-                    <p class="eyebrow">08 / Research &amp; Teaching</p>
+                    <p class="rr-eyebrow eyebrow">08 / Research &amp; Teaching</p>
                     <h2 class="serif" id="research-title">A practice that also trains the next generation</h2>
                 </div>
                 <p class="research__lead">Dr. Rao teaches the methodology behind his consultations to students, architects and designers worldwide.</p>
@@ -616,7 +616,7 @@ $homepage_upcoming_events = get_posts([
         <div class="wrap">
             <div class="section-heading">
                 <div>
-                    <div class="eyebrow">09 / Journal</div>
+                    <div class="rr-eyebrow eyebrow">09 / Journal</div>
                     <h2 class="serif" id="journal-title"><?php echo !empty($homepage_upcoming_events) ? esc_html__('Latest articles & upcoming events', 'ravirao-theme') : esc_html__('Latest articles', 'ravirao-theme'); ?></h2>
                 </div>
             </div>
@@ -701,7 +701,7 @@ $homepage_upcoming_events = get_posts([
         <div class="wrap">
             <div class="section-heading">
                 <div>
-                    <div class="eyebrow">10 / Travel Calendar</div>
+                    <div class="rr-eyebrow eyebrow">10 / Travel Calendar</div>
                     <h2 class="serif" id="travel-calendar-title">Travel Calendar</h2>
                 </div>
             </div>

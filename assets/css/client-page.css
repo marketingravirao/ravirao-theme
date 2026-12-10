@@ -75,19 +75,6 @@
 
 /* Shared section heading -------------------------------------------------- */
 
-.rr-client-eyebrow {
-  color: var(--client-coral-text);
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: .16em;
-  line-height: 1.5;
-  text-transform: uppercase;
-}
-
-.rr-client-eyebrow-gold {
-  color: var(--client-gold);
-}
-
 .rr-client-section-heading {
   display: flex;
   flex-wrap: wrap;
@@ -199,30 +186,9 @@
   font-weight: 700;
 }
 
-.rr-client-hero-eyebrow {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: .16em;
-  text-transform: uppercase;
-}
-
-.rr-client-hero-eyebrow > span {
-  display: block;
-  width: 40px;
-  height: 2px;
-  background: var(--client-coral-soft);
-}
-
 .rr-client-hero h1 {
   color: #fff;
   text-wrap: balance;
-}
-
-.rr-client-hero h1 em {
-  color: var(--client-gold);
 }
 
 .rr-client-hero-description {

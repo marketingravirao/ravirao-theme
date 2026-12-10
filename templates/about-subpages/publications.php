@@ -59,7 +59,7 @@ get_header();
   <section class="rr-hero rr-publications-books rr-section-soft" aria-labelledby="rr-publications-title">
     <div class="rr-publications-books-inner rr-container">
       <header class="rr-publications-books-heading rr-reveal rr-reveal-up">
-        <p class="rr-about-dr-eyebrow">Books &amp; publications</p>
+        <p class="rr-eyebrow rr-about-dr-eyebrow">Books &amp; publications</p>
         <h1 class="rr-hero__title" id="rr-publications-title">Explore Dr. Ravi Rao’s Bestselling Books</h1>
         <p>Research and practical perspectives on astrology, sport, and Vaastu.</p>
       </header>
