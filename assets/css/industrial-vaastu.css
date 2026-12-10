@@ -46,6 +46,10 @@
   margin: 0 0 20px;
 }
 
+.industrial-vaastu h2 em {
+  color: var(--iv-coral-text);
+}
+
 .industrial-vaastu h3 {
   margin: 0 0 8px;
 }

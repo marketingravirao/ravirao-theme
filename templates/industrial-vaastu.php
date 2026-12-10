@@ -162,7 +162,7 @@ get_header();
         <figcaption>Site / Structure / Function</figcaption>
       </figure>
       <p class="rr-eyebrow industrial-vaastu__eyebrow">Industrial Vaastu / The Perspective</p>
-      <h2 class="rr-heading-accent rr-heading-accent--light" id="rr-iv-perspective">A factory is more than a building. <em>It is an interconnected system</em></h2>
+      <h2 id="rr-iv-perspective">A factory is more than a building. <em>It is an interconnected system</em></h2>
       <div class="industrial-vaastu__perspective-intro">
         <p class="industrial-vaastu__body-text industrial-vaastu__perspective-copy">Every industrial property brings
           together land, structures, machinery, materials, people and processes. In the Vaastu tradition, their

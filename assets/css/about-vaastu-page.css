@@ -681,6 +681,12 @@ html:not(.js) .rr-about-vaastu-design :is(.av, .av-i) .lp {
     line-height: 1.06;
 }
 
+.rr-about-vaastu-design .ab-cta h2 em {
+    display: block;
+    color: var(--ab-blue);
+    font-style: italic;
+}
+
 @media (max-width: 1000px) {
     .rr-about-vaastu-design .ab-hero::before {
         background: linear-gradient(180deg, rgba(23, 45, 71, 0.82), rgba(23, 45, 71, 0.66));

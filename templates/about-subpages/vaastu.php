@@ -229,7 +229,7 @@ get_header();
         <?php $render_svg('rose-blue.svg'); ?>
         <div class="ab-wrap">
             <p class="rr-eyebrow eyebrow">A timeless perspective</p>
-            <h2 class="rr-heading-accent rr-heading-accent--light serif" id="rr-vaastu-closing-title">Ancient Wisdom.<br>Spatial Harmony.<br><em>Business Prosperity.</em></h2>
+            <h2 class="serif" id="rr-vaastu-closing-title">Ancient Wisdom.<br>Spatial Harmony.<em>Business Prosperity.</em></h2>
         </div>
     </section>
 </main>

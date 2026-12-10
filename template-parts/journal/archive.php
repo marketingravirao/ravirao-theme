@@ -248,7 +248,7 @@ $rrj_press_query = $rrj_query_type('press', 3);
       <section class="rrj-section rrj-articles" id="articles" aria-labelledby="rrj-articles-title">
         <div class="rr-container">
           <div class="rrj-section-heading">
-            <div><p class="rr-eyebrow rrj-eyebrow"><?php esc_html_e('02 / Articles and news', 'ravirao-theme'); ?></p><h2 class="rr-heading-accent rr-heading-accent--light" id="rrj-articles-title"><?php esc_html_e('Insights and', 'ravirao-theme'); ?> <em><?php esc_html_e('updates', 'ravirao-theme'); ?></em></h2></div>
+            <div><p class="rr-eyebrow rrj-eyebrow"><?php esc_html_e('02 / Articles and news', 'ravirao-theme'); ?></p><h2 id="rrj-articles-title"><?php esc_html_e('Insights and', 'ravirao-theme'); ?> <em><?php esc_html_e('updates', 'ravirao-theme'); ?></em></h2></div>
             <a class="rrj-text-link" href="<?php echo esc_url($rrj_article_url); ?>"><?php esc_html_e('All articles', 'ravirao-theme'); ?> →</a>
           </div>
           <div class="rrj-articles__layout">
@@ -285,7 +285,7 @@ $rrj_press_query = $rrj_query_type('press', 3);
       <section class="rrj-section rrj-gallery" id="gallery" aria-labelledby="rrj-gallery-title">
         <div class="rr-container">
           <div class="rrj-section-heading">
-            <div><p class="rr-eyebrow rr-eyebrow--light rrj-eyebrow"><?php esc_html_e('03 / Gallery', 'ravirao-theme'); ?></p><h2 class="rr-heading-accent" id="rrj-gallery-title"><?php esc_html_e('The journey in', 'ravirao-theme'); ?> <em><?php esc_html_e('pictures and film', 'ravirao-theme'); ?></em></h2><p><?php esc_html_e('Photo albums and videos gathered over the years.', 'ravirao-theme'); ?></p></div>
+            <div><p class="rr-eyebrow rr-eyebrow--light rrj-eyebrow"><?php esc_html_e('03 / Gallery', 'ravirao-theme'); ?></p><h2 id="rrj-gallery-title"><?php esc_html_e('The journey in', 'ravirao-theme'); ?> <em><?php esc_html_e('pictures and film', 'ravirao-theme'); ?></em></h2><p><?php esc_html_e('Photo albums and videos gathered over the years.', 'ravirao-theme'); ?></p></div>
             <div class="rrj-type-links">
               <a class="rrj-text-link rrj-text-link--light" href="<?php echo esc_url(get_post_type_archive_link('gallery')); ?>"><?php esc_html_e('Explore the Gallery', 'ravirao-theme'); ?> →</a>
             </div>
@@ -304,7 +304,7 @@ $rrj_press_query = $rrj_query_type('press', 3);
       <section class="rrj-section rrj-press" id="press" aria-labelledby="rrj-press-title">
         <div class="rr-container">
           <div class="rrj-section-heading">
-            <div><p class="rr-eyebrow rrj-eyebrow"><?php esc_html_e('04 / Press and interviews', 'ravirao-theme'); ?></p><h2 class="rr-heading-accent rr-heading-accent--light" id="rrj-press-title"><?php esc_html_e('Conversations and', 'ravirao-theme'); ?> <em><?php esc_html_e('perspectives', 'ravirao-theme'); ?></em></h2></div>
+            <div><p class="rr-eyebrow rrj-eyebrow"><?php esc_html_e('04 / Press and interviews', 'ravirao-theme'); ?></p><h2 id="rrj-press-title"><?php esc_html_e('Conversations and', 'ravirao-theme'); ?> <em><?php esc_html_e('perspectives', 'ravirao-theme'); ?></em></h2></div>
             <a class="rrj-text-link" href="<?php echo esc_url($rrj_press_url); ?>"><?php esc_html_e('All press features', 'ravirao-theme'); ?> →</a>
           </div>
           <div class="rrj-press__grid">
@@ -320,7 +320,7 @@ $rrj_press_query = $rrj_query_type('press', 3);
     <section class="rrj-section rrj-calendars" id="calendars" aria-labelledby="rrj-calendar-title">
       <div class="rr-container">
         <div class="rrj-section-heading">
-          <div><p class="rr-eyebrow rrj-eyebrow"><?php esc_html_e('05 / Calendars', 'ravirao-theme'); ?></p><h2 class="rr-heading-accent rr-heading-accent--light" id="rrj-calendar-title"><?php esc_html_e('Dates and', 'ravirao-theme'); ?> <em><?php esc_html_e('journeys', 'ravirao-theme'); ?></em></h2></div>
+          <div><p class="rr-eyebrow rrj-eyebrow"><?php esc_html_e('05 / Calendars', 'ravirao-theme'); ?></p><h2 id="rrj-calendar-title"><?php esc_html_e('Dates and', 'ravirao-theme'); ?> <em><?php esc_html_e('journeys', 'ravirao-theme'); ?></em></h2></div>
         </div>
         <div class="rrj-calendar-grid">
           <a class="rrj-calendar-card" href="<?php echo esc_url(home_url('/muhurat/')); ?>">

@@ -130,7 +130,7 @@ get_header();
     <div class="residential-vaastu__container residential-vaastu__perspective-layout">
       <div class="residential-vaastu__perspective-copy">
         <p class="rr-eyebrow residential-vaastu__eyebrow">01 / The perspective</p>
-        <h2 class="rr-heading-accent rr-heading-accent--light residential-vaastu__title" id="residential-vaastu-perspective-title">A home is more than a floor plan. <em>It shapes the rhythm of daily life.</em></h2>
+        <h2 class="residential-vaastu__title" id="residential-vaastu-perspective-title">A home is more than a floor plan. <em>It shapes the rhythm of daily life.</em></h2>
         <p class="residential-vaastu__text">Every home brings together the plot, the entrance, living areas, kitchen, bedrooms and the people who live in them. In the Vaastu tradition, the orientation and arrangement of these elements are considered in relation to the purpose of each space.</p>
         <p class="residential-vaastu__text">Dr. Ravi Rao provides Residential Vaastu consultations tailored to the needs of each family and home, combining traditional spatial principles with the practical requirements of residential planning.</p>
       </div>

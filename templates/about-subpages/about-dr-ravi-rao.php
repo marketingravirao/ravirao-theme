@@ -164,7 +164,7 @@ get_header();
             <div class="ab-gal-head">
                 <div>
                     <p class="rr-eyebrow rr-eyebrow--light eyebrow">A life in practice</p>
-                    <h2 class="rr-heading-accent serif" id="rr-about-dr-albums-title">The journey <em>in pictures</em></h2>
+                    <h2 class="serif" id="rr-about-dr-albums-title">The journey <em>in pictures</em></h2>
                     <p>A growing collection of photo albums gathered over the years.</p>
                 </div>
                 <?php if ($gallery_url) : ?>
@@ -204,7 +204,7 @@ get_header();
     <section class="ab-quote" aria-labelledby="rr-about-dr-quote-title">
         <div class="ab-wrap">
             <p class="rr-eyebrow eyebrow">A guiding principle</p>
-            <h2 class="rr-heading-accent rr-heading-accent--light serif" id="rr-about-dr-quote-title">Rooted in Tradition.<br>Guided by Knowledge.<br><em>Driven by Vision.</em></h2>
+            <h2 class="serif" id="rr-about-dr-quote-title">Rooted in Tradition.<br>Guided by Knowledge.<em>Driven by Vision.</em></h2>
         </div>
     </section>
 </main>

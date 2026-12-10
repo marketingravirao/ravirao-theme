@@ -130,7 +130,7 @@ get_header();
     <div class="residential-vaastu__container residential-vaastu__perspective-layout">
       <div class="residential-vaastu__perspective-copy">
         <p class="rr-eyebrow residential-vaastu__eyebrow">01 / The perspective</p>
-        <h2 class="rr-heading-accent rr-heading-accent--light residential-vaastu__title" id="residential-vaastu-perspective-title">Business success through the harmony of <em>time and space.</em></h2>
+        <h2 class="residential-vaastu__title" id="residential-vaastu-perspective-title">Business success through the harmony of <em>time and space.</em></h2>
         <p class="residential-vaastu__text">The success of an enterprise depends upon the harmonious interaction of numerous factors. In the Vedic tradition, time, space and human activity are inseparably connected, forming the foundation upon which every enterprise is established and develops.</p>
         <p class="residential-vaastu__text">Corporate Astro-Vaastu brings together Vaastu Shastra, Vedic Astrology and Numerology. It extends beyond the physical premises to encompass the enterprise, its activities, development cycles and strategic direction. Dr. Ravi Rao provides specialized solutions to revive struggling enterprises, strengthen established businesses, increase productivity and create favourable conditions for sustained profitability and corporate growth.</p>
       </div>

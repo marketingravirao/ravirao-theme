@@ -186,6 +186,11 @@ body .ravirao-homepage h3.serif {
   max-width: 640px;
 }
 
+:where(.ravirao-homepage) .about h2 em {
+  font-style: italic;
+  font-weight: 400;
+}
+
 :where(.ravirao-homepage) .about .lead {
   max-width: 650px;
 }

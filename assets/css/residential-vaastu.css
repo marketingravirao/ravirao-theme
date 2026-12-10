@@ -161,6 +161,10 @@
   letter-spacing: -0.04em;
 }
 
+.residential-vaastu__title em {
+  color: var(--rv-coral);
+}
+
 .residential-vaastu__hero-title {
   margin: 6px 0 24px;
   color: #fff;

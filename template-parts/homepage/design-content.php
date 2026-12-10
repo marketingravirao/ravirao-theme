@@ -409,7 +409,7 @@ $homepage_upcoming_events = get_posts([
                 <div class="section-heading home-gallery__heading">
                     <div>
                         <div class="rr-eyebrow rr-eyebrow--light eyebrow">03 / Gallery</div>
-                        <h2 class="rr-heading-accent serif" id="selected-engagements-title">The journey in <em>pictures and film</em></h2>
+                        <h2 class="serif" id="selected-engagements-title">The journey in <em>pictures and film</em></h2>
                     </div>
                     <p class="lead">Recent moments from Dr. Rao's work, travels and life.</p>
                 </div>

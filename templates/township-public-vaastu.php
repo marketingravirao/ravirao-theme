@@ -130,7 +130,7 @@ get_header();
     <div class="residential-vaastu__container residential-vaastu__perspective-layout">
       <div class="residential-vaastu__perspective-copy">
         <p class="rr-eyebrow residential-vaastu__eyebrow">01 / The perspective</p>
-        <h2 class="rr-heading-accent rr-heading-accent--light residential-vaastu__title" id="residential-vaastu-perspective-title">Beyond individual buildings. <em>An integrated spatial system.</em></h2>
+        <h2 class="residential-vaastu__title" id="residential-vaastu-perspective-title">Beyond individual buildings. <em>An integrated spatial system.</em></h2>
         <p class="residential-vaastu__text">In Vaastu for Townships and Public Places, the focus of consultation extends beyond individual buildings to the entire development as an integrated spatial system — its land, architecture, infrastructure, public spaces and the relationships between them.</p>
         <p class="residential-vaastu__text">Every township or public development brings together residential and commercial buildings, road networks, open spaces, water bodies, natural landscapes and community facilities. Drawing upon over 35 years of professional experience, Dr. Ravi Rao integrates the ancient wisdom of Vaastu Shastra with contemporary master planning, architecture and urban development.</p>
       </div>

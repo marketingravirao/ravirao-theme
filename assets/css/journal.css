@@ -464,6 +464,11 @@
   text-wrap: balance;
 }
 
+.rrj-section-heading h2 em {
+  color: var(--rrj-red);
+  font-style: italic;
+}
+
 .rrj-section-heading > p,
 .rrj-section-heading > div > p:last-child {
   max-width: 620px;
@@ -778,6 +783,10 @@
 .rrj-gallery .rrj-section-heading h2,
 .rrj-gallery .rrj-section-heading > div > p:last-child {
   color: var(--rr-white);
+}
+
+.rrj-gallery .rrj-section-heading h2 em {
+  color: var(--rrj-gold-light);
 }
 
 .rrj-gallery__grid {
