@@ -132,6 +132,7 @@ add_action('wp_enqueue_scripts', function () {
             '10.7.1'
         );
         ravirao_theme_style('ravirao-theme-travel-calendar', '/assets/css/travel-calendar.css', ['ravirao-theme-homepage']);
+        ravirao_theme_script('ravirao-theme-travel-calendar', '/assets/js/travel-calendar.js');
         ravirao_theme_script('ravirao-theme-homepage', '/assets/js/homepage-design.js');
         wp_enqueue_script('leadconnector-form-embed');
     } elseif (is_page_template('templates/education.php') || is_singular('education')) {
