@@ -205,7 +205,7 @@ get_header();
               'height' => 1162,
               'edition' => "Collector's Edition, December 2020",
               'description' => 'Cover story, featured among The Most Admired Global Indians 2020',
-              'url' => home_url('/journal/passion-vista-cover-story/'),
+              'url' => get_theme_file_uri('/assets/pdf/passion-vista-pdf/passion-vista-magazine.pdf'),
               'tracking' => 'pub_press_passion_vista',
           ],
           [
@@ -216,7 +216,7 @@ get_header();
               'height' => 1105,
               'edition' => 'The Impact Leaders 2026',
               'description' => 'Cover story',
-              'url' => home_url('/journal/the-cio-world-cover-story/'),
+              'url' => get_theme_file_uri('/assets/pdf/cio-pdf/' . rawurlencode('Ravi Rao pages- CIO Journal 2026.pdf')),
               'tracking' => 'pub_press_cio_world',
           ],
       ];
