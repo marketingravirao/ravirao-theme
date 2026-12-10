@@ -73,6 +73,11 @@ function ravirao_theme_enqueue_gsap() {
     return 'ravirao-scrolltrigger';
 }
 
+function ravirao_theme_enqueue_media_viewer() {
+    ravirao_theme_style('ravirao-theme-media-viewer', '/assets/css/media-viewer.css', ['ravirao-theme-base']);
+    ravirao_theme_script('ravirao-theme-media-viewer', '/assets/js/media-viewer.js');
+}
+
 /**
  * Reviews slider (template-parts/sections/industry-testimonials.php): Swiper from cdnjs
  * plus the theme's slider styles and init script. Safe to call more than once.
@@ -117,7 +122,7 @@ add_action('wp_enqueue_scripts', function () {
 
     if (is_front_page() || is_page_template('front-page.php')) {
         ravirao_theme_style('ravirao-theme-homepage', '/assets/css/homepage-design.css', ['ravirao-theme-base']);
-        ravirao_theme_style('ravirao-theme-journal', '/assets/css/journal.css', ['ravirao-theme-homepage']);
+        ravirao_theme_enqueue_media_viewer();
         wp_enqueue_style(
             'ravirao-videojs-global',
             'https://cdn.jsdelivr.net/npm/@videojs/cdn@10.7.1/global.css',
@@ -126,7 +131,6 @@ add_action('wp_enqueue_scripts', function () {
         );
         ravirao_theme_style('ravirao-theme-travel-calendar', '/assets/css/travel-calendar.css', ['ravirao-theme-homepage']);
         ravirao_theme_script('ravirao-theme-homepage', '/assets/js/homepage-design.js');
-        ravirao_theme_script('ravirao-theme-journal', '/assets/js/journal.js');
         wp_enqueue_script('leadconnector-form-embed');
     } elseif (is_page_template('templates/education.php') || is_singular('education')) {
         ravirao_theme_style('ravirao-theme-education', '/assets/css/education.css', ['ravirao-theme-base']);
@@ -143,6 +147,7 @@ add_action('wp_enqueue_scripts', function () {
         is_tax('journal_type')
     ) {
         ravirao_theme_style('ravirao-theme-journal', '/assets/css/journal.css', ['ravirao-theme-base']);
+        ravirao_theme_enqueue_media_viewer();
         if (is_post_type_archive('journal')) {
             ravirao_theme_style('ravirao-theme-travel-calendar', '/assets/css/travel-calendar.css', ['ravirao-theme-journal']);
         }
@@ -160,29 +165,28 @@ add_action('wp_enqueue_scripts', function () {
         ])) {
             ravirao_theme_style('ravirao-theme-about-components', '/assets/css/about-components.css', ['ravirao-theme-about-subpages']);
         }
-        if (ravirao_theme_is_template([
-            'templates/about-dr-ravi-rao.php',
-            'templates/about-publications.php',
-            'templates/page-publications.php',
-        ])) {
+        $is_publications = ravirao_theme_is_template(['templates/about-publications.php', 'templates/page-publications.php']);
+        $is_profile = is_page_template('templates/about-dr-ravi-rao.php');
+        if ($is_profile || $is_publications) {
             ravirao_theme_style('ravirao-theme-homepage', '/assets/css/homepage.css', ['ravirao-theme-base']);
-        }
-        if (ravirao_theme_is_template([
-            'templates/about-dr-ravi-rao.php',
-            'templates/about-publications.php',
-            'templates/page-publications.php',
-        ])) {
             ravirao_theme_style(
-                'ravirao-theme-about-dr-ravi-rao',
-                '/assets/css/about-dr-ravi-rao.css',
+                'ravirao-theme-about-profile-layout',
+                '/assets/css/about-profile-layout.css',
                 ['ravirao-theme-about-components', 'ravirao-theme-homepage']
             );
         }
-        if (ravirao_theme_is_template(['templates/about-publications.php', 'templates/page-publications.php'])) {
+        if ($is_profile) {
+            ravirao_theme_style(
+                'ravirao-theme-about-dr-ravi-rao',
+                '/assets/css/about-dr-ravi-rao.css',
+                ['ravirao-theme-about-profile-layout']
+            );
+        }
+        if ($is_publications) {
             ravirao_theme_style(
                 'ravirao-theme-publications',
                 '/assets/css/publications.css',
-                ['ravirao-theme-base', 'ravirao-theme-about-page', 'ravirao-theme-about-subpages', 'ravirao-theme-homepage', 'ravirao-theme-about-dr-ravi-rao', 'ravirao-theme-shared-typography']
+                ['ravirao-theme-about-profile-layout', 'ravirao-theme-shared-typography']
             );
         }
         if (is_page_template('templates/about-vaastu.php')) {
@@ -227,6 +231,18 @@ add_action('wp_enqueue_scripts', function () {
     }
 
     ravirao_theme_style('ravirao-theme-shared-typography', '/assets/css/shared-typography.css', ['ravirao-theme-base']);
+});
+
+add_action('wp_enqueue_scripts', function () {
+    $post = get_queried_object();
+    if (
+        is_page_template('templates/muhurat-calendar.php') ||
+        is_singular('mc-events') ||
+        is_post_type_archive('mc-events') ||
+        ($post instanceof WP_Post && has_shortcode($post->post_content, 'my_calendar'))
+    ) {
+        ravirao_theme_style('ravirao-theme-my-calendar', '/assets/css/my-calendar.css', ['ravirao-theme-base']);
+    }
 });
 
 add_filter('body_class', function ($classes) {

@@ -2,7 +2,7 @@
 if (!defined('ABSPATH')) { exit; }
 get_header();
 ?>
-<main class="ravirao-homepage rr-about-academic-page">
+<div class="ravirao-homepage rr-about-academic-page">
   <section class="rr-hero rr-hero--full rr-academic-hero rr-section-soft" aria-labelledby="rr-academic-title">
     <div class="rr-academic-hero-inner rr-container">
       <div class="rr-academic-hero-copy rr-reveal rr-reveal-up">
@@ -43,5 +43,5 @@ get_header();
       </div>
     </div>
   </section>
-</main>
+</div>
 <?php get_footer(); ?>

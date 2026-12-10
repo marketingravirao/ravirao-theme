@@ -1337,7 +1337,7 @@ html {
   position: absolute;
   inset: 17.5%;
   border-radius: 50%;
-  background: url(../images/homepage-design/home-plan.jpg) 30% 50% / auto 130% no-repeat;
+  background: url(../images/homepage-design/home-plan.webp) 30% 50% / auto 130% no-repeat;
   box-shadow: 0 0 0 4px rgba(var(--rr-white-rgb), 0.25);
   animation: pan 26s ease-in-out infinite alternate;
 }

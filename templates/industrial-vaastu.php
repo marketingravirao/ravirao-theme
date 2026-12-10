@@ -157,7 +157,7 @@ get_header();
     aria-labelledby="rr-iv-perspective">
     <div class="industrial-vaastu__container industrial-vaastu__perspective-flow rr-reveal rr-reveal-left">
       <figure class="industrial-vaastu__feature-figure industrial-vaastu__feature-figure--portrait">
-        <img src="<?php echo esc_url(get_theme_file_uri('/assets/images/industrial-vaastu/iIndustrial-vaastu-the-Perspective-image.png')); ?>"
+        <img src="<?php echo esc_url(get_theme_file_uri('/assets/images/industrial-vaastu/iIndustrial-vaastu-the-Perspective-image.webp')); ?>"
           alt="Dr. Ravi Rao at an industrial facility" loading="lazy" width="1086" height="1448">
         <figcaption>Site / Structure / Function</figcaption>
       </figure>
@@ -212,7 +212,7 @@ get_header();
               title="<?php echo esc_attr($rr_iv_video_title ?: 'Industrial Vaastu video'); ?>" loading="lazy"
               allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe>
           <?php else: ?>
-            <video src="<?php echo esc_url($rr_iv_video_url); ?>" poster="<?php echo esc_url($rr_iv_img('hall.jpg')); ?>"
+            <video src="<?php echo esc_url($rr_iv_video_url); ?>" poster="<?php echo esc_url($rr_iv_img('hall.webp')); ?>"
               controls playsinline preload="metadata"></video>
           <?php endif; ?>
         </div>
@@ -300,7 +300,7 @@ get_header();
       <div class="industrial-vaastu__sector-grid rr-reveal-group">
         <?php
         $rr_iv_sectors = [
-          ['robots.jpg', 'Automotive Manufacturing', 'Assembly lines, production facilities, machinery and plant layouts. An efficient Vaastu layout streamlines production, reduces material wastage and improves machinery performance, supporting productivity and profitability.', 'featured'],
+          ['robots.webp', 'Automotive Manufacturing', 'Assembly lines, production facilities, machinery and plant layouts. An efficient Vaastu layout streamlines production, reduces material wastage and improves machinery performance, supporting productivity and profitability.', 'featured'],
           ['https://rrstaging.ravirao.com/wp-content/uploads/2026/11/Pharma-scaled.jpg', 'Pharmaceutical Industry', 'Manufacturing units, laboratories, storage and utility zones. From raw materials to packaging, proper Vaastu ensures a harmonious working environment and supports efficiency, safety, quality and profitability.', 'vertical'],
           ['https://rrstaging.ravirao.com/wp-content/uploads/2026/11/textile-scaled.jpg', 'Textile Manufacturing', 'Textile mills, processing units, machinery and material flow. Vaastu-compliant entrances, layouts and machinery placement improve workflow, increase output and minimize breakdowns for consistent productivity.'],
           ['https://rrstaging.ravirao.com/wp-content/uploads/2026/11/Food-scaled.jpg', 'Food Processing', 'Processing facilities, storage areas and production infrastructure. Proper Vaastu planning enhances cleanliness, hygiene and efficiency, supporting employee well-being, product quality and profitability.', 'tinted'],

@@ -126,20 +126,18 @@ get_header();
   ]);
   ?>
 
-  <section class="residential-vaastu__section residential-vaastu__perspective" aria-labelledby="residential-vaastu-perspective-title">
-    <div class="residential-vaastu__container residential-vaastu__perspective-layout">
-      <div class="residential-vaastu__perspective-copy">
-        <p class="rr-eyebrow residential-vaastu__eyebrow">01 / The perspective</p>
-        <h2 class="residential-vaastu__title" id="residential-vaastu-perspective-title">A home is more than a floor plan. <em>It shapes the rhythm of daily life.</em></h2>
-        <p class="residential-vaastu__text">Every home brings together the plot, the entrance, living areas, kitchen, bedrooms and the people who live in them. In the Vaastu tradition, the orientation and arrangement of these elements are considered in relation to the purpose of each space.</p>
-        <p class="residential-vaastu__text">Dr. Ravi Rao provides Residential Vaastu consultations tailored to the needs of each family and home, combining traditional spatial principles with the practical requirements of residential planning.</p>
-      </div>
-      <figure class="residential-vaastu__feature">
-        <img src="<?php echo esc_url($rr_rv_image('house-construction.jpg')); ?>" alt="<?php esc_attr_e('A home under construction, illustrating the importance of early planning', 'ravirao-theme'); ?>" loading="lazy" width="1500" height="1000">
-        <figcaption>PLOT <span aria-hidden="true">/</span> ENTRANCE <span aria-hidden="true">/</span> ROOMS</figcaption>
-      </figure>
-    </div>
-  </section>
+  <?php get_template_part('template-parts/sections/vaastu-perspective', null, [
+      'title' => 'A home is more than a floor plan. <em>It shapes the rhythm of daily life.</em>',
+      'paragraphs' => [
+          'Every home brings together the plot, the entrance, living areas, kitchen, bedrooms and the people who live in them. In the Vaastu tradition, the orientation and arrangement of these elements are considered in relation to the purpose of each space.',
+          'Dr. Ravi Rao provides Residential Vaastu consultations tailored to the needs of each family and home, combining traditional spatial principles with the practical requirements of residential planning.',
+      ],
+      'image' => $rr_rv_image('house-construction.webp'),
+      'alt' => __('A home under construction, illustrating the importance of early planning', 'ravirao-theme'),
+      'width' => 1500,
+      'height' => 1000,
+      'caption' => 'PLOT <span aria-hidden="true">/</span> ENTRANCE <span aria-hidden="true">/</span> ROOMS',
+  ]); ?>
 
   <section class="residential-vaastu__section residential-vaastu__video-section" id="residential-video" aria-labelledby="residential-vaastu-video-title">
     <div class="residential-vaastu__container">
@@ -156,11 +154,11 @@ get_header();
         </div>
       <?php elseif ($rr_rv_is_video_file) : ?>
         <div class="residential-vaastu__video">
-          <video src="<?php echo esc_url($rr_rv_video_url); ?>" poster="<?php echo esc_url($rr_rv_image('house-yellow.jpg')); ?>" controls playsinline preload="metadata"></video>
+          <video src="<?php echo esc_url($rr_rv_video_url); ?>" poster="<?php echo esc_url($rr_rv_image('house-yellow.webp')); ?>" controls playsinline preload="metadata"></video>
         </div>
       <?php else : ?>
         <div class="residential-vaastu__video residential-vaastu__video--placeholder">
-          <img src="<?php echo esc_url($rr_rv_image('house-yellow.jpg')); ?>" alt="" loading="lazy" width="1500" height="997">
+          <img src="<?php echo esc_url($rr_rv_image('house-yellow.webp')); ?>" alt="" loading="lazy" width="1500" height="997">
           <p><?php esc_html_e('Video coming soon', 'ravirao-theme'); ?></p>
         </div>
       <?php endif; ?>
@@ -217,15 +215,15 @@ get_header();
       </div>
       <div class="residential-vaastu__space-grid">
         <article class="residential-vaastu__space-card">
-          <img src="<?php echo esc_url($rr_rv_image('villa-lawn.jpg')); ?>" alt="<?php esc_attr_e('Villa surrounded by a landscaped garden', 'ravirao-theme'); ?>" loading="lazy" width="1900" height="1263">
+          <img src="<?php echo esc_url($rr_rv_image('villa-lawn.webp')); ?>" alt="<?php esc_attr_e('Villa surrounded by a landscaped garden', 'ravirao-theme'); ?>" loading="lazy" width="1900" height="1263">
           <div><h3 class="residential-vaastu__space-title">Villas &amp; Bungalows</h3><p class="residential-vaastu__space-description">Plots, entrances, gardens and the arrangement of rooms.</p></div>
         </article>
         <article class="residential-vaastu__space-card">
-          <img src="<?php echo esc_url($rr_rv_image('house-construction.jpg')); ?>" alt="<?php esc_attr_e('Residential home under construction', 'ravirao-theme'); ?>" loading="lazy" width="1500" height="1000">
+          <img src="<?php echo esc_url($rr_rv_image('house-construction.webp')); ?>" alt="<?php esc_attr_e('Residential home under construction', 'ravirao-theme'); ?>" loading="lazy" width="1500" height="1000">
           <div><h3 class="residential-vaastu__space-title">Homes Under Construction</h3><p class="residential-vaastu__space-description">Reviewing plans and layouts before and during construction.</p></div>
         </article>
         <article class="residential-vaastu__space-card">
-          <img src="<?php echo esc_url($rr_rv_image('house-yellow.jpg')); ?>" alt="<?php esc_attr_e('Independent two-storey home', 'ravirao-theme'); ?>" loading="lazy" width="1500" height="997">
+          <img src="<?php echo esc_url($rr_rv_image('house-yellow.webp')); ?>" alt="<?php esc_attr_e('Independent two-storey home', 'ravirao-theme'); ?>" loading="lazy" width="1500" height="997">
           <div><h3 class="residential-vaastu__space-title">Independent Houses</h3><p class="residential-vaastu__space-description">Entrances, balconies, living areas and everyday spaces.</p></div>
         </article>
       </div>
@@ -242,28 +240,22 @@ get_header();
     </div>
   </section>
 
-  <section class="residential-vaastu__section residential-vaastu__section--cream residential-vaastu__approach" aria-labelledby="residential-vaastu-approach-title">
-    <div class="residential-vaastu__container residential-vaastu__approach-layout">
-      <div>
-        <p class="rr-eyebrow residential-vaastu__eyebrow">05 / The expert behind the consultation</p>
-        <h2 class="residential-vaastu__title" id="residential-vaastu-approach-title">Dr. Ravi Rao’s Approach</h2>
-        <p class="residential-vaastu__text">Dr. Ravi Rao brings traditional Vaastu principles into dialogue with the practical requirements of each home. Each consultation considers the plot, the layout, the needs of the family and the opportunities for feasible improvements.</p>
-        <ol class="residential-vaastu__steps">
-          <li><b class="residential-vaastu__step-number">01</b><div><strong class="residential-vaastu__step-title">Understand the home</strong><span class="residential-vaastu__step-description">Review the plot, layout, family needs and daily routines.</span></div></li>
-          <li><b class="residential-vaastu__step-number">02</b><div><strong class="residential-vaastu__step-title">Assess spatial organization</strong><span class="residential-vaastu__step-description">Examine orientation, entrances, rooms and their relationships.</span></div></li>
-          <li><b class="residential-vaastu__step-number">03</b><div><strong class="residential-vaastu__step-title">Develop tailored recommendations</strong><span class="residential-vaastu__step-description">Coordinate Vaastu guidance with architects and interior designers as appropriate.</span></div></li>
-        </ol>
-        <div class="residential-vaastu__expert">
-          <img src="<?php echo esc_url(get_theme_file_uri('/assets/images/homepage-design/dr-ravi-rao.jpg')); ?>" alt="<?php esc_attr_e('Dr. Ravi Rao', 'ravirao-theme'); ?>" loading="lazy" width="1000" height="1000">
-          <span>Residential Vaastu guidance shaped by the needs of each home. <a href="<?php echo esc_url(home_url('/about-dr-ravi-rao/')); ?>">About Dr. Rao</a></span>
-        </div>
-      </div>
-      <figure class="residential-vaastu__approach-visual">
-        <img src="<?php echo esc_url($rr_rv_image('villa-lawn.jpg')); ?>" alt="<?php esc_attr_e('A landscaped home reflecting thoughtful residential planning', 'ravirao-theme'); ?>" loading="lazy" width="1900" height="1263">
-        <figcaption>Guidance shaped by the needs of each home.</figcaption>
-      </figure>
-    </div>
-  </section>
+  <?php get_template_part('template-parts/sections/vaastu-approach', null, [
+      'paragraphs' => [
+          'Dr. Ravi Rao brings traditional Vaastu principles into dialogue with the practical requirements of each home. Each consultation considers the plot, the layout, the needs of the family and the opportunities for feasible improvements.',
+      ],
+      'image' => $rr_rv_image('villa-lawn.webp'),
+      'alt' => __('A landscaped home reflecting thoughtful residential planning', 'ravirao-theme'),
+      'width' => 1900,
+      'height' => 1263,
+      'caption' => 'Guidance shaped by the needs of each home.',
+      'steps' => [
+          ['Understand the home', 'Review the plot, layout, family needs and daily routines.'],
+          ['Assess spatial organization', 'Examine orientation, entrances, rooms and their relationships.'],
+          ['Develop tailored recommendations', 'Coordinate Vaastu guidance with architects and interior designers as appropriate.'],
+      ],
+      'expert' => 'Residential Vaastu guidance shaped by the needs of each home.',
+  ]); ?>
 
   <?php
   get_template_part('template-parts/sections/industry-testimonials', null, [
@@ -275,24 +267,13 @@ get_header();
   ]);
   ?>
 
-  <section class="residential-vaastu__section residential-vaastu__faq-section" aria-labelledby="residential-vaastu-faq-title">
-    <div class="residential-vaastu__container residential-vaastu__faq">
-      <p class="rr-eyebrow residential-vaastu__eyebrow">06 / Questions</p>
-      <h2 class="residential-vaastu__title" id="residential-vaastu-faq-title">Before you get in touch</h2>
-      <details class="residential-vaastu__faq-item">
-        <summary class="residential-vaastu__faq-question">Can Vaastu be applied to an apartment or a rented home?</summary>
-        <p class="residential-vaastu__faq-answer">Yes. For existing homes the consultation reviews the current arrangement and recommends practical adjustments where feasible.</p>
-      </details>
-      <details class="residential-vaastu__faq-item">
-        <summary class="residential-vaastu__faq-question">Does it replace our architect or interior designer?</summary>
-        <p class="residential-vaastu__faq-answer">No. Recommendations are coordinated with architectural and interior requirements and with your project team.</p>
-      </details>
-      <details class="residential-vaastu__faq-item">
-        <summary class="residential-vaastu__faq-question">When is the best time to involve Vaastu?</summary>
-        <p class="residential-vaastu__faq-answer">At the planning stage — plot selection and layout planning — before construction begins.</p>
-      </details>
-      <p class="residential-vaastu__faq-cta"><a class="residential-vaastu__button" href="#business-enquiry">Discuss Your Residential Project <span aria-hidden="true">→</span></a></p>
-    </div>
-  </section>
+  <?php get_template_part('template-parts/sections/vaastu-faq', null, [
+      'items' => [
+          ['Can Vaastu be applied to an apartment or a rented home?', 'Yes. For existing homes the consultation reviews the current arrangement and recommends practical adjustments where feasible.'],
+          ['Does it replace our architect or interior designer?', 'No. Recommendations are coordinated with architectural and interior requirements and with your project team.'],
+          ['When is the best time to involve Vaastu?', 'At the planning stage — plot selection and layout planning — before construction begins.'],
+      ],
+      'cta' => 'Discuss Your Residential Project',
+  ]); ?>
 </div>
 <?php get_footer(); ?>

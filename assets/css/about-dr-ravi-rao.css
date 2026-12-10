@@ -1,91 +1,3 @@
-.rr-about-dr-page {
-    --ab-blue: #3663ab;
-    --ab-navy: #101d36;
-    --ab-red: #C93A2B;
-    --ab-beige: #efebe1;
-    --ab-text: #35495e;
-    overflow: clip;
-    color: var(--ab-navy);
-    font-family: "Satoshi", sans-serif;
-}
-
-.rr-about-dr-page .ab-hero {
-    background: var(--ab-navy);
-}
-
-.rr-about-dr-page .ab-hero::before {
-    background: linear-gradient(90deg, rgba(16, 29, 54, 0.94) 0%, rgba(16, 29, 54, 0.78) 42%, rgba(16, 29, 54, 0.05) 78%);
-}
-
-.rr-about-dr-page .ab-hero-bg {
-    width: 58%;
-}
-
-.rr-about-dr-page .ab-hero-bg img {
-    object-position: 70% 40%;
-}
-
-.rr-about-dr-page .ab-hero-ornament {
-    position: absolute;
-    z-index: 1;
-    bottom: -27rem;
-    left: -20rem;
-    width: 48rem;
-    height: 48rem;
-    border: 1px solid rgba(255, 255, 255, 0.2);
-    border-radius: 50%;
-    box-shadow: 0 0 0 2rem rgba(255, 255, 255, 0.03), 0 0 0 5rem rgba(255, 255, 255, 0.025), 0 0 0 9rem rgba(255, 255, 255, 0.02);
-    pointer-events: none;
-}
-
-.rr-about-dr-page .ab-hero-grid {
-    padding-block: 4rem;
-}
-
-.rr-about-dr-page .ab-hero-copy {
-    max-width: min(720px, 62%);
-}
-
-.rr-about-dr-page .ab-hero .ab-sub {
-    max-width: 680px;
-}
-
-.rr-about-dr-page .ab-explore b {
-    color: var(--ab-red);
-    font-size: 0.6875rem;
-    letter-spacing: 0.19em;
-    text-transform: uppercase;
-}
-
-.rr-about-dr-page .ab-explore a {
-    color: var(--ab-navy);
-    font-size: 0.8125rem;
-    font-weight: 600;
-    text-decoration: none;
-    transition: color 0.2s ease;
-}
-
-.rr-about-dr-page .ab-sec.nv {
-    background: var(--ab-navy);
-    color: #fff;
-}
-
-.rr-about-dr-page .ab-sec h2 {
-    max-width: 860px;
-    margin: 0 0 1.25rem;
-    color: var(--ab-navy);
-    font-size: clamp(2.125rem, 4vw, 3.5rem);
-    line-height: 1.08;
-}
-
-.rr-about-dr-page .ab-sec.nv h2 {
-    color: #fff;
-}
-
-.rr-about-dr-page .ab-sec.nv .ab-tx p {
-    color: #e3eaf6;
-}
-
 .rr-about-dr-page .ab-vis {
     position: sticky;
     top: 6rem;
@@ -317,60 +229,6 @@
 }
 
 @media (max-width: 1000px) {
-    .rr-about-dr-page .ab-hero {
-        min-height: 75vh;
-    }
-
-    .rr-about-dr-page .ab-hero::before {
-        background: linear-gradient(180deg, rgba(16, 29, 54, 0) 38%, rgba(16, 29, 54, 0.98) 70%);
-    }
-
-    .rr-about-dr-page .ab-hero-bg {
-        position: relative;
-        top: auto;
-        right: auto;
-        bottom: auto;
-        width: 100%;
-        height: clamp(18rem, 60vw, 29rem);
-        -webkit-mask-image: linear-gradient(180deg, #000 58%, transparent 100%);
-        mask-image: linear-gradient(180deg, #000 58%, transparent 100%);
-    }
-
-    .rr-about-dr-page .ab-hero-bg img {
-        object-position: 70% 30%;
-    }
-
-    .rr-about-dr-page .ab-hero-grid {
-        min-height: 0;
-        align-items: flex-start;
-        margin-top: -2.125rem;
-        padding-block: 0 3.25rem;
-    }
-
-    .rr-about-dr-page .ab-hero-copy {
-        max-width: none;
-    }
-
-    .rr-about-dr-page .ab-hero .chip {
-        top: calc(clamp(18rem, 60vw, 29rem) - 3.875rem);
-        right: 5%;
-        bottom: auto;
-    }
-
-    .rr-about-dr-page .ab-hero-ornament {
-        right: -20rem;
-        bottom: -30rem;
-        left: auto;
-    }
-
-    .rr-about-dr-page .ab-sec {
-        padding-block: 4.25rem;
-    }
-
-    .rr-about-dr-page .ab-grid {
-        grid-template-columns: 1fr;
-    }
-
     .rr-about-dr-page .ab-vis,
     .rr-about-dr-page .ab-sec.rev .ab-vis {
         position: static;
@@ -421,23 +279,6 @@
 }
 
 @media (max-width: 640px) {
-    .rr-about-dr-page .ab-hero .chip {
-        padding: 0.5625rem 0.75rem;
-        font-size: 0.5625rem;
-    }
-
-    .rr-about-dr-page .ab-explore .ab-wrap {
-        gap: 1.25rem;
-    }
-
-    .rr-about-dr-page .ab-sec h2 {
-        margin-bottom: 2rem;
-    }
-
-    .rr-about-dr-page .ab-tx p {
-        font-size: 0.9375rem;
-    }
-
     .rr-about-dr-page .ab-gal-head h2 {
         font-size: clamp(2.125rem, 9vw, 3rem);
     }

@@ -8,10 +8,10 @@
    ========================================================================== */
 .rr-temple-vaastu-page {
   --font-body: "Satoshi", sans-serif;
-  --i-ceremony-hall: url(../images/temple-vaastu/ceremony-hall.jpg);
-  --i-chhatri: url(../images/temple-vaastu/chhatri.jpg);
-  --i-dr-rao-glow: url(../images/temple-vaastu/dr-rao-glow.jpg);
-  --i-granite-shrine: url(../images/temple-vaastu/granite-shrine.jpg);
+  --i-ceremony-hall: url(../images/temple-vaastu/ceremony-hall.webp);
+  --i-chhatri: url(../images/temple-vaastu/chhatri.webp);
+  --i-dr-rao-glow: url(../images/temple-vaastu/dr-rao-glow.webp);
+  --i-granite-shrine: url(../images/temple-vaastu/granite-shrine.webp);
   --i-hero-m-flag: url(../images/temple-vaastu/hero-m-flag.webp);
   --i-hero-m-gold: url(../images/temple-vaastu/hero-m-gold.webp);
   --i-hero-m-sun: url(../images/temple-vaastu/hero-m-sun.webp);
@@ -21,12 +21,12 @@
   --i-lotus-gold: url(../images/temple-vaastu/lotus-gold.webp);
   --i-medallion-m-ring: url(../images/temple-vaastu/medallion-m-ring.webp);
   --i-medallion-m-tri: url(../images/temple-vaastu/medallion-m-tri.webp);
-  --i-rao-ganesha: url(../images/temple-vaastu/rao-ganesha.jpg);
-  --i-rao-orange: url(../images/temple-vaastu/rao-orange.jpg);
-  --i-shrine-ganesha: url(../images/temple-vaastu/shrine-ganesha.jpg);
-  --i-temple-night: url(../images/temple-vaastu/temple-night.jpg);
+  --i-rao-ganesha: url(../images/temple-vaastu/rao-ganesha.webp);
+  --i-rao-orange: url(../images/temple-vaastu/rao-orange.webp);
+  --i-shrine-ganesha: url(../images/temple-vaastu/shrine-ganesha.webp);
+  --i-temple-night: url(../images/temple-vaastu/temple-night.webp);
   --i-trishula-glow: url(../images/temple-vaastu/trishula-glow.webp);
-  --i-trishula-grain: url(../images/temple-vaastu/trishula-grain.png);
+  --i-trishula-grain: url(../images/temple-vaastu/trishula-grain.webp);
   --i-trishula-icon-lg: url(../images/temple-vaastu/trishula-icon-lg.webp);
   --i-trishula-icon-sm: url(../images/temple-vaastu/trishula-icon-sm.webp);
   --i-trishula-m-bg: url(../images/temple-vaastu/trishula-m-bg.webp);
@@ -34,7 +34,7 @@
   --i-trishula-m-metal: url(../images/temple-vaastu/trishula-m-metal.webp);
   --i-trishula-m-sub: url(../images/temple-vaastu/trishula-m-sub.webp);
   --i-trishula-scene: url(../images/temple-vaastu/trishula-scene.webp);
-  --i-yajna: url(../images/temple-vaastu/yajna.jpg);
+  --i-yajna: url(../images/temple-vaastu/yajna.webp);
   color: #3a2113;
   background: #fffaf0;
   font: 400 16px/1.7 var(--font-body);

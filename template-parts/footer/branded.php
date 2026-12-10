@@ -101,7 +101,7 @@ if (!$rr_privacy_policy_url) {
   <div class="footer-content-v2 rr-container">
     <div class="footer-col-v2 about">
       <a class="rr-site-footer__logo" href="<?php echo esc_url(home_url('/')); ?>" aria-label="<?php echo esc_attr(get_bloginfo('name')); ?> home">
-        <img src="<?php echo esc_url(get_theme_file_uri('/assets/images/homepage-design/ravirao-logo.png')); ?>" alt="RAVIRAO" width="300" height="66">
+        <img src="<?php echo esc_url(get_theme_file_uri('/assets/images/homepage-design/ravirao-logo.webp')); ?>" alt="RAVIRAO" width="300" height="66">
       </a>
       <div class="footer-heading-v2"><span class="footer-bar-v2"></span> <span>About</span></div>
       <p>Dr. Ravi Rao is an established astrologer and Vaastu consultant with over 30 years of experience. He specializes in corporate Astro-Vaastu analysis, Vaastu for industries, and holistic guidance for organizations and individuals.</p>
@@ -161,7 +161,7 @@ if (!$rr_privacy_policy_url) {
     <div class="rr-site-footer__grid<?php echo has_nav_menu('footer_consultations') ? '' : ' rr-site-footer__grid--no-consultations'; ?>">
       <div class="rr-site-footer__brand">
         <a class="rr-site-footer__logo" href="<?php echo esc_url(home_url('/')); ?>" aria-label="<?php echo esc_attr(get_bloginfo('name')); ?> home">
-          <img src="<?php echo esc_url(get_theme_file_uri('/assets/images/homepage-design/ravirao-logo.png')); ?>" alt="RAVIRAO" width="300" height="66">
+          <img src="<?php echo esc_url(get_theme_file_uri('/assets/images/homepage-design/ravirao-logo.webp')); ?>" alt="RAVIRAO" width="300" height="66">
         </a>
         <p class="rr-site-footer__description">Specialized Astro-Vaastu guidance for businesses, industries, institutions and individuals.</p>
         <div class="rr-site-footer__follow">

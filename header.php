@@ -42,7 +42,7 @@
   <div class="container header-inner">
     <div class="site-brand">
       <a class="site-brand-logo" href="<?php echo esc_url(home_url('/')); ?>" aria-label="<?php echo esc_attr(get_bloginfo('name')); ?> home">
-        <img src="<?php echo esc_url(get_theme_file_uri('/assets/images/homepage-design/ravirao-logo.png')); ?>" alt="RAVIRAO" width="300" height="66">
+        <img src="<?php echo esc_url(get_theme_file_uri('/assets/images/homepage-design/ravirao-logo.webp')); ?>" alt="RAVIRAO" width="300" height="66">
       </a>
     </div>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
@@ -59,4 +59,4 @@
   </div>
 </header>
 </div>
-<main id="main-content" class="site-main">
+<main id="main-content" class="site-main" tabindex="-1">

@@ -9,19 +9,19 @@ $asset = static function ($path) {
 };
 
 $books = [
-    ['A Nation’s Prophecy', 'homepage-design/nations-prophecy-cover.jpg'],
-    ['Sports Astrology', 'homepage-design/sports-astrology-cover.jpg'],
-    ['Vaastu Shastra for Everyone', 'homepage-design/vaastu-for-everyone-cover.jpg'],
+    ['A Nation’s Prophecy', 'homepage-design/nations-prophecy-cover.webp'],
+    ['Sports Astrology', 'homepage-design/sports-astrology-cover.webp'],
+    ['Vaastu Shastra for Everyone', 'homepage-design/vaastu-for-everyone-cover.webp'],
 ];
 
 $gallery_url = get_post_type_archive_link('gallery');
 
 get_header();
 ?>
-<main class="ravirao-homepage rr-about-dr-page">
+<div class="ravirao-homepage rr-about-dr-page">
     <section class="rr-hero rr-hero--full ab-hero" id="top" aria-labelledby="rr-about-dr-title">
         <figure class="ab-hero-bg">
-            <img src="<?php echo esc_url($asset('about-dr-ravi-rao/about-dr-ravi-rao-hero-iamge.jpeg')); ?>"
+            <img src="<?php echo esc_url($asset('about-dr-ravi-rao/about-dr-ravi-rao-hero-iamge.webp')); ?>"
                 alt="Dr. Ravi Rao looking out over a city and the sea" fetchpriority="high">
         </figure>
         <div class="ab-hero-ornament" aria-hidden="true"></div>
@@ -60,7 +60,7 @@ get_header();
                     <p>His approach reflects an understanding that every enterprise operates as a complex system, with its own production processes, management structure, and spatial requirements. Rather than relying on standardized solutions, he develops recommendations tailored to the nature of the business, the purpose of the property, and the traditional principles of Vaastu Shastra.</p>
                 </div>
                 <figure class="ab-vis rr-reveal rr-reveal-right">
-                    <img src="<?php echo esc_url($asset('about-dr-ravi-rao/experience-control-room.jpg')); ?>"
+                    <img src="<?php echo esc_url($asset('about-dr-ravi-rao/experience-control-room.webp')); ?>"
                         alt="Dr. Ravi Rao discussing plans in a corporate control room" loading="lazy" decoding="async">
                     <figcaption>Guidance shaped by experience and the needs of each project</figcaption>
                 </figure>
@@ -81,7 +81,7 @@ get_header();
                     <p>This approach is particularly relevant to large industrial and commercial developments, where Vaastu guidance must be considered alongside technical requirements, production processes, and long-term development plans.</p>
                 </div>
                 <figure class="ab-vis rr-reveal rr-reveal-left">
-                    <img src="<?php echo esc_url($asset('about-dr-ravi-rao/02  Approach.JPG')); ?>"
+                    <img src="<?php echo esc_url($asset('about-dr-ravi-rao/02  Approach.webp')); ?>"
                         alt="Dr. Ravi Rao discussing architectural plans at a table" width="1280" height="959" loading="lazy" decoding="async">
                     <figcaption>Traditional principles in contemporary spaces</figcaption>
                 </figure>
@@ -103,7 +103,7 @@ get_header();
                     <p>Through Astro-Vaastu Research Centre, Dr. Rao continues to pursue his long-term mission: to preserve the depth and authenticity of traditional Indian disciplines while making them accessible to new generations of students and professionals around the world.</p>
                 </div>
                 <figure class="ab-vis rr-reveal rr-reveal-right">
-                    <img src="<?php echo esc_url($asset('about-dr-ravi-rao/03  Research Centre.JPG')); ?>"
+                    <img src="<?php echo esc_url($asset('about-dr-ravi-rao/03  Research Centre.webp')); ?>"
                         alt="Dr. Ravi Rao reviewing papers at his desk" width="6720" height="4480" loading="lazy" decoding="async">
                     <figcaption>Learning and sharing traditional knowledge</figcaption>
                 </figure>
@@ -131,7 +131,7 @@ get_header();
                     <p>Through his publications, research, and educational initiatives, Dr. Rao seeks to make Vaastu Shastra and Jyotisha accessible to a wider international audience while maintaining respect for their traditional principles and methodologies.</p>
                 </div>
                 <figure class="ab-vis rr-reveal rr-reveal-left">
-                    <img src="<?php echo esc_url($asset('about-dr-ravi-rao/04 Astrology & Books.JPG')); ?>"
+                    <img src="<?php echo esc_url($asset('about-dr-ravi-rao/04 Astrology & Books.webp')); ?>"
                         alt="Dr. Ravi Rao holding his book A Nation’s Prophecy" width="6000" height="4000" loading="lazy" decoding="async">
                     <figcaption>Sharing traditional knowledge through books and research</figcaption>
                 </figure>
@@ -152,7 +152,7 @@ get_header();
                     <p>His professional journey demonstrates how a deep understanding of India’s ancient disciplines can find meaningful application in the modern world of business, industry, and architecture.</p>
                 </div>
                 <figure class="ab-vis rr-reveal rr-reveal-right">
-                    <img src="<?php echo esc_url($asset('about-dr-ravi-rao/his-journey-image.jpeg')); ?>"
+                    <img src="<?php echo esc_url($asset('about-dr-ravi-rao/his-journey-image.webp')); ?>"
                         alt="Dr. Ravi Rao presenting at an industrial plant" loading="lazy" decoding="async">
                     <figcaption>Decades of professional service to business and industry</figcaption>
                 </figure>
@@ -174,27 +174,27 @@ get_header();
             </div>
             <div class="ab-mos">
                 <figure class="mo m1">
-                    <img src="<?php echo esc_url($asset('about-dr-ravi-rao/album-temple-projects.jpg')); ?>"
+                    <img src="<?php echo esc_url($asset('about-dr-ravi-rao/album-temple-projects.webp')); ?>"
                         alt="Temple projects and site visits" loading="lazy" decoding="async">
                     <figcaption class="cp">Temple Projects</figcaption>
                 </figure>
                 <figure class="mo m2">
-                    <img src="<?php echo esc_url($asset('about-dr-ravi-rao/album-vedic-scholars.jpg')); ?>"
+                    <img src="<?php echo esc_url($asset('about-dr-ravi-rao/album-vedic-scholars.webp')); ?>"
                         alt="Dr. Ravi Rao with a gathering of Vedic scholars" loading="lazy" decoding="async">
                     <figcaption class="cp">Gathering of Vedic Scholars</figcaption>
                 </figure>
                 <figure class="mo m3">
-                    <img src="<?php echo esc_url($asset('about-dr-ravi-rao/album-homa-ceremony.jpg')); ?>"
+                    <img src="<?php echo esc_url($asset('about-dr-ravi-rao/album-homa-ceremony.webp')); ?>"
                         alt="Homa ceremony" loading="lazy" decoding="async">
                     <figcaption class="cp">Homa Ceremony</figcaption>
                 </figure>
                 <figure class="mo m4">
-                    <img src="<?php echo esc_url($asset('about-dr-ravi-rao/album-ganesha-shrine.jpg')); ?>"
+                    <img src="<?php echo esc_url($asset('about-dr-ravi-rao/album-ganesha-shrine.webp')); ?>"
                         alt="Ganesha shrine" loading="lazy" decoding="async">
                     <figcaption class="cp">Ganesha Shrine</figcaption>
                 </figure>
                 <figure class="mo m5">
-                    <img src="<?php echo esc_url($asset('about-dr-ravi-rao/album-steel-plant.jpg')); ?>"
+                    <img src="<?php echo esc_url($asset('about-dr-ravi-rao/album-steel-plant.webp')); ?>"
                         alt="Dr. Ravi Rao visiting a steel plant" loading="lazy" decoding="async">
                     <figcaption class="cp">Steel Plant Visit</figcaption>
                 </figure>
@@ -208,5 +208,5 @@ get_header();
             <h2 class="serif" id="rr-about-dr-quote-title">Rooted in Tradition.<br>Guided by Knowledge.<em>Driven by Vision.</em></h2>
         </div>
     </section>
-</main>
+</div>
 <?php get_footer(); ?>

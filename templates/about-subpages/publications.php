@@ -55,7 +55,7 @@ $blogs = [
 
 get_header();
 ?>
-<main class="ravirao-homepage rr-about-publications-page">
+<div class="ravirao-homepage rr-about-publications-page">
   <section class="rr-hero rr-publications-books rr-section-soft" aria-labelledby="rr-publications-title">
     <div class="rr-publications-books-inner rr-container">
       <header class="rr-publications-books-heading rr-reveal rr-reveal-up">
@@ -131,5 +131,5 @@ get_header();
       'reveal_heading' => true,
   ]);
   ?>
-</main>
+</div>
 <?php get_footer(); ?>

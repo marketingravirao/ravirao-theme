@@ -14,7 +14,7 @@ while (have_posts()) :
       'page_id' => get_the_ID(),
       'eyebrow' => 'About Ravi Rao',
       'description' => 'Explore the people, principles and experience behind Ravi Rao’s work.',
-      'hero_image' => '/assets/images/about-dr-ravi-rao/hero-city-balcony.jpg',
+      'hero_image' => '/assets/images/about-dr-ravi-rao/hero-city-balcony.webp',
       'section_eyebrow' => 'A closer look',
       'section_title' => 'Explore the work and ideas',
       'section_description' => 'Discover more about Dr. Ravi Rao, Vaastu Shastra, publications and contributions.',

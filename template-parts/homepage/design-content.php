@@ -94,7 +94,7 @@ $homepage_upcoming_events = get_posts([
     <header class="rr-hero rr-hero--full hero hero--full-background" id="top">
         <div aria-hidden="true" class="hero-background-layer">
             <div class="hc-scene"><img alt="" width="1672" height="941" fetchpriority="high" decoding="async"
-                    src="<?php echo esc_url($homepage_design_assets . '/hero-compass-plans.jpg'); ?>" /><span
+                    src="<?php echo esc_url($homepage_design_assets . '/hero-compass-plans.webp'); ?>" /><span
                     class="hc-fx hc-plan"><i></i></span><span class="hc-fx hc-cityA"><i></i></span><span
                     class="hc-fx hc-cityB"><i></i></span><span class="hc-fx hc-cityG"><i></i></span><span
                     class="hc-fx hc-rim"><i></i></span><span class="hc-fx hc-glass"><i></i></span></div>
@@ -138,7 +138,7 @@ $homepage_upcoming_events = get_posts([
         <div class="wrap about-grid">
             <div class="about-visual"><img alt="Dr. Ravi Rao, Astro-Vaastu expert and Vedic astrologer" width="1000"
                     height="1000" loading="lazy"
-                    src="<?php echo esc_url($homepage_design_assets . '/ravi-rao-portrait-2.jpg'); ?>" /><span
+                    src="<?php echo esc_url($homepage_design_assets . '/ravi-rao-portrait-2.webp'); ?>" /><span
                     class="portrait-name">Dr. Ravi Rao</span></div>
             <div>
                 <div class="rr-eyebrow eyebrow">01 / DR. RAVI RAO</div>
@@ -172,7 +172,7 @@ $homepage_upcoming_events = get_posts([
                 <a class="service" href="<?php echo esc_url(home_url('/services/corporate-astro-vaastu/')); ?>"
                     aria-label="Corporate Astro-Vaastu for corporations" data-cta="svc_corporate">
                     <div class="pic"><img alt="Corporate office" decoding="async" loading="lazy"
-                            src="<?php echo esc_url($homepage_design_assets . '/svc-corporate-img.jpg'); ?>"></div>
+                            src="<?php echo esc_url($homepage_design_assets . '/svc-corporate-img.webp'); ?>"></div>
                     <div class="service-content">
                         <span class="service-audience">For corporations</span>
                         <h3 class="serif">Corporate Astro-Vaastu</h3>
@@ -184,7 +184,7 @@ $homepage_upcoming_events = get_posts([
                 <a class="service" href="<?php echo esc_url(home_url('/services/industrial-vaastu/')); ?>"
                     aria-label="Industrial Vaastu for manufacturers" data-cta="svc_industrial">
                     <div class="pic"><img alt="Industrial facility" decoding="async" loading="lazy"
-                            src="<?php echo esc_url($homepage_design_assets . '/svc-industrial.jpg'); ?>"></div>
+                            src="<?php echo esc_url($homepage_design_assets . '/svc-industrial.webp'); ?>"></div>
                     <div class="service-content">
                         <span class="service-audience">For manufacturers</span>
                         <h3 class="serif">Industrial Vaastu</h3>
@@ -196,7 +196,7 @@ $homepage_upcoming_events = get_posts([
                 <a class="service" href="<?php echo esc_url(home_url('/services/township-public-places-vaastu/')); ?>"
                     aria-label="Vaastu for Townships and Public Places for developers" data-cta="svc_townships">
                     <div class="pic"><img alt="Large-scale architecture" decoding="async" loading="lazy"
-                            src="<?php echo esc_url($homepage_design_assets . '/svc-townships.jpg'); ?>"></div>
+                            src="<?php echo esc_url($homepage_design_assets . '/svc-townships.webp'); ?>"></div>
                     <div class="service-content">
                         <span class="service-audience">For developers</span>
                         <h3 class="serif">Real Estate &amp; Townships</h3>
@@ -207,7 +207,7 @@ $homepage_upcoming_events = get_posts([
                 <a class="service" href="<?php echo esc_url(home_url('/services/commercial-vaastu/')); ?>"
                     aria-label="Commercial Vaastu for retail and hotels" data-cta="svc_commercial">
                     <div class="pic"><img alt="Commercial architecture" decoding="async" loading="lazy"
-                            src="<?php echo esc_url($homepage_design_assets . '/svc-commercial.jpg'); ?>"></div>
+                            src="<?php echo esc_url($homepage_design_assets . '/svc-commercial.webp'); ?>"></div>
                     <div class="service-content">
                         <span class="service-audience">For retail &amp; hotels</span>
                         <h3 class="serif">Commercial &amp; Hospitality</h3>
@@ -219,7 +219,7 @@ $homepage_upcoming_events = get_posts([
                 <a class="service" href="<?php echo esc_url(home_url('/services/residential-vaastu/')); ?>"
                     aria-label="Residential Vaastu for families" data-cta="svc_residential">
                     <div class="pic"><img alt="Modern residence" decoding="async" loading="lazy"
-                            src="<?php echo esc_url($homepage_design_assets . '/svc-residential.jpg'); ?>"></div>
+                            src="<?php echo esc_url($homepage_design_assets . '/svc-residential.webp'); ?>"></div>
                     <div class="service-content">
                         <span class="service-audience">For families</span>
                         <h3 class="serif">Private Clients</h3>
@@ -231,7 +231,7 @@ $homepage_upcoming_events = get_posts([
                 <a class="service" href="<?php echo esc_url(home_url('/services/temple-vaastu/')); ?>"
                     aria-label="Vaastu for Temples for temple trusts" data-cta="svc_temples">
                     <div class="pic"><img alt="Illustrative temple architecture" decoding="async" loading="lazy"
-                            src="<?php echo esc_url($homepage_design_assets . '/temple-space-card.JPG'); ?>"></div>
+                            src="<?php echo esc_url($homepage_design_assets . '/temple-space-card.webp'); ?>"></div>
                     <div class="service-content">
                         <span class="service-audience">For temple trusts</span>
                         <h3 class="serif">Temples &amp; Institutions</h3>
@@ -297,7 +297,7 @@ $homepage_upcoming_events = get_posts([
             </div>
             <div class="method-image"><img alt="Dr. Ravi Rao reviewing site plans with a client" width="1600"
                     height="1052" decoding="async" loading="lazy"
-                    src="<?php echo esc_url($homepage_design_assets . '/approach-consultation.jpg'); ?>" /><span
+                    src="<?php echo esc_url($homepage_design_assets . '/approach-consultation.webp'); ?>" /><span
                     class="mi-tag">Reviewing plans with a client</span></div>
         </div>
     </section>
@@ -429,7 +429,7 @@ $homepage_upcoming_events = get_posts([
                             </span>
                             <span class="home-gallery__copy">
                                 <span class="home-gallery__title"><?php echo esc_html(get_the_title()); ?></span>
-                                <span class="home-gallery__date"><?php echo esc_html(get_the_date('F Y')); ?></span>
+                                <!-- <span class="home-gallery__date"><?php echo esc_html(get_the_date('F Y')); ?></span> -->
                             </span>
                         </button>
                     <?php endwhile; ?>
@@ -462,7 +462,7 @@ $homepage_upcoming_events = get_posts([
                         <div class="book-cover-panel">
                             <a class="cover" href="<?php echo esc_url($homepage_publications_url . '#nations-prophecy'); ?>"
                                 aria-label="About the book: A Nation’s Prophecy"><img
-                                src="<?php echo esc_url($homepage_design_assets . '/book-nations-prophecy.jpg'); ?>"
+                                src="<?php echo esc_url($homepage_design_assets . '/book-nations-prophecy.webp'); ?>"
                                 alt="Cover of A Nation's Prophecy" width="429" height="570" loading="lazy"
                                 decoding="async" /></a>
                         </div>
@@ -485,7 +485,7 @@ $homepage_upcoming_events = get_posts([
                         <div class="book-cover-panel">
                             <a class="cover" href="<?php echo esc_url($homepage_publications_url . '#sports-astrology'); ?>"
                                 aria-label="About the book: Sports Astrology"><img
-                                src="<?php echo esc_url($homepage_design_assets . '/book-sports-astrology.jpg'); ?>"
+                                src="<?php echo esc_url($homepage_design_assets . '/book-sports-astrology.webp'); ?>"
                                 alt="Cover of Sports Astrology" width="435" height="573" loading="lazy"
                                 decoding="async" /></a>
                         </div>
@@ -508,7 +508,7 @@ $homepage_upcoming_events = get_posts([
                         <div class="book-cover-panel">
                             <a class="cover" href="<?php echo esc_url($homepage_publications_url . '#vaastu-for-everyone'); ?>"
                                 aria-label="About the book: Vaastu Shastra for Everyone"><img
-                                src="<?php echo esc_url($homepage_design_assets . '/book-vaastu-everyone.jpg'); ?>"
+                                src="<?php echo esc_url($homepage_design_assets . '/book-vaastu-everyone.webp'); ?>"
                                 alt="Cover of Vaastu Shastra for Everyone" width="435" height="552" loading="lazy"
                                 decoding="async" /></a>
                         </div>
@@ -538,7 +538,7 @@ $homepage_upcoming_events = get_posts([
                 <div class="cio-card__visual">
                     <a class="cio-card__cover" href="<?php echo esc_url($cio_story_url); ?>"
                         data-cta="home_cio_cover">
-                        <img src="<?php echo esc_url(get_theme_file_uri('/assets/images/homepage-design/cio-cover-photo.png')); ?>"
+                        <img src="<?php echo esc_url(get_theme_file_uri('/assets/images/homepage-design/cio-cover-photo.webp')); ?>"
                             alt="The CIO World, The Impact Leaders 2026, March issue 09, featuring Dr. Ravi Rao on the cover"
                             width="840" height="1105" loading="lazy" decoding="async" />
                     </a>

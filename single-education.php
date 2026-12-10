@@ -162,7 +162,7 @@ if ($kind === 'jyotish') {
     return;
 }
 ?>
-<main class="rr-education-page rr-education-page--<?php echo esc_attr($kind); ?>" id="main-content">
+<div class="rr-education-page rr-education-page--<?php echo esc_attr($kind); ?>">
   <section class="rr-hero rr-education-hero rr-education-hero--subpage <?php echo esc_attr($hero_size_class); ?> <?php echo $hero_is_dark ? 'rr-education-hero--dark' : 'rr-education-hero--cream'; ?>" aria-labelledby="rr-education-subpage-title">
     <div class="rr-education-hero__art" aria-hidden="true">
       <?php if ($kind === 'vaastu') : ?>
@@ -388,5 +388,5 @@ if ($kind === 'jyotish') {
       </div>
     </section>
   <?php endif; ?>
-</main>
+</div>
 <?php get_footer(); ?>

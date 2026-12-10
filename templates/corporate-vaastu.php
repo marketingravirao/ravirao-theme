@@ -126,20 +126,18 @@ get_header();
   ]);
   ?>
 
-  <section class="residential-vaastu__section residential-vaastu__perspective" aria-labelledby="residential-vaastu-perspective-title">
-    <div class="residential-vaastu__container residential-vaastu__perspective-layout">
-      <div class="residential-vaastu__perspective-copy">
-        <p class="rr-eyebrow residential-vaastu__eyebrow">01 / The perspective</p>
-        <h2 class="residential-vaastu__title" id="residential-vaastu-perspective-title">Business success through the harmony of <em>time and space.</em></h2>
-        <p class="residential-vaastu__text">The success of an enterprise depends upon the harmonious interaction of numerous factors. In the Vedic tradition, time, space and human activity are inseparably connected, forming the foundation upon which every enterprise is established and develops.</p>
-        <p class="residential-vaastu__text">Corporate Astro-Vaastu brings together Vaastu Shastra, Vedic Astrology and Numerology. It extends beyond the physical premises to encompass the enterprise, its activities, development cycles and strategic direction. Dr. Ravi Rao provides specialized solutions to revive struggling enterprises, strengthen established businesses, increase productivity and create favourable conditions for sustained profitability and corporate growth.</p>
-      </div>
-      <figure class="residential-vaastu__feature">
-        <img src="<?php echo esc_url($rr_rv_image('01  The perspective.jpg')); ?>" alt="<?php esc_attr_e('Modern corporate building viewed from below', 'ravirao-theme'); ?>" loading="lazy" width="4000" height="6000">
-        <figcaption>TIME <span aria-hidden="true">/</span> SPACE <span aria-hidden="true">/</span> ENTERPRISE</figcaption>
-      </figure>
-    </div>
-  </section>
+  <?php get_template_part('template-parts/sections/vaastu-perspective', null, [
+      'title' => 'Business success through the harmony of <em>time and space.</em>',
+      'paragraphs' => [
+          'The success of an enterprise depends upon the harmonious interaction of numerous factors. In the Vedic tradition, time, space and human activity are inseparably connected, forming the foundation upon which every enterprise is established and develops.',
+          'Corporate Astro-Vaastu brings together Vaastu Shastra, Vedic Astrology and Numerology. It extends beyond the physical premises to encompass the enterprise, its activities, development cycles and strategic direction. Dr. Ravi Rao provides specialized solutions to revive struggling enterprises, strengthen established businesses, increase productivity and create favourable conditions for sustained profitability and corporate growth.',
+      ],
+      'image' => $rr_rv_image('01  The perspective.webp'),
+      'alt' => __('Modern corporate building viewed from below', 'ravirao-theme'),
+      'width' => 4000,
+      'height' => 6000,
+      'caption' => 'TIME <span aria-hidden="true">/</span> SPACE <span aria-hidden="true">/</span> ENTERPRISE',
+  ]); ?>
 
   <section class="residential-vaastu__section residential-vaastu__video-section" id="corporate-video" aria-labelledby="residential-vaastu-video-title">
     <div class="residential-vaastu__container">
@@ -156,11 +154,11 @@ get_header();
         </div>
       <?php elseif ($rr_rv_is_video_file) : ?>
         <div class="residential-vaastu__video">
-          <video src="<?php echo esc_url($rr_rv_video_url); ?>" poster="<?php echo esc_url($rr_rv_image('Hero.jpg')); ?>" controls playsinline preload="metadata"></video>
+          <video src="<?php echo esc_url($rr_rv_video_url); ?>" poster="<?php echo esc_url($rr_rv_image('Hero.webp')); ?>" controls playsinline preload="metadata"></video>
         </div>
       <?php else : ?>
         <div class="residential-vaastu__video residential-vaastu__video--placeholder">
-          <img src="<?php echo esc_url($rr_rv_image('Hero.jpg')); ?>" alt="" loading="lazy" width="4833" height="3222">
+          <img src="<?php echo esc_url($rr_rv_image('Hero.webp')); ?>" alt="" loading="lazy" width="4833" height="3222">
           <p><?php esc_html_e('Video coming soon', 'ravirao-theme'); ?></p>
         </div>
       <?php endif; ?>
@@ -217,15 +215,15 @@ get_header();
       </div>
       <div class="residential-vaastu__space-grid">
         <article class="residential-vaastu__space-card">
-          <img src="<?php echo esc_url($rr_rv_image('New Enterprises & Business Ventures.png')); ?>" alt="<?php esc_attr_e('Modern business office interior prepared for a new enterprise', 'ravirao-theme'); ?>" loading="lazy" width="1672" height="941">
+          <img src="<?php echo esc_url($rr_rv_image('New Enterprises & Business Ventures.webp')); ?>" alt="<?php esc_attr_e('Modern business office interior prepared for a new enterprise', 'ravirao-theme'); ?>" loading="lazy" width="1672" height="941">
           <div><h3 class="residential-vaastu__space-title">New Enterprises &amp; Business Ventures</h3><p class="residential-vaastu__space-description">Establishing new businesses on a sound Astro-Vaastu foundation, supporting successful operations and future development.</p></div>
         </article>
         <article class="residential-vaastu__space-card">
-          <img src="<?php echo esc_url($rr_rv_image('Established Businesses & Corporate Groups.jpg')); ?>" alt="<?php esc_attr_e('Exterior of a modern corporate office building', 'ravirao-theme'); ?>" loading="lazy" width="4396" height="3412">
+          <img src="<?php echo esc_url($rr_rv_image('Established Businesses & Corporate Groups.webp')); ?>" alt="<?php esc_attr_e('Exterior of a modern corporate office building', 'ravirao-theme'); ?>" loading="lazy" width="4396" height="3412">
           <div><h3 class="residential-vaastu__space-title">Established Businesses &amp; Corporate Groups</h3><p class="residential-vaastu__space-description">Strengthening existing enterprises, enhancing productivity, improving performance and supporting sustained corporate growth.</p></div>
         </article>
         <article class="residential-vaastu__space-card">
-          <img src="<?php echo esc_url($rr_rv_image('Enterprises Facing Business Challenges.png')); ?>" alt="<?php esc_attr_e('Business professionals reviewing plans together', 'ravirao-theme'); ?>" loading="lazy" width="1774" height="887">
+          <img src="<?php echo esc_url($rr_rv_image('Enterprises Facing Business Challenges.webp')); ?>" alt="<?php esc_attr_e('Business professionals reviewing plans together', 'ravirao-theme'); ?>" loading="lazy" width="1774" height="887">
           <div><h3 class="residential-vaastu__space-title">Enterprises Facing Business Challenges</h3><p class="residential-vaastu__space-description">Specialized Astro-Vaastu solutions for operational difficulties, declining profitability, stagnation or significant transformation.</p></div>
         </article>
       </div>
@@ -242,29 +240,24 @@ get_header();
     </div>
   </section>
 
-  <section class="residential-vaastu__section residential-vaastu__section--cream residential-vaastu__approach" aria-labelledby="residential-vaastu-approach-title">
-    <div class="residential-vaastu__container residential-vaastu__approach-layout">
-      <div>
-        <p class="rr-eyebrow residential-vaastu__eyebrow">05 / The expert behind the consultation</p>
-        <h2 class="residential-vaastu__title" id="residential-vaastu-approach-title">Dr. Ravi Rao’s Approach</h2>
-        <p class="residential-vaastu__text">Dr. Ravi Rao combines profound knowledge of ancient Vedic sciences with extensive experience in corporate and industrial consulting.</p>
-        <p class="residential-vaastu__text">His approach is based on a comprehensive understanding of the enterprise, its physical environment, business activities, existing challenges and development objectives. Through Vaastu Shastra, Vedic Astrology and Numerology, he provides individualized solutions directed towards business revival, operational stability, increased productivity, profitability and sustainable growth.</p>
-        <ol class="residential-vaastu__steps">
-          <li><b class="residential-vaastu__step-number">01</b><div><strong class="residential-vaastu__step-title">Understand the Enterprise</strong><span class="residential-vaastu__step-description">Study the nature of the business, its existing circumstances, operational challenges and development objectives.</span></div></li>
-          <li><b class="residential-vaastu__step-number">02</b><div><strong class="residential-vaastu__step-title">Comprehensive Astro-Vaastu Assessment</strong><span class="residential-vaastu__step-description">Examine the enterprise through Vaastu Shastra, Vedic Astrology and Numerology, identifying relevant imbalances and unfavourable influences.</span></div></li>
-          <li><b class="residential-vaastu__step-number">03</b><div><strong class="residential-vaastu__step-title">Specialized Solutions &amp; Recommendations</strong><span class="residential-vaastu__step-description">Develop individualized Astro-Vaastu solutions to address imbalances, strengthen performance and support long-term prosperity.</span></div></li>
-        </ol>
-        <div class="residential-vaastu__expert">
-          <img src="<?php echo esc_url(get_theme_file_uri('/assets/images/homepage-design/dr-ravi-rao.jpg')); ?>" alt="<?php esc_attr_e('Dr. Ravi Rao', 'ravirao-theme'); ?>" loading="lazy" width="1000" height="1000">
-          <span>Comprehensive Corporate Astro-Vaastu guidance for business revival and sustainable growth. <a href="<?php echo esc_url(home_url('/about-dr-ravi-rao/')); ?>">About Dr. Ravi Rao</a></span>
-        </div>
-      </div>
-      <figure class="residential-vaastu__approach-visual">
-        <img src="<?php echo esc_url($rr_rv_image('Dr. Ravi Rao’s Approach.png')); ?>" alt="<?php esc_attr_e('Dr. Ravi Rao reviewing a site plan during a consultation', 'ravirao-theme'); ?>" loading="lazy" width="807" height="1008">
-        <figcaption>Integrated solutions for corporate stability and prosperity.</figcaption>
-      </figure>
-    </div>
-  </section>
+  <?php get_template_part('template-parts/sections/vaastu-approach', null, [
+      'paragraphs' => [
+          'Dr. Ravi Rao combines profound knowledge of ancient Vedic sciences with extensive experience in corporate and industrial consulting.',
+          'His approach is based on a comprehensive understanding of the enterprise, its physical environment, business activities, existing challenges and development objectives. Through Vaastu Shastra, Vedic Astrology and Numerology, he provides individualized solutions directed towards business revival, operational stability, increased productivity, profitability and sustainable growth.',
+      ],
+      'image' => $rr_rv_image('Dr. Ravi Rao’s Approach.webp'),
+      'alt' => __('Dr. Ravi Rao reviewing a site plan during a consultation', 'ravirao-theme'),
+      'width' => 807,
+      'height' => 1008,
+      'caption' => 'Integrated solutions for corporate stability and prosperity.',
+      'steps' => [
+          ['Understand the Enterprise', 'Study the nature of the business, its existing circumstances, operational challenges and development objectives.'],
+          ['Comprehensive Astro-Vaastu Assessment', 'Examine the enterprise through Vaastu Shastra, Vedic Astrology and Numerology, identifying relevant imbalances and unfavourable influences.'],
+          ['Specialized Solutions & Recommendations', 'Develop individualized Astro-Vaastu solutions to address imbalances, strengthen performance and support long-term prosperity.'],
+      ],
+      'expert' => 'Comprehensive Corporate Astro-Vaastu guidance for business revival and sustainable growth.',
+      'expert_link_label' => 'About Dr. Ravi Rao',
+  ]); ?>
 
   <?php
   get_template_part('template-parts/sections/industry-testimonials', null, [
@@ -276,28 +269,14 @@ get_header();
   ]);
   ?>
 
-  <section class="residential-vaastu__section residential-vaastu__faq-section" aria-labelledby="residential-vaastu-faq-title">
-    <div class="residential-vaastu__container residential-vaastu__faq">
-      <p class="rr-eyebrow residential-vaastu__eyebrow">06 / Questions</p>
-      <h2 class="residential-vaastu__title" id="residential-vaastu-faq-title">Before you get in touch</h2>
-      <details class="residential-vaastu__faq-item">
-        <summary class="residential-vaastu__faq-question">What is the difference between Corporate Astro-Vaastu and Commercial Vaastu?</summary>
-        <p class="residential-vaastu__faq-answer">Commercial Vaastu focuses primarily on the physical environment of commercial properties. Corporate Astro-Vaastu integrates Vaastu Shastra, Vedic Astrology and Numerology to address the functioning, performance and development of an enterprise as a whole.</p>
-      </details>
-      <details class="residential-vaastu__faq-item">
-        <summary class="residential-vaastu__faq-question">Can Corporate Astro-Vaastu help businesses experiencing difficulties?</summary>
-        <p class="residential-vaastu__faq-answer">Yes. Business revival is a key area of consultation. Dr. Ravi Rao identifies underlying Astro-Vaastu imbalances and provides solutions aimed at restoring stability, improving profitability and supporting recovery.</p>
-      </details>
-      <details class="residential-vaastu__faq-item">
-        <summary class="residential-vaastu__faq-question">Is Corporate Astro-Vaastu suitable for new business ventures?</summary>
-        <p class="residential-vaastu__faq-answer">Yes. Integrating Astro-Vaastu principles from the earliest stages helps establish favourable conditions for successful operations, stability and future growth.</p>
-      </details>
-      <details class="residential-vaastu__faq-item">
-        <summary class="residential-vaastu__faq-question">Can Corporate Astro-Vaastu support business expansion and diversification?</summary>
-        <p class="residential-vaastu__faq-answer">Yes. It provides specialized guidance during expansion, diversification, mergers, acquisitions and international collaborations.</p>
-      </details>
-      <p class="residential-vaastu__faq-cta"><a class="residential-vaastu__button" href="#business-enquiry">Discuss Your Business Requirements <span aria-hidden="true">→</span></a></p>
-    </div>
-  </section>
+  <?php get_template_part('template-parts/sections/vaastu-faq', null, [
+      'items' => [
+          ['What is the difference between Corporate Astro-Vaastu and Commercial Vaastu?', 'Commercial Vaastu focuses primarily on the physical environment of commercial properties. Corporate Astro-Vaastu integrates Vaastu Shastra, Vedic Astrology and Numerology to address the functioning, performance and development of an enterprise as a whole.'],
+          ['Can Corporate Astro-Vaastu help businesses experiencing difficulties?', 'Yes. Business revival is a key area of consultation. Dr. Ravi Rao identifies underlying Astro-Vaastu imbalances and provides solutions aimed at restoring stability, improving profitability and supporting recovery.'],
+          ['Is Corporate Astro-Vaastu suitable for new business ventures?', 'Yes. Integrating Astro-Vaastu principles from the earliest stages helps establish favourable conditions for successful operations, stability and future growth.'],
+          ['Can Corporate Astro-Vaastu support business expansion and diversification?', 'Yes. It provides specialized guidance during expansion, diversification, mergers, acquisitions and international collaborations.'],
+      ],
+      'cta' => 'Discuss Your Business Requirements',
+  ]); ?>
 </div>
 <?php get_footer(); ?>

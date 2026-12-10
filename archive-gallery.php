@@ -39,7 +39,7 @@ $rrj_gallery = new WP_Query([
 
 get_header();
 ?>
-<main class="rr-journal rrj-gallery-archive">
+<div class="rr-journal rrj-gallery-archive">
   <section class="rr-hero rr-hero--compact rr-hero--light rrj-hero rrj-hero--compact" aria-labelledby="rrj-gallery-title">
     <div class="rr-container rrj-hero__inner">
       <div class="rrj-hero__copy">
@@ -95,7 +95,7 @@ get_header();
     </div>
   </section>
   </div>
-</main>
+</div>
 <?php
 wp_reset_postdata();
 get_footer();

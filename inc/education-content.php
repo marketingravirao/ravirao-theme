@@ -814,38 +814,6 @@ function ravirao_education_seed_researched_children_once() {
     }
 }
 
-function ravirao_education_trash_non_section_posts_once() {
-    $cleanup_option = 'ravirao_education_non_section_posts_trashed';
-    if (get_option($cleanup_option) || !current_user_can('manage_options')) {
-        return;
-    }
-
-    $section_slugs = ['vaastu-courses', 'jyotish-courses', 'workshops-seminars'];
-    $education_posts = get_posts([
-        'post_type' => 'education',
-        'post_status' => 'any',
-        'posts_per_page' => -1,
-        'fields' => 'ids',
-    ]);
-
-    $cleanup_complete = true;
-    foreach ($education_posts as $education_post_id) {
-        $post_slug = get_post_field('post_name', $education_post_id);
-        if (in_array($post_slug, $section_slugs, true)) {
-            continue;
-        }
-
-        if (!wp_trash_post($education_post_id)) {
-            error_log(sprintf('Education cleanup could not trash post ID %d.', $education_post_id));
-            $cleanup_complete = false;
-        }
-    }
-
-    if ($cleanup_complete) {
-        update_option($cleanup_option, '1', false);
-    }
-}
-
 function ravirao_education_seed_content_once() {
     if (!current_user_can('manage_options')) {
         return;
@@ -864,7 +832,6 @@ function ravirao_education_seed_content_once() {
         'post_excerpt' => 'Single-day sessions for individuals, and seminars for teams and boards.',
     ]);
 
-    ravirao_education_trash_non_section_posts_once();
     ravirao_education_seed_researched_children_once();
 
     $rewrite_option = 'ravirao_education_hierarchical_rewrites_flushed';

@@ -7,7 +7,7 @@ require_once get_theme_file_path('/template-parts/journal/helpers.php');
 
 get_header();
 ?>
-<main class="rr-journal rrj-single">
+<div class="rr-journal rrj-single">
   <?php while (have_posts()) : the_post(); ?>
     <article <?php post_class('rrj-single__article'); ?>>
       <div class="rr-container">
@@ -29,6 +29,6 @@ get_header();
       </div>
     </article>
   <?php endwhile; ?>
-</main>
+</div>
 <?php
 get_footer();

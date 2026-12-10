@@ -59,10 +59,10 @@ $principles = [
 
 get_header();
 ?>
-<main class="ravirao-about-page rr-about-shell rr-vaastu-page rr-about-vaastu-design">
+<div class="ravirao-about-page rr-about-shell rr-vaastu-page rr-about-vaastu-design">
     <section class="rr-hero rr-hero--full ab-hero" id="top" aria-labelledby="rr-vaastu-title">
         <figure class="ab-hero-bg">
-            <img src="<?php echo esc_url($asset('hero-vaastu-site.jpg')); ?>"
+            <img src="<?php echo esc_url($asset('hero-vaastu-site.webp')); ?>"
                 alt="Dr. Ravi Rao at a building-site excavation" fetchpriority="high">
         </figure>
         <?php $render_svg('rose-light.svg'); ?>
@@ -232,5 +232,5 @@ get_header();
             <h2 class="serif" id="rr-vaastu-closing-title">Ancient Wisdom.<br>Spatial Harmony.<em>Business Prosperity.</em></h2>
         </div>
     </section>
-</main>
+</div>
 <?php get_footer(); ?>

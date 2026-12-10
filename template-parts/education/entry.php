@@ -30,7 +30,7 @@ $external_label = $item_kind === 'past-session'
     ? 'View event archive'
     : ($item_kind === 'resource' ? 'Visit learning provider' : 'View course with provider');
 ?>
-<main class="rr-education-page rr-education-page--entry" id="main-content">
+<div class="rr-education-page rr-education-page--entry">
   <section class="rr-hero rr-hero--compact rr-education-hero rr-education-hero--subpage <?php echo esc_attr($hero_theme); ?>" aria-labelledby="rr-education-entry-title">
     <div class="rr-education-hero__art" aria-hidden="true">
       <svg viewBox="0 0 620 500" fill="none"><g><rect x="1" y="1" width="198" height="198"/><path d="M1 1L199 199M199 1L1 199M100 1L199 100L100 199L1 100Z"/></g><g class="rr-education-hero__art-secondary"><rect x="1" y="1" width="178" height="178"/><path d="M20 0V180M0 20H180M40 0V180M0 40H180M60 0V180M0 60H180M80 0V180M0 80H180M100 0V180M0 100H180M120 0V180M0 120H180M140 0V180M0 140H180M160 0V180"/></g></svg>
@@ -70,4 +70,4 @@ $external_label = $item_kind === 'past-session'
       </div>
     </div>
   </section>
-</main>
+</div>

@@ -129,20 +129,18 @@ get_header();
   ]);
   ?>
 
-  <section class="residential-vaastu__section residential-vaastu__perspective" aria-labelledby="residential-vaastu-perspective-title">
-    <div class="residential-vaastu__container residential-vaastu__perspective-layout">
-      <div class="residential-vaastu__perspective-copy">
-        <p class="rr-eyebrow residential-vaastu__eyebrow">01 / The perspective</p>
-        <h2 class="residential-vaastu__title" id="residential-vaastu-perspective-title">Beyond individual buildings. <em>An integrated spatial system.</em></h2>
-        <p class="residential-vaastu__text">In Vaastu for Townships and Public Places, the focus of consultation extends beyond individual buildings to the entire development as an integrated spatial system — its land, architecture, infrastructure, public spaces and the relationships between them.</p>
-        <p class="residential-vaastu__text">Every township or public development brings together residential and commercial buildings, road networks, open spaces, water bodies, natural landscapes and community facilities. Drawing upon over 35 years of professional experience, Dr. Ravi Rao integrates the ancient wisdom of Vaastu Shastra with contemporary master planning, architecture and urban development.</p>
-      </div>
-      <figure class="residential-vaastu__feature">
-        <img src="<?php echo esc_url($rr_township_image('perspective.jpg')); ?>" alt="<?php esc_attr_e('Modern waterfront building viewed from across the water', 'ravirao-theme'); ?>" loading="lazy" width="5984" height="3989">
-        <figcaption>LAND <span aria-hidden="true">/</span> MASTER PLAN <span aria-hidden="true">/</span> COMMUNITY</figcaption>
-      </figure>
-    </div>
-  </section>
+  <?php get_template_part('template-parts/sections/vaastu-perspective', null, [
+      'title' => 'Beyond individual buildings. <em>An integrated spatial system.</em>',
+      'paragraphs' => [
+          'In Vaastu for Townships and Public Places, the focus of consultation extends beyond individual buildings to the entire development as an integrated spatial system — its land, architecture, infrastructure, public spaces and the relationships between them.',
+          'Every township or public development brings together residential and commercial buildings, road networks, open spaces, water bodies, natural landscapes and community facilities. Drawing upon over 35 years of professional experience, Dr. Ravi Rao integrates the ancient wisdom of Vaastu Shastra with contemporary master planning, architecture and urban development.',
+      ],
+      'image' => $rr_township_image('perspective.webp'),
+      'alt' => __('Modern waterfront building viewed from across the water', 'ravirao-theme'),
+      'width' => 5984,
+      'height' => 3989,
+      'caption' => 'LAND <span aria-hidden="true">/</span> MASTER PLAN <span aria-hidden="true">/</span> COMMUNITY',
+  ]); ?>
 
   <section class="residential-vaastu__section residential-vaastu__video-section" id="township-public-video" aria-labelledby="residential-vaastu-video-title">
     <div class="residential-vaastu__container">
@@ -159,11 +157,11 @@ get_header();
         </div>
       <?php elseif ($rr_rv_is_video_file) : ?>
         <div class="residential-vaastu__video">
-          <video src="<?php echo esc_url($rr_rv_video_url); ?>" poster="<?php echo esc_url($rr_rv_image('house-yellow.jpg')); ?>" controls playsinline preload="metadata"></video>
+          <video src="<?php echo esc_url($rr_rv_video_url); ?>" poster="<?php echo esc_url($rr_rv_image('house-yellow.webp')); ?>" controls playsinline preload="metadata"></video>
         </div>
       <?php else : ?>
         <div class="residential-vaastu__video residential-vaastu__video--placeholder">
-          <img src="<?php echo esc_url($rr_rv_image('house-yellow.jpg')); ?>" alt="" loading="lazy" width="1500" height="997">
+          <img src="<?php echo esc_url($rr_rv_image('house-yellow.webp')); ?>" alt="" loading="lazy" width="1500" height="997">
           <p><?php esc_html_e('Video coming soon', 'ravirao-theme'); ?></p>
         </div>
       <?php endif; ?>
@@ -220,15 +218,15 @@ get_header();
       </div>
       <div class="residential-vaastu__space-grid">
         <article class="residential-vaastu__space-card">
-          <img src="<?php echo esc_url($rr_township_image('Townships.jpg')); ?>" alt="<?php esc_attr_e('Residential township with apartment buildings and surrounding greenery', 'ravirao-theme'); ?>" loading="lazy" width="8064" height="6048">
+          <img src="<?php echo esc_url($rr_township_image('Townships.webp')); ?>" alt="<?php esc_attr_e('Residential township with apartment buildings and surrounding greenery', 'ravirao-theme'); ?>" loading="lazy" width="8064" height="6048">
           <div><h3 class="residential-vaastu__space-title">Townships &amp; Integrated Developments</h3><p class="residential-vaastu__space-description">Large-scale residential and mixed-use developments integrating housing, commercial facilities, infrastructure and community amenities.</p></div>
         </article>
         <article class="residential-vaastu__space-card">
-          <img src="<?php echo esc_url($rr_township_image('Institutional.jpg')); ?>" alt="<?php esc_attr_e('Modern glass-fronted building', 'ravirao-theme'); ?>" loading="lazy" width="5842" height="3895">
+          <img src="<?php echo esc_url($rr_township_image('Institutional.webp')); ?>" alt="<?php esc_attr_e('Modern glass-fronted building', 'ravirao-theme'); ?>" loading="lazy" width="5842" height="3895">
           <div><h3 class="residential-vaastu__space-title">Institutional &amp; Civic Complexes</h3><p class="residential-vaastu__space-description">Educational campuses, institutional developments, administrative complexes and public buildings, with consideration of their distinct functional requirements.</p></div>
         </article>
         <article class="residential-vaastu__space-card">
-          <img src="<?php echo esc_url($rr_township_image('Public places.jpg')); ?>" alt="<?php esc_attr_e('Public park with a walking path beside a pond', 'ravirao-theme'); ?>" loading="lazy" width="6000" height="4000">
+          <img src="<?php echo esc_url($rr_township_image('Public places.webp')); ?>" alt="<?php esc_attr_e('Public park with a walking path beside a pond', 'ravirao-theme'); ?>" loading="lazy" width="6000" height="4000">
           <div><h3 class="residential-vaastu__space-title">Public &amp; Community Spaces</h3><p class="residential-vaastu__space-description">Parks, public squares, recreational areas, community facilities and other shared environments designed for collective use.</p></div>
         </article>
       </div>
@@ -245,48 +243,31 @@ get_header();
     </div>
   </section>
 
-  <section class="residential-vaastu__section residential-vaastu__section--cream residential-vaastu__approach" aria-labelledby="residential-vaastu-approach-title">
-    <div class="residential-vaastu__container residential-vaastu__approach-layout">
-      <div>
-        <p class="rr-eyebrow residential-vaastu__eyebrow">05 / The expert behind the consultation</p>
-        <h2 class="residential-vaastu__title" id="residential-vaastu-approach-title">Dr. Ravi Rao’s Approach</h2>
-        <p class="residential-vaastu__text">Dr. Ravi Rao approaches each development as a distinct spatial environment, considering the characteristics of the land, the intended purpose of the project and the relationship between its individual components.</p>
-        <p class="residential-vaastu__text">His approach brings the traditional principles of Vaastu Shastra into dialogue with contemporary planning and architectural requirements, developing recommendations tailored to the specific scale, function and context of each project.</p>
-        <ol class="residential-vaastu__steps">
-          <li><b class="residential-vaastu__step-number">01</b><div><strong class="residential-vaastu__step-title">Understand the Development</strong><span class="residential-vaastu__step-description">Review the site characteristics, project vision, intended land use, development objectives and available master plans.</span></div></li>
-          <li><b class="residential-vaastu__step-number">02</b><div><strong class="residential-vaastu__step-title">Assess Spatial Organization</strong><span class="residential-vaastu__step-description">Examine orientation, functional zoning, access points, building relationships, infrastructure and the distribution of open spaces.</span></div></li>
-          <li><b class="residential-vaastu__step-number">03</b><div><strong class="residential-vaastu__step-title">Develop Tailored Recommendations</strong><span class="residential-vaastu__step-description">Provide project-specific Vaastu guidance that can be considered and coordinated with developers, architects, engineers and planning professionals.</span></div></li>
-        </ol>
-        <div class="residential-vaastu__expert">
-          <img src="<?php echo esc_url(get_theme_file_uri('/assets/images/homepage-design/dr-ravi-rao.jpg')); ?>" alt="<?php esc_attr_e('Dr. Ravi Rao', 'ravirao-theme'); ?>" loading="lazy" width="1000" height="1000">
-          <span>Traditional Vaastu wisdom applied to the complexities of contemporary development. <a href="<?php echo esc_url(home_url('/about-dr-ravi-rao/')); ?>">About Dr. Rao</a></span>
-        </div>
-      </div>
-      <figure class="residential-vaastu__approach-visual">
-        <img src="<?php echo esc_url($rr_township_image('Approach.jpg')); ?>" alt="<?php esc_attr_e('Dr. Ravi Rao writing notes at a desk', 'ravirao-theme'); ?>" loading="lazy" width="4160" height="3120">
-        <figcaption>Integrating Vaastu principles into the planning of large-scale environments.</figcaption>
-      </figure>
-    </div>
-  </section>
+  <?php get_template_part('template-parts/sections/vaastu-approach', null, [
+      'paragraphs' => [
+          'Dr. Ravi Rao approaches each development as a distinct spatial environment, considering the characteristics of the land, the intended purpose of the project and the relationship between its individual components.',
+          'His approach brings the traditional principles of Vaastu Shastra into dialogue with contemporary planning and architectural requirements, developing recommendations tailored to the specific scale, function and context of each project.',
+      ],
+      'image' => $rr_township_image('Approach.webp'),
+      'alt' => __('Dr. Ravi Rao writing notes at a desk', 'ravirao-theme'),
+      'width' => 4160,
+      'height' => 3120,
+      'caption' => 'Integrating Vaastu principles into the planning of large-scale environments.',
+      'steps' => [
+          ['Understand the Development', 'Review the site characteristics, project vision, intended land use, development objectives and available master plans.'],
+          ['Assess Spatial Organization', 'Examine orientation, functional zoning, access points, building relationships, infrastructure and the distribution of open spaces.'],
+          ['Develop Tailored Recommendations', 'Provide project-specific Vaastu guidance that can be considered and coordinated with developers, architects, engineers and planning professionals.'],
+      ],
+      'expert' => 'Traditional Vaastu wisdom applied to the complexities of contemporary development.',
+  ]); ?>
 
-  <section class="residential-vaastu__section residential-vaastu__faq-section" aria-labelledby="residential-vaastu-faq-title">
-    <div class="residential-vaastu__container residential-vaastu__faq">
-      <p class="rr-eyebrow residential-vaastu__eyebrow">06 / Questions</p>
-      <h2 class="residential-vaastu__title" id="residential-vaastu-faq-title">Before you get in touch</h2>
-      <details class="residential-vaastu__faq-item">
-        <summary class="residential-vaastu__faq-question">When is the best stage to involve Vaastu in a township development?</summary>
-        <p class="residential-vaastu__faq-answer">Ideally, consultation should begin during land selection or preliminary master planning, before major decisions concerning zoning, infrastructure and building placement are finalized.</p>
-      </details>
-      <details class="residential-vaastu__faq-item">
-        <summary class="residential-vaastu__faq-question">Can Vaastu be applied to existing townships and public spaces?</summary>
-        <p class="residential-vaastu__faq-answer">Yes. Existing developments can be assessed in relation to their current spatial organization, with recommendations based on practical feasibility and project-specific constraints.</p>
-      </details>
-      <details class="residential-vaastu__faq-item">
-        <summary class="residential-vaastu__faq-question">Does Vaastu consultation replace architectural or master planning services?</summary>
-        <p class="residential-vaastu__faq-answer">No. Vaastu consultation provides specialized spatial guidance intended to complement the work of architects, urban planners, engineers and other development professionals.</p>
-      </details>
-      <p class="residential-vaastu__faq-cta"><a class="residential-vaastu__button" href="#business-enquiry">Discuss Your Development Project <span aria-hidden="true">→</span></a></p>
-    </div>
-  </section>
+  <?php get_template_part('template-parts/sections/vaastu-faq', null, [
+      'items' => [
+          ['When is the best stage to involve Vaastu in a township development?', 'Ideally, consultation should begin during land selection or preliminary master planning, before major decisions concerning zoning, infrastructure and building placement are finalized.'],
+          ['Can Vaastu be applied to existing townships and public spaces?', 'Yes. Existing developments can be assessed in relation to their current spatial organization, with recommendations based on practical feasibility and project-specific constraints.'],
+          ['Does Vaastu consultation replace architectural or master planning services?', 'No. Vaastu consultation provides specialized spatial guidance intended to complement the work of architects, urban planners, engineers and other development professionals.'],
+      ],
+      'cta' => 'Discuss Your Development Project',
+  ]); ?>
 </div>
 <?php get_footer(); ?>

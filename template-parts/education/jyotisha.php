@@ -135,7 +135,7 @@ $latest_article_fallbacks = [
     ],
 ];
 ?>
-<main class="rr-education-page rr-education-page--jyotish rr-jyotisha" id="main-content">
+<div class="rr-education-page rr-education-page--jyotish rr-jyotisha">
   <section class="rr-hero rr-hero--full jyotisha-hero" aria-labelledby="jyotisha-hero-title">
     <?php get_template_part('template-parts/education/jyotisha-hero-art'); ?>
     <div class="jyotisha-hero__inner">
@@ -408,4 +408,4 @@ $latest_article_fallbacks = [
       </div>
     </div>
   </section>
-</main>
+</div>

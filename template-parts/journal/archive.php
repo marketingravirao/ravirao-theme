@@ -67,6 +67,7 @@ $rrj_query_type = static function ($type, $limit, $exclude = [], $featured_first
         'post_type' => 'journal',
         'post_status' => 'publish',
         'posts_per_page' => $limit,
+        'no_found_rows' => true,
         'tax_query' => [[
             'taxonomy' => 'journal_type',
             'field' => 'slug',
@@ -106,12 +107,13 @@ $rrj_gallery_query = new WP_Query([
     'post_type' => 'gallery',
     'post_status' => 'publish',
     'posts_per_page' => 9,
+    'no_found_rows' => true,
     'orderby' => ['menu_order' => 'ASC', 'date' => 'DESC'],
 ]);
 $rrj_press_query = $rrj_query_type('press', 3);
 
 ?>
-<main class="rr-journal">
+<div class="rr-journal">
   <section class="rr-hero rr-hero--full rr-hero--light rrj-hero" aria-labelledby="rrj-title">
     <div class="rr-hero__inner--fill rrj-hero__inner rr-container">
       <div class="rrj-hero__copy">
@@ -324,7 +326,7 @@ $rrj_press_query = $rrj_query_type('press', 3);
         </div>
         <div class="rrj-calendar-grid">
           <a class="rrj-calendar-card" href="<?php echo esc_url(home_url('/muhurat/')); ?>">
-              <span class="rrj-calendar-card__image"><img src="<?php echo esc_url(get_theme_file_uri('/assets/images/journal/gal-homa.jpg')); ?>" alt="" loading="lazy"></span>
+              <span class="rrj-calendar-card__image"><img src="<?php echo esc_url(get_theme_file_uri('/assets/images/journal/gal-homa.webp')); ?>" alt="" loading="lazy"></span>
             <span class="rrj-calendar-card__body"><strong><?php esc_html_e('Muhurat Calendar', 'ravirao-theme'); ?></strong><span><?php esc_html_e('Auspicious dates and timings for important beginnings, from foundation laying to new ventures.', 'ravirao-theme'); ?></span><b><?php esc_html_e('View the full calendar', 'ravirao-theme'); ?> →</b></span>
           </a>
           <?php get_template_part('template-parts/travel-calendar', null, ['anchor' => 'calendars']); ?>
@@ -333,6 +335,6 @@ $rrj_press_query = $rrj_query_type('press', 3);
     </section>
     <?php endif; ?>
   </div>
-</main>
+</div>
 <?php
 wp_reset_postdata();

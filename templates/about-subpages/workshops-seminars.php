@@ -42,7 +42,7 @@ $seminars = [
 
 get_header();
 ?>
-<main class="ravirao-homepage rr-about-workshops-page">
+<div class="ravirao-homepage rr-about-workshops-page">
   <section class="rr-workshops-section rr-section-soft" aria-labelledby="rr-workshops-title">
     <div class="rr-workshops-inner rr-container">
       <header class="rr-hero rr-workshops-heading rr-reveal rr-reveal-up">
@@ -72,5 +72,5 @@ get_header();
       </div>
     </div>
   </section>
-</main>
+</div>
 <?php get_footer(); ?>

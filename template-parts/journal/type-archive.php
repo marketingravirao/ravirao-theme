@@ -54,7 +54,7 @@ $rrj_type_query = new WP_Query([
 ]);
 
 ?>
-<main class="rr-journal rrj-type-archive">
+<div class="rr-journal rrj-type-archive">
   <section class="rr-hero rr-hero--full rr-hero--light rrj-hero" aria-labelledby="rrj-type-title">
     <div class="rr-hero__inner--fill rrj-hero__inner rr-container">
       <div class="rrj-hero__copy">
@@ -136,6 +136,6 @@ $rrj_type_query = new WP_Query([
       </div>
     </section>
   </div>
-</main>
+</div>
 <?php
 wp_reset_postdata();

@@ -9,7 +9,7 @@ if (!defined('ABSPATH')) {
 
 get_header();
 ?>
-<main class="rr-muhurat" id="main-content">
+<div class="rr-muhurat">
   <?php while (have_posts()) : the_post(); ?>
     <article <?php post_class('rr-muhurat__page'); ?>>
       <section class="rr-hero rr-hero--full rr-muhurat__hero" aria-labelledby="rr-muhurat-title">
@@ -46,6 +46,6 @@ get_header();
       </section>
     </article>
   <?php endwhile; ?>
-</main>
+</div>
 <?php
 get_footer();

@@ -67,7 +67,7 @@ get_header();
 <div class="rr-pub-page rr-about-dr-page">
   <section class="rr-hero rr-hero--full ab-hero" id="top" aria-labelledby="rr-pub-title">
     <figure class="ab-hero-bg">
-      <img src="<?php echo esc_url(get_theme_file_uri('/assets/images/homepage-design/books-author.jpg')); ?>" alt="Dr. Ravi Rao with his books A Nation's Prophecy and Sports Astrology" width="1280" height="853" fetchpriority="high">
+      <img src="<?php echo esc_url(get_theme_file_uri('/assets/images/homepage-design/books-author.webp')); ?>" alt="Dr. Ravi Rao with his books A Nation's Prophecy and Sports Astrology" width="1280" height="853" fetchpriority="high">
     </figure>
     <div class="ab-hero-ornament" aria-hidden="true"></div>
     <div class="ab-wrap rr-hero__inner--fill ab-hero-grid">
@@ -204,7 +204,7 @@ get_header();
       <ul class="rr-pub-press-grid">
         <li>
           <a class="rr-pub-press-card rr-reveal rr-reveal-up" href="<?php echo esc_url(home_url('/journal/passion-vista-cover-story/')); ?>" data-cta="pub_press_passion_vista">
-            <span class="rr-pub-press-card__image"><img src="<?php echo esc_url(get_theme_file_uri('/assets/images/homepage-design/media-passion-cover.jpg')); ?>" alt="Passion Vista, December 2020" width="1000" height="978" loading="lazy" decoding="async"></span>
+            <span class="rr-pub-press-card__image"><img src="<?php echo esc_url(get_theme_file_uri('/assets/images/homepage-design/media-passion-cover.webp')); ?>" alt="Passion Vista, December 2020" width="1000" height="978" loading="lazy" decoding="async"></span>
             <h3 class="rr-pub-press-card__title">Passion Vista</h3>
             <span class="rr-pub-press-card__meta">Collector's Edition, December 2020</span>
             <span class="rr-pub-press-card__excerpt">Cover story. Featured among The Most Admired Global Indians 2020.</span>
@@ -213,7 +213,7 @@ get_header();
         </li>
         <li>
           <div class="rr-pub-press-card rr-reveal rr-reveal-up">
-            <span class="rr-pub-press-card__image"><img src="<?php echo esc_url(get_theme_file_uri('/assets/images/homepage-design/media-whoswho-book.jpg')); ?>" alt="Who's Who of the Industries" width="1000" height="958" loading="lazy" decoding="async"></span>
+            <span class="rr-pub-press-card__image"><img src="<?php echo esc_url(get_theme_file_uri('/assets/images/homepage-design/media-whoswho-book.webp')); ?>" alt="Who's Who of the Industries" width="1000" height="958" loading="lazy" decoding="async"></span>
             <h3 class="rr-pub-press-card__title">Who's Who of the Industries</h3>
             <span class="rr-pub-press-card__excerpt">Featured in the coffee-table book of India's industry leaders.</span>
           </div>
