@@ -355,8 +355,7 @@
   background: #fff;
 }
 
-/* Logo files are 500x500 squares with generous whitespace; size the square
-   up and let the card crop the empty top/bottom. */
+/* Crop the empty canvas around each logo inside its card. */
 .rr-client-logo img {
   display: block;
   width: 140px;
@@ -364,6 +363,7 @@
   height: 140px;
   flex: none;
   object-fit: contain;
+  transform: scale(var(--client-logo-scale, 1));
 }
 
 /* Industries sheet -------------------------------------------------------- */

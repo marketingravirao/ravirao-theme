@@ -19,6 +19,18 @@ $client_logo_group_labels = [
     'overseas' => 'Overseas clients',
 ];
 
+// Enlarge artwork that has extra whitespace in its 500px logo canvas.
+$client_logo_scales =
+    array_fill_keys([11, 16, 51], 1.2)
+    + array_fill_keys([2, 6, 14, 15, 27, 28, 29, 52, 55], 1.3)
+    + array_fill_keys([3, 10, 13, 17, 30, 49], 1.45)
+    + array_fill_keys([9, 18, 19, 31, 32, 34, 42, 43, 50, 53, 54], 1.6)
+    + array_fill_keys([7, 8, 21, 23, 24, 33, 35, 36, 41, 44, 46, 47], 1.75)
+    + array_fill_keys([25, 37], 2)
+    + array_fill_keys([45], 2.25)
+    + array_fill_keys([26, 38, 39], 2.55)
+    + array_fill_keys([40], 3.2);
+
 $client_sectors = [
     [
         'id' => 'textile',
@@ -231,6 +243,11 @@ get_header();
                                 <img
                                     src="<?php echo esc_url(content_url('/uploads/2025/07/' . $logo . '.png')); ?>"
                                     alt="Logo <?php echo esc_attr((string) $logo); ?>"
+                                    width="500"
+                                    height="500"
+                                    <?php if (isset($client_logo_scales[$logo])) : ?>
+                                        style="<?php echo esc_attr('--client-logo-scale: ' . $client_logo_scales[$logo]); ?>"
+                                    <?php endif; ?>
                                     loading="lazy">
                             </figure>
                         <?php endforeach; ?>
