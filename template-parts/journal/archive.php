@@ -119,7 +119,7 @@ $rrj_press_query = $rrj_query_type('press', 3);
       <div class="rrj-hero__copy">
         <p class="rrj-breadcrumb"><a href="<?php echo esc_url(home_url('/')); ?>"><?php esc_html_e('Home', 'ravirao-theme'); ?></a><span aria-hidden="true">/</span><strong><?php esc_html_e('Journal', 'ravirao-theme'); ?></strong></p>
         <p class="rr-eyebrow rrj-eyebrow"><?php esc_html_e('Articles · News · Gallery · Press', 'ravirao-theme'); ?></p>
-        <h1 class="rr-hero__title" id="rrj-title"><?php esc_html_e('Astro-Vaastu Research Centre’s', 'ravirao-theme'); ?> <em><?php esc_html_e('Journal', 'ravirao-theme'); ?></em></h1>
+        <h1 class="rr-hero__title" id="rrj-title"><?php esc_html_e('Astro-Vaastu Research Centre’s', 'ravirao-theme'); ?> <?php esc_html_e('Journal', 'ravirao-theme'); ?></h1>
         <div class="rrj-hero__actions">
           <?php if ($rrj_filtered) : ?>
             <a class="rrj-button" href="#results"><?php esc_html_e('View search results', 'ravirao-theme'); ?></a>
@@ -303,7 +303,7 @@ $rrj_press_query = $rrj_query_type('press', 3);
     <?php wp_reset_postdata(); ?>
 
     <?php if ($rrj_press_query->have_posts()) : ?>
-      <section class="rrj-section rrj-press" id="press" aria-labelledby="rrj-press-title">
+<!--       <section class="rrj-section rrj-press" id="press" aria-labelledby="rrj-press-title">
         <div class="rr-container">
           <div class="rrj-section-heading">
             <div><p class="rr-eyebrow rrj-eyebrow"><?php esc_html_e('04 / Press and interviews', 'ravirao-theme'); ?></p><h2 id="rrj-press-title"><?php esc_html_e('Conversations and', 'ravirao-theme'); ?> <em><?php esc_html_e('perspectives', 'ravirao-theme'); ?></em></h2></div>
@@ -315,14 +315,14 @@ $rrj_press_query = $rrj_query_type('press', 3);
             <?php endwhile; ?>
           </div>
         </div>
-      </section>
+      </section> -->
     <?php endif; ?>
     <?php wp_reset_postdata(); ?>
 
     <section class="rrj-section rrj-calendars" id="calendars" aria-labelledby="rrj-calendar-title">
       <div class="rr-container">
         <div class="rrj-section-heading">
-          <div><p class="rr-eyebrow rrj-eyebrow"><?php esc_html_e('05 / Calendars', 'ravirao-theme'); ?></p><h2 id="rrj-calendar-title"><?php esc_html_e('Dates and', 'ravirao-theme'); ?> <em><?php esc_html_e('journeys', 'ravirao-theme'); ?></em></h2></div>
+          <div><p class="rr-eyebrow rrj-eyebrow"><?php esc_html_e('04 / Calendars', 'ravirao-theme'); ?></p><h2 id="rrj-calendar-title"><?php esc_html_e('Dates and', 'ravirao-theme'); ?> <em><?php esc_html_e('journeys', 'ravirao-theme'); ?></em></h2></div>
         </div>
         <div class="rrj-calendar-grid">
           <a class="rrj-calendar-card" href="<?php echo esc_url(home_url('/muhurat/')); ?>">

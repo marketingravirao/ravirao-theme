@@ -139,6 +139,7 @@
   max-width: 780px;
   color: var(--rrj-navy);
   text-wrap: balance;
+	margin-bottom:0;
 }
 
 .rrj-hero__actions {
