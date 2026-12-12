@@ -13,6 +13,13 @@ $client_logo_groups = [
     'overseas' => [1, 5, 13, 15, 34, 51, 53, 56],
 ];
 
+// Mayfair, Anil, CANPAC, Sintex, and Pixel.
+$hidden_client_logos = [1, 4, 14, 49, 54];
+
+foreach ($client_logo_groups as $region => $logos) {
+    $client_logo_groups[$region] = array_diff($logos, $hidden_client_logos);
+}
+
 $client_logo_group_labels = [
     'all' => 'All clients',
     'india' => 'India clients',
