@@ -122,10 +122,6 @@ get_header();
   </section>
 
   <?php
-  get_template_part('template-parts/sections/trusted-brands', null, [
-      'id' => 'rr-publications-clients-title',
-      'reveal_heading' => true,
-  ]);
   get_template_part('template-parts/sections/industry-testimonials', null, [
       'id' => 'rr-publications-testimonials-title',
       'reveal_heading' => true,

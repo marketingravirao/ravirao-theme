@@ -115,7 +115,6 @@ $homepage_upcoming_events = get_posts([
             </div>
         </div>
     </header>
-    <?php get_template_part('template-parts/sections/trusted-brands', null, ['variant' => 'homepage-design']); ?>
     <section class="home-film" id="home-film" aria-labelledby="home-film-title">
         <div class="wrap">
             <div class="home-film__heading">

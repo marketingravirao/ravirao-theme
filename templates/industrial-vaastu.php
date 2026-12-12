@@ -139,19 +139,6 @@ get_header();
       </div>
     </div>
   </section>
-  <?php
-  get_template_part('template-parts/sections/trusted-brands', null, [
-      'id' => 'rr-iv-clients-title',
-      'soft' => true,
-      'section_class' => 'industrial-vaastu__logo-carousel',
-      'heading_class' => 'industrial-vaastu__logo-heading',
-      'title_class' => 'industrial-vaastu__logo-title',
-      'tagline_class' => 'industrial-vaastu__logo-tagline',
-      'track_class' => 'industrial-vaastu__logo-track',
-  ]);
-  ?>
-
-
 
   <section class="industrial-vaastu__section industrial-vaastu__perspective-section"
     aria-labelledby="rr-iv-perspective">

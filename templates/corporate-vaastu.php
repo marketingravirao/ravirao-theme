@@ -112,20 +112,6 @@ get_header();
     </div>
   </section>
 
-  <?php
-  get_template_part('template-parts/sections/trusted-brands', null, [
-      'id' => 'corporate-vaastu-trusted-brands',
-      'title' => 'Trusted by Leading Brands',
-      'tagline' => 'Organizations across industries have placed their trust in Dr. Ravi Rao’s Vaastu expertise.',
-      'soft' => true,
-      'section_class' => 'residential-vaastu__trust',
-      'heading_class' => 'residential-vaastu__trust-heading',
-      'title_class' => 'residential-vaastu__trust-title',
-      'tagline_class' => 'residential-vaastu__trust-tagline',
-      'track_class' => 'residential-vaastu__trust-track',
-  ]);
-  ?>
-
   <?php get_template_part('template-parts/sections/vaastu-perspective', null, [
       'title' => 'Business success through the harmony of <em>time and space.</em>',
       'paragraphs' => [
