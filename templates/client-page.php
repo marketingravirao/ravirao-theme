@@ -29,7 +29,7 @@ $client_logo_names = [
 $client_logo_scales =
     array_fill_keys([11, 16, 51], 1.2)
     + array_fill_keys([2, 6, 14, 28, 52, 55], 1.3)
-    + array_fill_keys([3, 10, 13, 17, 27, 30, 49], 1.45)
+    + array_fill_keys([3, 10, 13, 17, 30, 49], 1.45)
     + array_fill_keys([9, 18, 19, 31, 32, 34, 42, 43, 50, 53, 54], 1.6)
     + array_fill_keys([7, 8, 21, 23, 24, 33, 35, 36, 41, 44, 46, 47], 1.75)
     + array_fill_keys([15, 29], 1.95)
@@ -246,7 +246,7 @@ get_header();
                         aria-label="<?php echo esc_attr($client_logo_group_labels[$region]); ?>"
                         <?php echo $region === 'all' ? '' : 'hidden'; ?>>
                         <?php foreach ($logos as $logo) : ?>
-                            <figure class="rr-client-logo<?php echo $logo === 27 ? ' rr-client-logo--dark' : ''; ?>">
+                            <figure class="rr-client-logo<?php echo $logo === 27 ? ' rr-client-logo--pale' : ''; ?>">
                                 <img
                                     src="<?php echo esc_url(content_url('/uploads/2025/07/' . $logo . '.png')); ?>"
                                     alt="<?php echo esc_attr($client_logo_names[$logo] ?? 'Logo ' . $logo); ?>"

@@ -355,10 +355,6 @@
   background: #fff;
 }
 
-.rr-client-logo--dark {
-  background: var(--client-blue);
-}
-
 /* Crop the empty canvas around each logo inside its card. */
 .rr-client-logo img {
   display: block;
@@ -368,6 +364,11 @@
   flex: none;
   object-fit: contain;
   transform: scale(var(--client-logo-scale, 1));
+}
+
+.rr-client-logo--pale img {
+  --client-logo-scale: 1.75;
+  filter: brightness(.32);
 }
 
 /* Industries sheet -------------------------------------------------------- */
@@ -784,6 +785,10 @@
   .rr-client-logo {
     height: 84px;
     padding: 12px;
+  }
+
+  .rr-client-logo--pale img {
+    --client-logo-scale: 1.57;
   }
 
   .rr-client-industry-list {
