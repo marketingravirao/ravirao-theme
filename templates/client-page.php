@@ -19,13 +19,20 @@ $client_logo_group_labels = [
     'overseas' => 'Overseas clients',
 ];
 
+$client_logo_names = [
+    15 => 'King Plastic Corporation',
+    27 => 'Jindal Worldwide Ltd.',
+    29 => 'Ketan Construction Limited',
+];
+
 // Enlarge artwork that has extra whitespace in its 500px logo canvas.
 $client_logo_scales =
     array_fill_keys([11, 16, 51], 1.2)
-    + array_fill_keys([2, 6, 14, 15, 27, 28, 29, 52, 55], 1.3)
-    + array_fill_keys([3, 10, 13, 17, 30, 49], 1.45)
+    + array_fill_keys([2, 6, 14, 28, 52, 55], 1.3)
+    + array_fill_keys([3, 10, 13, 17, 27, 30, 49], 1.45)
     + array_fill_keys([9, 18, 19, 31, 32, 34, 42, 43, 50, 53, 54], 1.6)
     + array_fill_keys([7, 8, 21, 23, 24, 33, 35, 36, 41, 44, 46, 47], 1.75)
+    + array_fill_keys([15, 29], 1.95)
     + array_fill_keys([25, 37], 2)
     + array_fill_keys([45], 2.25)
     + array_fill_keys([26, 38, 39], 2.55)
@@ -239,10 +246,10 @@ get_header();
                         aria-label="<?php echo esc_attr($client_logo_group_labels[$region]); ?>"
                         <?php echo $region === 'all' ? '' : 'hidden'; ?>>
                         <?php foreach ($logos as $logo) : ?>
-                            <figure class="rr-client-logo">
+                            <figure class="rr-client-logo<?php echo $logo === 27 ? ' rr-client-logo--dark' : ''; ?>">
                                 <img
                                     src="<?php echo esc_url(content_url('/uploads/2025/07/' . $logo . '.png')); ?>"
-                                    alt="Logo <?php echo esc_attr((string) $logo); ?>"
+                                    alt="<?php echo esc_attr($client_logo_names[$logo] ?? 'Logo ' . $logo); ?>"
                                     width="500"
                                     height="500"
                                     <?php if (isset($client_logo_scales[$logo])) : ?>

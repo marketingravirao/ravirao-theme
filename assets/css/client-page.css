@@ -355,6 +355,10 @@
   background: #fff;
 }
 
+.rr-client-logo--dark {
+  background: var(--client-blue);
+}
+
 /* Crop the empty canvas around each logo inside its card. */
 .rr-client-logo img {
   display: block;
