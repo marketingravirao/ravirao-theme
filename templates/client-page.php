@@ -13,8 +13,8 @@ $client_logo_groups = [
     'overseas' => [1, 5, 13, 15, 34, 51, 53, 56],
 ];
 
-// Mayfair, Anil, CANPAC, Sintex, and Pixel.
-$hidden_client_logos = [1, 4, 14, 49, 54];
+// Mayfair, Anil, CANPAC, Sintex, Pixel, and duplicates of Pipara & Co LLP (19) and SPAR (51).
+$hidden_client_logos = [1, 4, 14, 32, 49, 52, 54];
 
 foreach ($client_logo_groups as $region => $logos) {
     $client_logo_groups[$region] = array_diff($logos, $hidden_client_logos);
@@ -27,10 +27,65 @@ $client_logo_group_labels = [
 ];
 
 $client_logo_names = [
+    2 => 'Adani',
+    3 => 'R Kumar Opticians',
+    5 => 'Artee Group',
+    6 => 'Arvind',
+    7 => 'Asian Tiles World',
+    8 => 'Archit Organosys',
+    9 => 'CERA',
+    10 => 'Claris',
+    11 => 'Aava Natural Mineral Water',
+    12 => 'Havmor Ice Cream',
+    13 => 'RSA Logistics DWC LLC',
     15 => 'King Plastic Corporation',
+    16 => 'GTL Infrastructure',
+    17 => 'Mayur Wovens',
+    18 => 'Online Print & Pack Pvt. Ltd.',
+    19 => 'Pipara & Co LLP',
+    20 => 'Bora Industries Limited',
+    21 => 'Cargo Power and Infrastructure',
+    22 => 'Cello',
+    23 => 'Infinity Furniture',
+    24 => 'Necco',
+    25 => 'Cadila Pharmaceuticals Limited',
+    26 => 'Shobha Asar Fine Jewellery',
     27 => 'Jindal Worldwide Ltd.',
+    28 => 'K.M. Sugar Mills Ltd.',
     29 => 'Ketan Construction Limited',
+    30 => 'Antarc',
+    31 => 'Lux',
+    33 => 'Ramboo Colourcane Ltd.',
+    34 => 'Redstar Africa Networks',
+    35 => 'Mohan Vilaas',
+    36 => 'Prasad International Limited',
+    37 => 'Balkrishna Processing',
+    38 => 'Intech Designs',
+    39 => 'Britania',
+    40 => 'Rameswar Home Textiles',
+    41 => 'Kaushik Engineering Works',
+    42 => 'N. H. Engineers',
+    43 => 'Royal Furnishers',
+    44 => 'O2rise',
+    45 => 'Royal Infrastructure',
+    46 => 'Sakarda',
+    47 => 'Shyam Fashion',
+    48 => 'Securex',
+    50 => 'Somany Tiles & Bathware',
+    51 => 'SPAR',
+    53 => 'Sun Global',
+    55 => 'Vadilal',
+    56 => 'WPP Scangroup',
 ];
+
+// Show each tab's logos A to Z by company name.
+foreach ($client_logo_groups as $region => $logos) {
+    usort($logos, fn($a, $b) => strcasecmp(
+        $client_logo_names[$a] ?? 'Logo ' . $a,
+        $client_logo_names[$b] ?? 'Logo ' . $b
+    ));
+    $client_logo_groups[$region] = $logos;
+}
 
 // Enlarge artwork that has extra whitespace in its 500px logo canvas.
 $client_logo_scales =
