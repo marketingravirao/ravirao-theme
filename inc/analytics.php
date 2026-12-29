@@ -48,7 +48,9 @@ add_action('wp_footer', function () {
         $privacy_url = home_url('/privacy-policy/');
     }
     ?>
-<div class="rr-consent" id="rr-consent" role="dialog" aria-live="polite" aria-label="<?php esc_attr_e('Cookie consent', 'ravirao-theme'); ?>" hidden>
+<div class="rr-consent" id="rr-consent" role="dialog" aria-live="polite" aria-labelledby="rr-consent-title" hidden>
+  <p class="rr-consent__eyebrow"><?php esc_html_e('Cookies', 'ravirao-theme'); ?></p>
+  <h2 class="rr-consent__title" id="rr-consent-title"><?php esc_html_e('Your privacy matters', 'ravirao-theme'); ?></h2>
   <p class="rr-consent__text">
     <?php esc_html_e('We would like to use analytics cookies to understand how visitors use this site. They are only set if you accept.', 'ravirao-theme'); ?>
     <a href="<?php echo esc_url($privacy_url); ?>"><?php esc_html_e('Privacy Policy', 'ravirao-theme'); ?></a>
@@ -59,14 +61,22 @@ add_action('wp_footer', function () {
   </div>
 </div>
 <style>
-.rr-consent{position:fixed;left:16px;right:16px;bottom:16px;z-index:99999;max-width:560px;margin:0 auto;padding:16px 20px;background:#fff;color:#222;border-radius:8px;box-shadow:0 6px 24px rgba(0,0,0,.18);font-size:14px;line-height:1.5}
+.rr-consent{position:fixed;left:24px;bottom:24px;z-index:99999;box-sizing:border-box;width:min(420px,calc(100vw - 48px));padding:26px 28px 24px;border-top:3px solid var(--rr-coral,#c93a2b);border-radius:6px;background:linear-gradient(110deg,#3a4f6b 0%,#22354e 55%,#0e2038 100%);color:rgba(246,240,228,.86);font-family:var(--font-body,"Satoshi",sans-serif);font-size:14px;line-height:1.6;box-shadow:0 18px 48px rgba(11,31,58,.35);animation:rr-consent-in .45s cubic-bezier(.2,.7,.2,1) both}
 .rr-consent[hidden]{display:none}
-.rr-consent__text{margin:0 0 12px}
-.rr-consent__text a{color:inherit;text-decoration:underline}
-.rr-consent__actions{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
-.rr-consent__btn{cursor:pointer;padding:8px 18px;border-radius:4px;border:1px solid #222;background:#222;color:#fff;font:inherit}
-.rr-consent__btn--secondary{background:#fff;color:#222}
-.rr-consent__btn:focus-visible{outline:2px solid #b8860b;outline-offset:2px}
+.rr-consent__eyebrow{margin:0 0 6px;color:var(--rr-coral-light,#ffb2a7);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.rr-consent .rr-consent__title{margin:0 0 10px;padding:0;border:0;color:#f6f0e4;font-family:var(--font-serif,"Instrument Serif",serif)!important;font-size:30px!important;font-weight:400;letter-spacing:-.02em;line-height:1.1}
+.rr-consent__text{margin:0 0 20px}
+.rr-consent__text a{color:var(--rr-coral-light,#ffb2a7);text-decoration:underline;text-underline-offset:2px}
+.rr-consent__text a:hover{color:#fff}
+.rr-consent__actions{display:flex;gap:10px;flex-wrap:wrap}
+.rr-consent__btn{flex:1 1 0;display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin:0;padding:12px 22px;border:1px solid var(--rr-coral,#c93a2b);border-radius:4px;background:var(--rr-coral,#c93a2b);color:#fff;font-family:inherit;font-size:12px;font-weight:800;letter-spacing:.06em;line-height:1.35;text-transform:uppercase;cursor:pointer;transition:transform .2s,background-color .2s,border-color .2s,color .2s}
+.rr-consent__btn:hover{transform:translateY(-2px)}
+.rr-consent__btn--secondary{border-color:rgba(246,240,228,.45);background:transparent;color:#f6f0e4}
+.rr-consent__btn--secondary:hover{border-color:#f6f0e4;background:rgba(246,240,228,.08)}
+.rr-consent__btn:focus-visible{outline:2px solid var(--rr-coral-light,#ffb2a7);outline-offset:3px}
+@keyframes rr-consent-in{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@media (max-width:600px){.rr-consent{left:12px;right:12px;bottom:84px;width:auto;padding:22px 20px 20px}.rr-consent .rr-consent__title{font-size:26px!important}}
+@media (prefers-reduced-motion:reduce){.rr-consent{animation:none}.rr-consent__btn{transition:none}.rr-consent__btn:hover{transform:none}}
 </style>
 <script>
 (function () {
