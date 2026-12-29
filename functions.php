@@ -5,6 +5,7 @@ if (!function_exists('ravirao_journal_register_content_types')) {
     require_once get_template_directory() . '/inc/journal-content.php';
 }
 require_once get_template_directory() . '/inc/education-content.php';
+require_once get_template_directory() . '/inc/analytics.php';
 
 define('RAVIRAO_THEME_VERSION', wp_get_theme()->get('Version'));
 
