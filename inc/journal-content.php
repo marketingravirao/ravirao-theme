@@ -1066,3 +1066,23 @@ function ravirao_gallery_register_display_fields() {
     ]);
 }
 add_action('acf/init', 'ravirao_gallery_register_display_fields');
+
+/*
+ * Gallery items have no page of their own: single-gallery.php returns 404 and
+ * the cards do not link to them. Keep their addresses out of the sitemaps so
+ * Google is not sent to 404 pages. The /gallery/ archive itself stays listed.
+ */
+add_filter('wpseo_sitemap_entry', function ($url, $type, $object) {
+    if ($type === 'post' && $object instanceof WP_Post && $object->post_type === 'gallery') {
+        return false;
+    }
+    return $url;
+}, 10, 3);
+
+// Same for the WordPress core sitemap, in case Yoast's sitemap is ever turned off.
+add_filter('wp_sitemaps_posts_query_args', function ($args, $post_type) {
+    if ($post_type === 'gallery') {
+        $args['post__in'] = [0];
+    }
+    return $args;
+}, 10, 2);
