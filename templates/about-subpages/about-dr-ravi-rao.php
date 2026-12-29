@@ -29,9 +29,9 @@ get_header();
             <div class="ab-hero-copy">
                 <p class="rr-eyebrow rr-eyebrow--light eyebrow">About Dr. Ravi Rao</p>
                 <h1 id="rr-about-dr-title" class="rr-hero__title serif rr-hero-worded">Dr. Ravi Rao — A Legacy of Wisdom, Vision &amp; Astro-Vaastu Excellence</h1>
-                <p class="rr-hero__lead ab-sub">Over 30 Years of Expertise in Corporate and Industrial Astro-Vaastu, Vedic Astrology, and Strategic Business Consulting</p>
-                <p class="rr-hero__supporting-copy ab-lead">Dr. Ravi Rao is a distinguished Indian Astro-Vaastu expert, Vedic astrologer, author, and founder of Astro-Vaastu Research Centre. For more than three decades, he has advised corporate leaders, industrialists, entrepreneurs, and private clients, bringing the traditional wisdom of Vaastu Shastra and Jyotisha into the context of contemporary life and business.</p>
-                <p class="rr-hero__supporting-copy">Throughout his professional career, Dr. Rao has earned recognition for his work with corporate and industrial properties, his deep understanding of traditional disciplines, and his individualized approach to every project. His consulting practice spans diverse industries, regions of India, and international markets.</p>
+                <p class="rr-hero__lead ab-sub">35+ Years of Expertise in Corporate and Industrial Astro-Vaastu, Vedic Astrology, and Strategic Business Consulting</p>
+                <p class="rr-hero__supporting-copy ab-lead">Dr. Ravi Rao is a distinguished Indian Astro-Vaastu expert, Vedic astrologer, author, and founder of Astro-Vaastu Research Centre. For 35+ years, he has advised corporate leaders, industrialists, entrepreneurs, and private clients, bringing the traditional wisdom of Vaastu Shastra and Jyotisha into the context of contemporary life and business.</p>
+                <p class="rr-hero__supporting-copy">Throughout his professional career, Dr. Rao has earned recognition for his work with corporate and industrial properties, his deep understanding of traditional disciplines, and his individualised approach to every project. His consulting practice spans diverse industries, regions of India, and international markets.</p>
             </div>
             <span class="chip">Knowledge · Vision · Service</span>
         </div>
@@ -52,12 +52,12 @@ get_header();
     <section class="ab-sec be" id="experience" aria-labelledby="rr-about-dr-experience-title">
         <div class="ab-wrap">
             <p class="rr-eyebrow eyebrow">01 / Experience</p>
-            <h2 class="serif" id="rr-about-dr-experience-title">Over Three Decades of Experience and Trust</h2>
+            <h2 class="serif" id="rr-about-dr-experience-title">35+ Years of Experience and Trust</h2>
             <div class="ab-grid">
                 <div class="ab-tx rr-reveal rr-reveal-up">
                     <p>Dr. Rao’s professional career has been closely connected with India’s business and industrial communities. Over the years, he has advised clients across a wide range of sectors, including manufacturing, textiles, chemicals, construction, hospitality, and commercial real estate.</p>
                     <p>His expertise encompasses industrial complexes, manufacturing facilities, corporate headquarters, office environments, commercial developments, and private residences. Working alongside business owners, corporate executives, architects, and project teams, Dr. Rao provides Vaastu guidance for both new developments and existing infrastructure.</p>
-                    <p>His approach reflects an understanding that every enterprise operates as a complex system, with its own production processes, management structure, and spatial requirements. Rather than relying on standardized solutions, he develops recommendations tailored to the nature of the business, the purpose of the property, and the traditional principles of Vaastu Shastra.</p>
+                    <p>His approach reflects an understanding that every enterprise operates as a complex system, with its own production processes, management structure, and spatial requirements. Rather than relying on standardised solutions, he develops recommendations tailored to the nature of the business, the purpose of the property, and the traditional principles of Vaastu Shastra.</p>
                 </div>
                 <figure class="ab-vis rr-reveal rr-reveal-right">
                     <img src="<?php echo esc_url($asset('about-dr-ravi-rao/experience-control-room.webp')); ?>"
@@ -75,7 +75,7 @@ get_header();
             <div class="ab-grid">
                 <div class="ab-tx rr-reveal rr-reveal-up">
                     <p>For Dr. Rao, Vaastu Shastra is more than a system of architectural recommendations. It is a traditional discipline concerned with the relationship between space, human activity, and the natural order.</p>
-                    <p>His practice brings together the principles of Vaastu and the interpretative methods of Jyotisha, offering an integrated approach to understanding and organizing the built environment.</p>
+                    <p>His practice brings together the principles of Vaastu and the interpretative methods of Jyotisha, offering an integrated approach to understanding and organising the built environment.</p>
                     <p>In corporate and industrial projects, particular attention is given to building orientation, functional zoning, the positioning of production facilities, administrative spaces, executive offices, and other essential elements of infrastructure.</p>
                     <p>At the same time, Dr. Rao considers not only the traditional requirements of Vaastu but also the practical realities of business operations. His objective is to provide recommendations that can be integrated into existing architectural and operational frameworks.</p>
                     <p>This approach is particularly relevant to large industrial and commercial developments, where Vaastu guidance must be considered alongside technical requirements, production processes, and long-term development plans.</p>
@@ -117,7 +117,7 @@ get_header();
             <h2 class="serif" id="rr-about-dr-books-title">An Author and Expert in Vedic Astrology</h2>
             <div class="ab-grid">
                 <div class="ab-tx rr-reveal rr-reveal-up">
-                    <p>Dr. Rao’s professional interests extend beyond architecture and Vaastu. He is also recognized for his work in sports astrology and mundane astrology, including the analysis of sporting competitions, political developments, and events of national significance.</p>
+                    <p>Dr. Rao’s professional interests extend beyond architecture and Vaastu. He is also recognised for his work in sports astrology and mundane astrology, including the analysis of sporting competitions, political developments, and events of national significance.</p>
                     <p>His contribution to sharing traditional knowledge is reflected in his published books:</p>
                     <ul class="bk-list">
                         <?php foreach ($books as [$title, $cover]) : ?>
@@ -148,7 +148,7 @@ get_header();
                     <p>Originally from Visakhapatnam, Dr. Rao developed an early interest in astrology, numerology, and Vaastu Shastra — an interest that gradually became his life’s work.</p>
                     <p>His professional journey later brought him to Ahmedabad, one of India’s major industrial and commercial centres, where he established an extensive consulting practice and built enduring professional relationships within the business community.</p>
                     <p>Today, his work encompasses corporate consulting, traditional research, authorship, and education.</p>
-                    <p>For more than 30 years, Dr. Ravi Rao has helped clients approach important decisions through the perspective of traditional knowledge, with particular attention to individual circumstances, confidentiality, and the practical application of his recommendations.</p>
+                    <p>For 35+ years, Dr. Ravi Rao has helped clients approach important decisions through the perspective of traditional knowledge, with particular attention to individual circumstances, confidentiality, and the practical application of his recommendations.</p>
                     <p>His professional journey demonstrates how a deep understanding of India’s ancient disciplines can find meaningful application in the modern world of business, industry, and architecture.</p>
                 </div>
                 <figure class="ab-vis rr-reveal rr-reveal-right">

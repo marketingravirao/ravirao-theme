@@ -78,7 +78,7 @@ if ($kind === 'vaastu') {
         ['title' => 'Room placement', 'description' => 'Traditional room-placement principles explored through practical examples.'],
     ];
     $guidance_title = 'Interested in studying Vaastu?';
-    $guidance_description = 'Tell us which topics interest you. This demonstration form only confirms your submission on this page; it does not send or store your details.';
+    $guidance_description = 'Share your details and we will contact you by email, WhatsApp or phone.';
     $guidance_form = 'vaastu';
     $guidance_submit = 'Submit interest';
     $enrol_title = 'Looking for a current course?';
@@ -107,7 +107,7 @@ if ($kind === 'vaastu') {
     $guidance_submit = 'Request Course Guidance';
     $teacher_title = 'Dr. Ravi Rao — A Legacy of Knowledge and Teaching';
     $teacher_paragraphs = [
-        'Dr. Ravi Rao is a Vedic astrologer, Astro-Vaastu consultant, author, educator and founder of the Astro-Vaastu Research Center.',
+        'Dr. Ravi Rao is a Vedic astrologer, Astro-Vaastu consultant, author, educator and founder of the Astro-Vaastu Research Centre.',
         'Trained by his Guruji, Shri Sachitananda Murthy, and guided by his grandfather, Shri K. Narasimham, Dr. Ravi Rao carries forward the traditional knowledge of Jyotisha, combining classical teachings with extensive research and practical experience.',
         'His educational programmes reflect the depth and diversity of the Jyotisha tradition, encompassing its fundamental principles, classical predictive systems and specialised branches.',
         'Through his teaching, Dr. Ravi Rao continues the transmission of traditional knowledge to a new generation of students and practising astrologers, preserving the authenticity of Jyotisha while embracing the possibilities of modern education.',
@@ -126,7 +126,7 @@ if ($kind === 'vaastu') {
     $primary_label = 'Request a workshop or course';
     $primary_url = '#request';
     $guidance_title = 'Register for a session';
-    $guidance_description = 'Select a session and share your details. This demonstration form confirms on this page only; it does not send or store information.';
+    $guidance_description = 'Share your details and we will contact you by email, WhatsApp or phone.';
     $guidance_form = 'workshop-register';
     $guidance_submit = 'Confirm interest';
     $teacher_title = 'Request a workshop or course';

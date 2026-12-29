@@ -18,7 +18,7 @@ $principles = [
         'A Foundation for Long-Term Stability',
         'business-stability.svg',
         [
-            'Land selection, building orientation, architectural proportions, and the arrangement of functional areas are fundamental considerations in traditional Vaastu. Addressing them during the early stages of a project allows these principles to be incorporated before major construction and investment decisions are finalized.',
+            'Land selection, building orientation, architectural proportions, and the arrangement of functional areas are fundamental considerations in traditional Vaastu. Addressing them during the early stages of a project allows these principles to be incorporated before major construction and investment decisions are finalised.',
         ],
     ],
     [
@@ -41,7 +41,7 @@ $principles = [
         'Prosperity and Long-Term Business Development',
         'business-prosperity.svg',
         [
-            'Within the Vaastu tradition, a well-organized environment is associated with stability, prosperity, and favourable business activity.',
+            'Within the Vaastu tradition, a well-organised environment is associated with stability, prosperity, and favourable business activity.',
             'Professional Vaastu consultation examines the existing or proposed spatial arrangement, identifies imbalances according to traditional principles, and develops recommendations suited to the nature and requirements of the enterprise.',
             'For new developments, this allows Vaastu considerations to be integrated into the architectural planning process. For existing facilities, the emphasis is on identifying appropriate adjustments while respecting structural, technical, and operational constraints.',
         ],
@@ -50,7 +50,7 @@ $principles = [
         'Vaastu and Long-Term Planning',
         'business-planning.svg',
         [
-            'Industrial facilities, corporate headquarters, and commercial properties are often designed to serve an enterprise for decades. Decisions concerning their location, orientation, and spatial organization can be difficult and costly to change once construction is complete.',
+            'Industrial facilities, corporate headquarters, and commercial properties are often designed to serve an enterprise for decades. Decisions concerning their location, orientation, and spatial organisation can be difficult and costly to change once construction is complete.',
             'Integrating Vaastu principles into long-term planning therefore offers an opportunity to bring traditional architectural knowledge into dialogue with contemporary design, operational priorities, and business strategy.',
             'Vaastu Shastra encourages us to understand the built environment not merely as a physical setting for business, but as an integral part of an enterprise’s stability, harmony, and long-term prosperity.',
         ],
@@ -74,8 +74,8 @@ get_header();
                 <p class="rr-hero__supporting-copy ab-lead">A traditional Indian system of architectural knowledge that brings together the principles of direction, proportion, spatial order, and harmony between human life, the environment, and natural forces.</p>
                 <div class="ab-more-wrap" id="vaastu-hero-more">
                     <div class="ab-more-in">
-                        <p class="rr-hero__supporting-copy">Vaastu Shastra is one of India’s ancient architectural traditions, concerned with site selection, planning, construction, and the organization of space in accordance with the principles of natural and cosmic order. For centuries, its teachings have guided the construction of temples, palaces, residences, and entire settlements.</p>
-                        <p class="rr-hero__supporting-copy">Today, Vaastu continues to hold significance not only in residential architecture but also in the planning of industrial facilities, corporate buildings, commercial developments, and modern infrastructure. Within the Indian tradition, the proper organization of space is regarded as an important foundation for well-being, stability, and prosperity.</p>
+                        <p class="rr-hero__supporting-copy">Vaastu Shastra is one of India’s ancient architectural traditions, concerned with site selection, planning, construction, and the organisation of space in accordance with the principles of natural and cosmic order. For centuries, its teachings have guided the construction of temples, palaces, residences, and entire settlements.</p>
+                        <p class="rr-hero__supporting-copy">Today, Vaastu continues to hold significance not only in residential architecture but also in the planning of industrial facilities, corporate buildings, commercial developments, and modern infrastructure. Within the Indian tradition, the proper organisation of space is regarded as an important foundation for well-being, stability, and prosperity.</p>
                     </div>
                 </div>
                 <button class="ab-more" type="button" aria-expanded="false" aria-controls="vaastu-hero-more" data-vaastu-more>
@@ -104,8 +104,8 @@ get_header();
             <h2 class="serif" id="rr-vaastu-heritage-title">A Heritage of Architectural Knowledge</h2>
             <div class="ab-grid">
                 <div class="ab-tx rr-reveal rr-reveal-up">
-                    <p>Vaastu Shastra is an integral part of India’s rich intellectual and architectural heritage, rooted in the Vedic tradition of Sthapatya Veda — the traditional body of knowledge concerning architecture, construction, and the organization of space. Its principles developed over centuries and were transmitted through generations of scholars, architects, and master builders, finding expression in classical Sanskrit treatises.</p>
-                    <p>Authoritative texts such as the Mānasāra and Mayamata explore the principles of land selection, building orientation, architectural proportions, measurements, planning, and the functional organization of structures.</p>
+                    <p>Vaastu Shastra is an integral part of India’s rich intellectual and architectural heritage, rooted in the Vedic tradition of Sthapatya Veda — the traditional body of knowledge concerning architecture, construction, and the organisation of space. Its principles developed over centuries and were transmitted through generations of scholars, architects, and master builders, finding expression in classical Sanskrit treatises.</p>
+                    <p>Authoritative texts such as the Mānasāra and Mayamata explore the principles of land selection, building orientation, architectural proportions, measurements, planning, and the functional organisation of structures.</p>
                     <p>At the heart of this tradition lies the understanding that a building does not exist independently of its surroundings. Its location, form, and internal structure should reflect natural conditions, the purpose of the space, and the traditional principles of cosmic harmony.</p>
                     <p>Vaastu Shastra therefore represents a comprehensive system of architectural knowledge in which the practical aspects of construction are inseparably connected with the traditional understanding of space and cosmic order.</p>
                 </div>
@@ -150,7 +150,7 @@ get_header();
             <div class="ab-grid">
                 <div class="ab-tx rr-reveal rr-reveal-up">
                     <p>At the centre of the traditional architectural system stands the Vaastu Purusha Mandala — a sacred geometric framework expressing the relationship between space, direction, proportion, and cosmic order.</p>
-                    <p>The Mandala represents an ordered structure divided into a defined number of sectors, each carrying its own symbolic and functional significance. In the classical tradition, these sectors are associated with particular deities and principles of spatial organization.</p>
+                    <p>The Mandala represents an ordered structure divided into a defined number of sectors, each carrying its own symbolic and functional significance. In the classical tradition, these sectors are associated with particular deities and principles of spatial organisation.</p>
                     <p>The Vaastu Purusha Mandala serves as an important foundation for determining the spatial structure of a building, distributing functional areas, and aligning architectural design with traditional principles.</p>
                     <p>Particular importance is given to building orientation, proportions, the relationship between different spaces, and the central area known as the Brahmasthana.</p>
                     <p>This approach allows a building to be understood not as a collection of separate rooms, but as an interconnected whole in which every element occupies a particular position and serves a specific purpose.</p>
@@ -176,7 +176,7 @@ get_header();
                 <div class="ab-tx rr-reveal rr-reveal-up">
                     <p>The principles of Vaastu Shastra extend far beyond traditional residential architecture. Today, they are applied to corporate headquarters, manufacturing plants, industrial campuses, commercial developments, hotels, healthcare facilities, and large infrastructure projects.</p>
                     <p>In the Vaastu tradition, every building is understood as an interconnected spatial system. Its orientation, proportions, entrances, internal divisions, and the placement of key functions are considered in relation to the purpose of the property and the activities carried out within it.</p>
-                    <p>For industrial and corporate environments, this involves a comprehensive assessment of the site and its functional organization — from production areas, machinery, and utilities to administrative departments, executive offices, storage facilities, and circulation routes.</p>
+                    <p>For industrial and corporate environments, this involves a comprehensive assessment of the site and its functional organisation — from production areas, machinery, and utilities to administrative departments, executive offices, storage facilities, and circulation routes.</p>
                     <p>An important distinction lies in the way Vaastu approaches different types of buildings. A manufacturing facility, a corporate headquarters, and a residential property serve fundamentally different purposes. Their spatial requirements must therefore be assessed individually rather than through a universal set of recommendations.</p>
                     <p>When incorporated at the planning stage, Vaastu principles can inform site selection, master planning, architectural layouts, and the distribution of essential functions. For existing facilities, consultation focuses on understanding the present configuration and identifying adjustments that may be feasible within operational and technical constraints.</p>
                     <p>The professional application of Vaastu requires coordination with architects, engineers, and project teams, allowing traditional spatial principles to be integrated into contemporary planning alongside structural requirements, safety standards, and the practical needs of the enterprise.</p>
@@ -198,8 +198,8 @@ get_header();
             <h2 class="serif" id="rr-vaastu-business-title">Why Vaastu Matters for Business and Industry</h2>
             <div class="ab-biz-intro">
                 <div class="ab-tx rr-reveal rr-reveal-up">
-                    <p>For business owners and industrial leaders, a building is more than a physical asset. It is the environment in which people work, decisions are made, resources are managed, and operations take place. Its location, orientation, and internal organization are therefore important considerations in the long-term development of an enterprise.</p>
-                    <p>Within the Indian architectural tradition, Vaastu Shastra provides a comprehensive approach to spatial planning, bringing together the principles of direction, proportion, functional organization, and harmony with the surrounding environment.</p>
+                    <p>For business owners and industrial leaders, a building is more than a physical asset. It is the environment in which people work, decisions are made, resources are managed, and operations take place. Its location, orientation, and internal organisation are therefore important considerations in the long-term development of an enterprise.</p>
+                    <p>Within the Indian architectural tradition, Vaastu Shastra provides a comprehensive approach to spatial planning, bringing together the principles of direction, proportion, functional organisation, and harmony with the surrounding environment.</p>
                     <p>In corporate and industrial settings, these principles are applied according to the specific purpose, scale, and operational requirements of each property.</p>
                 </div>
                 <figure class="ab-env rr-reveal rr-reveal-right">

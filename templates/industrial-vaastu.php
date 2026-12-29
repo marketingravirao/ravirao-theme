@@ -51,11 +51,11 @@ get_header();
           <a href="<?php echo esc_url(home_url('/services/')); ?>">Services</a> <span
             aria-hidden="true">/</span> <span aria-current="page">Industrial Vaastu</span>
         </nav>
-        <p class="rr-eyebrow rr-eyebrow--light industrial-vaastu__eyebrow">Specialized Vaastu Consultation /
+        <p class="rr-eyebrow rr-eyebrow--light industrial-vaastu__eyebrow">Specialised Vaastu Consultation /
           Industry</p>
         <h1 class="rr-hero__title" id="rr-iv-title">Industrial Vaastu <em>Consultation</em></h1>
         <p class="rr-hero__lead industrial-vaastu__lead">Traditional Vaastu wisdom for modern industrial environments.</p>
-        <p class="rr-hero__supporting-copy industrial-vaastu__body-text">Specialized guidance for factories, manufacturing plants, warehouses and
+        <p class="rr-hero__supporting-copy industrial-vaastu__body-text">Specialised guidance for factories, manufacturing plants, warehouses and
           industrial developments — from site selection to existing-facility assessment.</p>
         <a class="industrial-vaastu__button" href="<?php echo esc_attr($rr_iv_contact); ?>">Discuss Your Industrial
           Project <span aria-hidden="true">→</span></a>
@@ -281,18 +281,18 @@ get_header();
           <p class="rr-eyebrow industrial-vaastu__eyebrow">Industries</p>
           <h2 id="rr-iv-sectors">Where Industrial Vaastu Applies</h2>
         </div>
-        <p class="industrial-vaastu__body-text">Specialized spatial guidance for diverse industrial environments, from
+        <p class="industrial-vaastu__body-text">Specialised spatial guidance for diverse industrial environments, from
           production and processing to storage and distribution.</p>
       </div>
       <div class="industrial-vaastu__sector-grid rr-reveal-group">
         <?php
         $rr_iv_sectors = [
           ['robots.webp', 'Automotive Manufacturing', 'Assembly lines, production facilities, machinery and plant layouts. An efficient Vaastu layout streamlines production, reduces material wastage and improves machinery performance, supporting productivity and profitability.', 'featured'],
-          ['https://rrstaging.ravirao.com/wp-content/uploads/2026/11/Pharma-scaled.jpg', 'Pharmaceutical Industry', 'Manufacturing units, laboratories, storage and utility zones. From raw materials to packaging, proper Vaastu ensures a harmonious working environment and supports efficiency, safety, quality and profitability.', 'vertical'],
-          ['https://rrstaging.ravirao.com/wp-content/uploads/2026/11/textile-scaled.jpg', 'Textile Manufacturing', 'Textile mills, processing units, machinery and material flow. Vaastu-compliant entrances, layouts and machinery placement improve workflow, increase output and minimize breakdowns for consistent productivity.'],
-          ['https://rrstaging.ravirao.com/wp-content/uploads/2026/11/Food-scaled.jpg', 'Food Processing', 'Processing facilities, storage areas and production infrastructure. Proper Vaastu planning enhances cleanliness, hygiene and efficiency, supporting employee well-being, product quality and profitability.', 'tinted'],
-          ['https://rrstaging.ravirao.com/wp-content/uploads/2026/11/Paper-scaled.jpg', 'Paper & Packaging', 'Manufacturing plants, heavy machinery and warehouse planning. Strategic Vaastu planning optimizes machinery placement, raw material storage and production flow, reducing disruptions and improving resource utilization and profitability.'],
-          ['https://rrstaging.ravirao.com/wp-content/uploads/2026/11/Logistics-scaled.jpg', 'Warehousing & Logistics', 'Distribution centers, loading areas, storage and dispatch zones. Correct Vaastu placement of entrances, exits, warehouses and offices ensures smooth goods movement, timely distribution and business prosperity.', 'wide'],
+          ['https://ravirao.com/wp-content/uploads/2026/11/Pharma-scaled.jpg', 'Pharmaceutical Industry', 'Manufacturing units, laboratories, storage and utility zones. From raw materials to packaging, proper Vaastu ensures a harmonious working environment and supports efficiency, safety, quality and profitability.', 'vertical'],
+          ['https://ravirao.com/wp-content/uploads/2026/11/textile-scaled.jpg', 'Textile Manufacturing', 'Textile mills, processing units, machinery and material flow. Vaastu-compliant entrances, layouts and machinery placement improve workflow, increase output and minimise breakdowns for consistent productivity.'],
+          ['https://ravirao.com/wp-content/uploads/2026/11/Food-scaled.jpg', 'Food Processing', 'Processing facilities, storage areas and production infrastructure. Proper Vaastu planning enhances cleanliness, hygiene and efficiency, supporting employee well-being, product quality and profitability.', 'tinted'],
+          ['https://ravirao.com/wp-content/uploads/2026/11/Paper-scaled.jpg', 'Paper & Packaging', 'Manufacturing plants, heavy machinery and warehouse planning. Strategic Vaastu planning optimises machinery placement, raw material storage and production flow, reducing disruptions and improving resource utilisation and profitability.'],
+          ['https://ravirao.com/wp-content/uploads/2026/11/Logistics-scaled.jpg', 'Warehousing & Logistics', 'Distribution centres, loading areas, storage and dispatch zones. Correct Vaastu placement of entrances, exits, warehouses and offices ensures smooth goods movement, timely distribution and business prosperity.', 'wide'],
         ];
         foreach ($rr_iv_sectors as $rr_iv_sector):
           ?>
@@ -338,7 +338,7 @@ get_header();
                 requirements.</span></div>
           </li>
           <li><b>02</b>
-            <div><strong>Assess spatial organization</strong><span>Examine orientation, functional areas, infrastructure
+            <div><strong>Assess spatial organisation</strong><span>Examine orientation, functional areas, infrastructure
                 and their relationships.</span></div>
           </li>
           <li><b>03</b>
@@ -347,8 +347,8 @@ get_header();
           </li>
         </ol>
         <div class="industrial-vaastu__expert">
-          <span>Dr. Ravi Rao is an Astro-Vaastu consultant with more than 35+ years of experience guiding organizations and industries. <a
-              href="<?php echo esc_url(home_url('/about-dr-ravi-rao/')); ?>">About Dr. Rao</a></span>
+          <span>Dr. Ravi Rao is an Astro-Vaastu consultant with 35+ years of experience guiding organisations and industries. <a
+              href="<?php echo esc_url(home_url('/about-us/about-dr-ravi-rao/')); ?>">About Dr. Rao</a></span>
         </div>
       </div>
       <figure class="industrial-vaastu__approach-visual rr-reveal rr-reveal-right">

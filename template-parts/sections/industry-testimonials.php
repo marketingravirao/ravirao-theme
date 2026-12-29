@@ -20,7 +20,7 @@ if ($is_homepage) {
     $section_args['id'] = 'testimonials-heading';
     $section_args['section_id'] = 'testimonials';
     $section_args['title'] = 'Clients & architects on working with Dr. Rao';
-    $section_args['eyebrow'] = '06 / Testimonials';
+    $section_args['eyebrow'] = '05 / Testimonials';
     $section_args['cta_label'] = 'Request a Private Consultation';
     $section_args['cta_tracking'] = 'home_testimonials_cta';
 }

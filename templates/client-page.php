@@ -107,7 +107,7 @@ $client_sectors = [
         'items' => [
             'Served as consultant for major textile plants nationwide',
             'Guided process improvement, plant layout & efficiency',
-            'Helped optimize production and labor management',
+            'Helped optimise production and labour management',
         ],
         'metrics' => [
             ['₹11,280 Cr+', 'Total sales (clients)'],
@@ -144,7 +144,7 @@ $client_sectors = [
         'title' => 'Chemical & hospitals',
         'items' => [
             'Enabled hospital expansions (1,000+ beds setup)',
-            'Advised on chemical plant optimization',
+            'Advised on chemical plant optimisation',
             'Assisted with large workforce integration',
         ],
         'metrics' => [
@@ -156,7 +156,7 @@ $client_sectors = [
         'title' => 'Hotel & infrastructure',
         'items' => [
             'Consulted for major hotel chains and infrastructure firms',
-            'Improved asset utilization and space planning',
+            'Improved asset utilisation and space planning',
             'Managed workforce for large projects',
         ],
         'metrics' => [
@@ -168,8 +168,8 @@ $client_sectors = [
         'id' => 'sugar',
         'title' => 'Sugar manufacturing',
         'items' => [
-            'Guided modernization of sugar plants',
-            'Optimized daily production and logistics',
+            'Guided modernisation of sugar plants',
+            'Optimised daily production and logistics',
         ],
         'metrics' => [
             ['1,500', 'Tonnes per day capacity'],
@@ -280,7 +280,7 @@ get_header();
                 <div class="rr-client-section-heading-copy">
                     <p class="rr-eyebrow rr-client-eyebrow">01 / Client logos</p>
                     <h2 class="serif" id="rr-client-logos-title">Trusted by leading brands</h2>
-                    <p>Organizations across industries have placed their trust in Dr. Ravi Rao’s Vaastu expertise.</p>
+                    <p>Organisations across industries have placed their trust in Dr. Ravi Rao’s Vaastu expertise.</p>
                 </div>
                 <div class="rr-client-logo-tabs rr-brand-tabs" role="tablist" aria-label="Filter clients by location">
                     <?php foreach ($client_logo_groups as $region => $logos) : ?>
@@ -384,7 +384,7 @@ get_header();
                 <div class="rr-client-section-heading-copy">
                     <p class="rr-eyebrow rr-client-eyebrow">03 / Sectors</p>
                     <h2 class="serif" id="rr-client-sectors-title">Our core sectors</h2>
-                    <p>Specialized consulting and implementation across multiple industries and domains.</p>
+                    <p>Specialised consulting and implementation across multiple industries and domains.</p>
                 </div>
                 <a class="rr-client-text-link" href="<?php echo esc_url(home_url('/services/')); ?>">Browse services by property type <span aria-hidden="true">&#8594;</span></a>
             </div>

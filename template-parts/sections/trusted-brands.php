@@ -7,7 +7,7 @@ $section_args = wp_parse_args($args ?? [], [
     'variant' => 'default',
     'id' => 'rr-trusted-brands',
     'title' => 'Trusted by Leading Brands',
-    'tagline' => 'Organizations across industries have placed their trust in Dr. Ravi Rao’s Vaastu expertise.',
+    'tagline' => 'Organisations across industries have placed their trust in Dr. Ravi Rao’s Vaastu expertise.',
     'soft' => false,
     'reveal_heading' => false,
     'section_class' => '',
@@ -84,7 +84,7 @@ $track_classes = trim('carousel-track ' . $section_args['track_class']);
       id="<?php echo esc_attr($section_args['id']); ?>"><?php echo esc_html($section_args['title']); ?></h2>
     <p class="<?php echo esc_attr($tagline_classes); ?>"><?php echo esc_html($section_args['tagline']); ?></p>
   </div>
-  <div class="<?php echo esc_attr($track_classes); ?>" aria-label="<?php esc_attr_e('Client organizations', 'ravirao-theme'); ?>">
+  <div class="<?php echo esc_attr($track_classes); ?>" aria-label="<?php esc_attr_e('Client organisations', 'ravirao-theme'); ?>">
     <?php foreach ([false, true] as $is_duplicate) : ?>
       <?php foreach ($client_logos as [$image, $name]) : ?>
         <img src="<?php echo esc_url(content_url('/uploads/2025/07/' . $image)); ?>"

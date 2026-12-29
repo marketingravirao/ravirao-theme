@@ -43,10 +43,10 @@ get_header();
           <span aria-hidden="true">/</span>
           <span aria-current="page">Residential Vaastu</span>
         </nav>
-        <p class="rr-eyebrow rr-eyebrow--light residential-vaastu__eyebrow">Specialized Vaastu Consultation / Residential</p>
+        <p class="rr-eyebrow rr-eyebrow--light residential-vaastu__eyebrow">Specialised Vaastu Consultation / Residential</p>
         <h1 class="rr-hero__title residential-vaastu__hero-title" id="residential-vaastu-title">Residential Vaastu <em>Consultation</em></h1>
         <p class="rr-hero__lead residential-vaastu__lead">Traditional Vaastu wisdom for modern homes.</p>
-        <p class="rr-hero__supporting-copy residential-vaastu__text residential-vaastu__text--hero">Specialized guidance for villas, bungalows, independent houses and apartments — from plot selection to existing-home assessment.</p>
+        <p class="rr-hero__supporting-copy residential-vaastu__text residential-vaastu__text--hero">Specialised guidance for villas, bungalows, independent houses and apartments — from plot selection to existing-home assessment.</p>
         <a class="residential-vaastu__button residential-vaastu__button--large" href="#business-enquiry">Discuss Your Residential Project <span aria-hidden="true">→</span></a>
       </div>
       <div class="residential-vaastu__compass" role="img" aria-label="<?php esc_attr_e('Vaastu compass around a residence', 'ravirao-theme'); ?>">
@@ -197,7 +197,7 @@ get_header();
           <p class="rr-eyebrow residential-vaastu__eyebrow">04 / Spaces</p>
           <h2 class="residential-vaastu__title" id="residential-vaastu-spaces-title">Residential Spaces We Serve</h2>
         </div>
-        <p>Specialized spatial guidance for homes at every stage, from the plot to the finished house.</p>
+        <p>Specialised spatial guidance for homes at every stage, from the plot to the finished house.</p>
       </div>
       <div class="residential-vaastu__space-grid">
         <article class="residential-vaastu__space-card">
@@ -237,7 +237,7 @@ get_header();
       'caption' => 'Guidance shaped by the needs of each home.',
       'steps' => [
           ['Understand the home', 'Review the plot, layout, family needs and daily routines.'],
-          ['Assess spatial organization', 'Examine orientation, entrances, rooms and their relationships.'],
+          ['Assess spatial organisation', 'Examine orientation, entrances, rooms and their relationships.'],
           ['Develop tailored recommendations', 'Coordinate Vaastu guidance with architects and interior designers as appropriate.'],
       ],
       'expert' => 'Residential Vaastu guidance shaped by the needs of each home.',

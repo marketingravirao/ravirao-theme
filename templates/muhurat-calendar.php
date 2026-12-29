@@ -37,7 +37,24 @@ get_header();
           </header>
           <div class="rr-muhurat__calendar-card">
             <?php if (shortcode_exists('my_calendar')) : ?>
-              <div class="rr-muhurat__calendar-content"><?php echo do_shortcode('[my_calendar category="4" weekends="true"]'); ?></div>
+              <div class="rr-muhurat__calendar-content"><?php
+              // Correct the spelling of signs and nakshatras in imported Panchang data.
+              echo preg_replace(
+                  [
+                      '/\bSAGITARIUS\b/', '/\bCAPRICON\b/', '/\bBARNI\b/', '/\bKRITIKA\b/', '/\bADHRA\b/',
+                      '/\bSATHBISHA\b/', '/\bASHLESA\b/', '/\bPURVA FALGUNI\b/', '/\bUTTRA FALGUNI\b/', '/\bHASTH\b/',
+                      '/\bVISHAKA\b/', '/\bJYESTHA\b/', '/\bMOOL\b/', '/\bUTTRA ASHADHA\b/', '/\bDHANISTHA\b/',
+                      '/\bPURVA BHADRAPAD\b/', '/\bUTTRA BHADRAPAD\b/',
+                  ],
+                  [
+                      'SAGITTARIUS', 'CAPRICORN', 'BHARANI', 'KRITTIKA', 'ARDRA',
+                      'SHATABHISHA', 'ASHLESHA', 'PURVA PHALGUNI', 'UTTARA PHALGUNI', 'HASTA',
+                      'VISHAKHA', 'JYESHTHA', 'MULA', 'UTTARA ASHADHA', 'DHANISHTHA',
+                      'PURVA BHADRAPADA', 'UTTARA BHADRAPADA',
+                  ],
+                  do_shortcode('[my_calendar category="4" weekends="true"]')
+              );
+              ?></div>
             <?php else : ?>
               <p class="rr-muhurat__unavailable"><?php esc_html_e('The Muhurat calendar is currently unavailable. Please try again later.', 'ravirao-theme'); ?></p>
             <?php endif; ?>

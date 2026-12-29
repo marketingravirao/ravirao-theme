@@ -237,7 +237,6 @@ $rrj_press_query = $rrj_query_type('press', 3);
               <p class="rrj-meta"><span class="rrj-tag"><?php echo esc_html(ravirao_journal_type_label(get_the_ID())); ?></span><span><?php echo esc_html(ravirao_journal_topics(get_the_ID())); ?></span><time datetime="<?php echo esc_attr(get_the_date(DATE_W3C)); ?>"><?php echo esc_html(get_the_date()); ?></time></p>
               <h2 id="rrj-featured-title"><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></h2>
               <p class="rrj-featured__excerpt"><?php echo esc_html(get_the_excerpt()); ?></p>
-              <p class="rrj-featured__author"><?php echo esc_html(sprintf(__('By %s', 'ravirao-theme'), get_the_author())); ?></p>
               <a class="rrj-text-link" href="<?php the_permalink(); ?>"><?php esc_html_e('Read the article', 'ravirao-theme'); ?> <span aria-hidden="true">→</span></a>
             </div>
           </article>
@@ -284,7 +283,7 @@ $rrj_press_query = $rrj_query_type('press', 3);
     <?php wp_reset_postdata(); ?>
 
     <?php if ($rrj_gallery_query->have_posts()) : ?>
-      <section class="rrj-section rrj-gallery" id="gallery" aria-labelledby="rrj-gallery-title">
+      <section class="rrj-section rrj-gallery rrg-tone--red" id="gallery" aria-labelledby="rrj-gallery-title">
         <div class="rr-container">
           <div class="rrj-section-heading">
             <div><p class="rr-eyebrow rr-eyebrow--light rrj-eyebrow"><?php esc_html_e('03 / Gallery', 'ravirao-theme'); ?></p><h2 id="rrj-gallery-title"><?php esc_html_e('The journey in', 'ravirao-theme'); ?> <em><?php esc_html_e('pictures and film', 'ravirao-theme'); ?></em></h2><p><?php esc_html_e('Photo albums and videos gathered over the years.', 'ravirao-theme'); ?></p></div>
@@ -292,11 +291,15 @@ $rrj_press_query = $rrj_query_type('press', 3);
               <a class="rrj-text-link rrj-text-link--light" href="<?php echo esc_url(get_post_type_archive_link('gallery')); ?>"><?php esc_html_e('Explore the Gallery', 'ravirao-theme'); ?> →</a>
             </div>
           </div>
-          <div class="rrj-gallery__grid">
-            <?php while ($rrj_gallery_query->have_posts()) : $rrj_gallery_query->the_post(); ?>
-              <?php get_template_part('template-parts/journal/card', null, ['variant' => 'gallery']); ?>
-            <?php endwhile; ?>
+          <div class="rrg-grid">
+            <?php foreach (ravirao_gallery_query_ids('photo', 6) as $rrg_id) { ravirao_gallery_photo($rrg_id); } ?>
           </div>
+          <?php $rrg_films = ravirao_gallery_query_ids('video', 2); ?>
+          <?php if ($rrg_films) : ?>
+            <div class="rrg-grid rrg-grid--pair rrg-journal-films">
+              <?php foreach ($rrg_films as $rrg_id) { ravirao_gallery_video($rrg_id); } ?>
+            </div>
+          <?php endif; ?>
         </div>
       </section>
     <?php endif; ?>

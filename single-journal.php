@@ -19,7 +19,6 @@ get_header();
           <p class="rrj-meta"><span class="rrj-tag"><?php echo esc_html(ravirao_journal_type_label(get_the_ID())); ?></span><span><?php echo esc_html(ravirao_journal_topics(get_the_ID())); ?></span><time datetime="<?php echo esc_attr(get_the_date(DATE_W3C)); ?>"><?php echo esc_html(get_the_date()); ?></time></p>
           <h1><?php the_title(); ?></h1>
           <?php if (has_excerpt()) : ?><div class="rrj-single__excerpt"><?php the_excerpt(); ?></div><?php endif; ?>
-          <p class="rrj-single__byline"><?php echo esc_html(sprintf(__('By %s', 'ravirao-theme'), get_the_author())); ?></p>
         </header>
         <?php if (has_post_thumbnail()) : ?>
           <figure class="rrj-single__featured-image"><?php the_post_thumbnail('full', ['loading' => 'eager', 'fetchpriority' => 'high']); ?></figure>

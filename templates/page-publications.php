@@ -252,7 +252,7 @@ get_header();
         <div class="ab-tx rr-pub-author__tx rr-reveal rr-reveal-up">
           <p class="rr-eyebrow eyebrow">05 / The Author</p>
           <h2 class="serif" id="rr-pub-author-title">Dr. Ravi Rao</h2>
-          <p class="rr-pub-lead">Vaastu and Jyotish consultant with more than three decades of experience in India and internationally</p>
+          <p class="rr-pub-lead">Vaastu and Jyotish consultant with 35+ years of experience in India and internationally</p>
           <p>His books draw on that practice: two on mundane and sports astrology, and one that brings Vaastu Shastra into everyday homes and workplaces.</p>
           <p class="rr-pub-related"><a class="rr-pub-link" href="<?php echo esc_url($author_url); ?>">About Dr. Rao <span aria-hidden="true">→</span></a></p>
         </div>

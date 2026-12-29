@@ -322,3 +322,222 @@ add_action('template_redirect', function () {
         exit;
     }
 }, 1);
+
+/**
+ * Redirect old addresses that Google still shows (added 29 December 2026).
+ */
+add_action('template_redirect', function () {
+    $redirects = [
+        '/industrial-vaastu' => ['/services/industrial-vaastu/', 301],
+        '/commercial-vaastu' => ['/services/commercial-vaastu/', 301],
+        '/vaastu-about-page' => ['/about-us/about-vaastu/', 301],
+        '/academic-contribution' => ['/about-us/about-dr-ravi-rao/', 301],
+        '/newclient' => ['/clients/', 301],
+        '/sector' => ['/clients/', 301],
+        '/media-page' => ['/about-us/press-and-publications/', 301],
+        '/new-media-page' => ['/about-us/press-and-publications/', 301],
+        '/about-dr-ravi-rao' => ['/about-us/about-dr-ravi-rao/', 301],
+        '/about-vaastu' => ['/about-us/about-vaastu/', 301],
+        '/new-muhurat' => ['/muhurat/', 301],
+        '/accordion_tp/photo-gallery' => ['/gallery/', 301],
+        '/accordion_tp/about-work' => ['/about-us/', 301],
+        '/corporate-astro-vaastu' => ['/services/corporate-astro-vaastu/', 301],
+        '/new-industrial-vaastu' => ['/services/industrial-vaastu/', 301],
+        '/new-vaastu-about-page' => ['/about-us/about-vaastu/', 301],
+        '/new-video-page' => ['/gallery/', 301],
+        '/new-workshops-seminars' => ['/education/workshops-seminars/', 301],
+        '/hidden-wealth-how-vastu-compliant-storage-can-boost-factory-output-and-harmony' => ['/journal/vaastu-compliant-storage-factory-output/', 301],
+        '/not-your-home-not-a-problem-vastu-hacks-for-rented-spaces-that-actually-work' => ['/journal/vaastu-rented-spaces/', 301],
+        '/from-soil-to-soul-the-untold-power-of-bhoomi-poojan-in-vastu-shastra' => ['/journal/bhoomi-poojan-in-vastu-shastra-from-soil-to-soul/', 301],
+        // Temporary until the Logo & Brand Design page is published.
+        '/logo-page' => ['/services/', 302],
+        '/new-logo-page' => ['/services/', 302],
+    ];
+    $request_path = isset($_SERVER['REQUEST_URI'])
+        ? untrailingslashit((string) wp_parse_url(wp_unslash($_SERVER['REQUEST_URI']), PHP_URL_PATH))
+        : '';
+
+    if (is_404() && isset($redirects[$request_path])) {
+        wp_safe_redirect(home_url($redirects[$request_path][0]), $redirects[$request_path][1]);
+        exit;
+    }
+}, 0);
+
+/**
+ * Send the old Jyotish course pages to the current course overview (added 29 December 2026).
+ * The posts stay published in the admin; remove this block to show them again.
+ */
+add_action('template_redirect', function () {
+    $old_courses = [
+        'vedic-astrology-foundation', 'basic-astrology', 'advanced-astrology', 'panchanga-muhurtha',
+        'tajika-system', 'medical-astrology', 'horary-astrology', 'marriage-matching', 'numerology',
+        'jaimini-astrology', 'mundane-astrology', 'scientific-vedic-astrology-calculations', 'predictive-astrology',
+    ];
+
+    if (is_singular('education') && in_array(get_post_field('post_name', get_queried_object_id()), $old_courses, true)) {
+        wp_safe_redirect(home_url('/education/jyotish-courses/'), 301);
+        exit;
+    }
+}, 0);
+
+/**
+ * Load plugin files only on pages that use them (added 29 December 2026).
+ */
+function ravirao_theme_drop_unused_plugin_assets() {
+    if (is_admin()) {
+        return;
+    }
+    $post = get_queried_object();
+    $content = $post instanceof WP_Post ? $post->post_content : '';
+    $calendar = is_page_template('templates/muhurat-calendar.php') || is_singular('mc-events') || is_post_type_archive('mc-events')
+        || (!is_front_page() && has_shortcode($content, 'my_calendar'));
+    if (!$calendar) {
+        foreach (['my-calendar-lists', 'my-calendar-reset', 'my-calendar-style', 'ravirao-theme-my-calendar'] as $handle) { wp_dequeue_style($handle); }
+        foreach (['mc.mcjs', 'mc-modal'] as $handle) { wp_dequeue_script($handle); }
+    }
+    if (!$calendar && !is_user_logged_in()) {
+        // The theme scripts do not use jQuery; it still loads when another script needs it.
+        wp_dequeue_script('jquery');
+    }
+    if (!is_singular('dflip') && strpos($content, '[dflip') === false) {
+        wp_dequeue_style('dflip-style');
+        wp_dequeue_script('dflip-script');
+    }
+    if (strpos($content, 'portfolio') === false) {
+        wp_dequeue_style('portfolio_style');
+        foreach (['shuffle', 'images-loaded'] as $handle) { wp_dequeue_script($handle); }
+    }
+}
+add_action('wp_enqueue_scripts', 'ravirao_theme_drop_unused_plugin_assets', 999);
+add_action('wp_footer', 'ravirao_theme_drop_unused_plugin_assets', 19);
+
+/**
+ * Person, Service and Article data for search engines (added 29 December 2026).
+ * Extends the Yoast SEO graph. Articles show no author on purpose.
+ */
+add_filter('wpseo_schema_graph', function ($graph) {
+    if (!is_array($graph)) {
+        return $graph;
+    }
+    $org_id = '';
+    $page_key = null;
+    foreach ($graph as $key => $piece) {
+        $types = (array) ($piece['@type'] ?? []);
+        if (in_array('Organization', $types, true)) { $org_id = $piece['@id'] ?? ''; }
+        if (array_intersect(['WebPage', 'AboutPage', 'CollectionPage'], $types)) { $page_key = $key; }
+    }
+    $person_id = home_url('/#/schema/person/dr-ravi-rao');
+    $about_url = home_url('/about-us/about-dr-ravi-rao/');
+    $page_id = $page_key !== null ? ($graph[$page_key]['@id'] ?? '') : '';
+    $post = get_queried_object();
+
+    if (is_front_page() || is_page('about-dr-ravi-rao') || is_page_template('templates/services.php')) {
+        $person = [
+            '@type' => 'Person',
+            '@id' => $person_id,
+            'name' => 'Dr. Ravi Rao',
+            'jobTitle' => 'Astro-Vaastu Consultant',
+            'url' => $about_url,
+            'image' => home_url('/wp-content/uploads/2026/12/share-about-dr-ravi-rao.jpg'),
+            'knowsAbout' => ['Vaastu Shastra', 'Jyotisha', 'Astro-Vaastu'],
+        ];
+        if ($org_id) { $person['worksFor'] = ['@id' => $org_id]; }
+        $graph[] = $person;
+        if ($page_key !== null) { $graph[$page_key]['mainEntity'] = ['@id' => $person_id]; }
+    }
+
+    $services_page = get_page_by_path('services');
+    if (is_page() && $post instanceof WP_Post && $services_page && (int) $post->post_parent === (int) $services_page->ID) {
+        $service = [
+            '@type' => 'Service',
+            '@id' => get_permalink($post) . '#service',
+            'name' => wp_strip_all_tags(get_the_title($post)),
+            'serviceType' => 'Vaastu consultation',
+            'url' => get_permalink($post),
+        ];
+        $description = get_post_meta($post->ID, '_yoast_wpseo_metadesc', true);
+        if ($description) { $service['description'] = wp_strip_all_tags($description); }
+        if ($org_id) { $service['provider'] = ['@id' => $org_id]; }
+        $graph[] = $service;
+        if ($page_key !== null) { $graph[$page_key]['mainEntity'] = ['@id' => $service['@id']]; }
+    }
+
+    if (is_singular('journal') && $post instanceof WP_Post && str_word_count(wp_strip_all_tags($post->post_content)) > 100) {
+        $article = [
+            '@type' => 'Article',
+            '@id' => get_permalink($post) . '#article',
+            'headline' => wp_strip_all_tags(get_the_title($post)),
+            'datePublished' => get_post_time('c', true, $post),
+            'dateModified' => get_post_modified_time('c', true, $post),
+            'inLanguage' => 'en',
+            'wordCount' => str_word_count(wp_strip_all_tags($post->post_content)),
+        ];
+        if ($page_id) { $article['mainEntityOfPage'] = ['@id' => $page_id]; }
+        if ($org_id) { $article['publisher'] = ['@id' => $org_id]; }
+        $image = get_the_post_thumbnail_url($post, 'full') ?: get_post_meta($post->ID, '_yoast_wpseo_opengraph-image', true);
+        if ($image) { $article['image'] = $image; }
+        $graph[] = $article;
+    }
+
+    return $graph;
+}, 20);
+
+/**
+ * Slider and player styles belong to blocks far down the page, so they do not hold up the first screen.
+ */
+function ravirao_theme_async_styles($html, $handle) {
+    if (is_admin() || !in_array($handle, ['ravirao-swiper', 'ravirao-videojs-global'], true)) {
+        return $html;
+    }
+    $async = preg_replace('/media=([\'"])all\1/', 'media="print" onload="this.media=\'all\'"', $html, 1);
+    return $async && $async !== $html ? $async . '<noscript>' . trim($html) . '</noscript>' . "\n" : $html;
+}
+add_filter('style_loader_tag', 'ravirao_theme_async_styles', 10, 2);
+
+/**
+ * My Calendar adds ?mc_id=, ?cid= and date parameters to any address. Google indexed hundreds of these
+ * copies of the home page, so they go to the calendar or stay out of search (added 29 December 2026).
+ */
+function ravirao_theme_is_calendar_copy() {
+    return !is_admin() && (isset($_GET['mc_id']) || isset($_GET['cid']) || isset($_GET['yr']) || isset($_GET['mcat']));
+}
+add_action('template_redirect', function () {
+    if (is_front_page() && isset($_GET['mc_id'])) {
+        wp_safe_redirect(home_url('/muhurat/'), 301);
+        exit;
+    }
+    if (ravirao_theme_is_calendar_copy() && !headers_sent()) {
+        header('X-Robots-Tag: noindex, follow');
+    }
+}, 0);
+add_filter('wpseo_robots', function ($robots) {
+    return ravirao_theme_is_calendar_copy() ? 'noindex, follow' : $robots;
+}, 99);
+
+/**
+ * Google Analytics 4 for ravirao.com (added 29 December 2026). Logged-in users are not counted.
+ * Visitors from the EEA, UK and Switzerland get no analytics cookies until a consent banner is added.
+ */
+add_action('wp_head', function () {
+    if (is_user_logged_in() || is_preview()) {
+        return;
+    }
+    ?>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-V53QC09G63"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']});
+gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted'});
+gtag('js', new Date());
+gtag('config', 'G-V53QC09G63');
+document.addEventListener('click', function (e) {
+  var a = e.target.closest ? e.target.closest('a[href]') : null;
+  if (!a) { return; }
+  var h = a.getAttribute('href');
+  var name = /wa\.me|whatsapp/i.test(h) ? 'whatsapp_click' : (/^tel:/i.test(h) ? 'phone_click' : (/^mailto:/i.test(h) ? 'email_click' : ''));
+  if (name) { gtag('event', name, {link_text: (a.textContent || a.getAttribute('aria-label') || '').trim().slice(0, 80)}); }
+}, true);
+</script>
+    <?php
+}, 1);

@@ -6,6 +6,7 @@ $homepage_design_assets = get_theme_file_uri('/assets/images/homepage-design');
 $homepage_publications_url = home_url('/about-us/page-publications/');
 $cio_story = get_page_by_path('the-cio-world-cover-story', OBJECT, 'journal');
 $cio_story_url = $cio_story ? get_permalink($cio_story) : home_url('/journal/the-cio-world-cover-story/');
+require_once get_theme_file_path('/template-parts/journal/helpers.php');
 $homepage_gallery_query = new WP_Query([
     'post_type' => 'gallery',
     'post_status' => 'publish',
@@ -24,8 +25,7 @@ $homepage_gallery_query = new WP_Query([
             'compare' => 'EXISTS',
         ],
     ],
-    'orderby' => 'date',
-    'order' => 'DESC',
+    'orderby' => ['menu_order' => 'ASC', 'date' => 'DESC'],
 ]);
 $homepage_journal_query = new WP_Query([
     'post_type' => 'journal',
@@ -104,7 +104,7 @@ $homepage_upcoming_events = get_posts([
             <div class="hero-copy">
                 <div class="rr-eyebrow rr-eyebrow--light eyebrow">DR. RAVI RAO </div>
                 <h1 class="rr-hero__title serif">Strategic Astro-Vaastu for Enterprises, Developers and Leaders Worldwide</h1>
-                <p class="rr-hero__lead hero-intro">For over 35 years, Dr. Ravi Rao has advised industrial groups, developers, entrepreneurs and business families across the globe on site, layout and timing — combining Vaastu Shastra and Jyotisha, India's classical sciences of space and time. The result: stability, profitability and lasting growth.</p>
+                <p class="rr-hero__lead hero-intro">For 35+ years, Dr. Ravi Rao has advised industrial groups, developers, entrepreneurs and business families across the globe on site, layout and timing — combining Vaastu Shastra and Jyotisha, India's classical sciences of space and time. The result: stability, profitability and lasting growth.</p>
                 <p class="rr-hero__supporting-copy hero-regions">Advising clients in India, the UAE, the UK, the USA, Canada, Australia, Africa
                     and South-East Asia.</p>
                 <div class="hero-actions">
@@ -122,7 +122,7 @@ $homepage_upcoming_events = get_posts([
                 <h2 class="serif" id="home-film-title">The Work, Principles and Vision</h2>
             </div>
             <div class="home-film__frame" data-playback-id="8c2ZWhMPD8YIniVI3A100f3Wf1cw9PiRiFndFgiNtlmA">
-                <img class="home-film__cover" src="<?php echo esc_url(get_theme_file_uri('/assets/images/main-video-cover.webp')); ?>" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                <img class="home-film__cover" src="<?php echo esc_url(get_theme_file_uri('/assets/images/main-video-cover.webp')); ?>" alt="Dr. Ravi Rao in the film about his work" loading="lazy" decoding="async">
                 <button class="home-film__play" type="button" aria-label="Watch the film" data-cta="home_film_play" disabled>
                     <span class="home-film__play-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg></span>
                     <span class="home-film__label">Watch the film</span>
@@ -402,48 +402,38 @@ $homepage_upcoming_events = get_posts([
         </div>
     </section>
 
-    <?php if ($homepage_gallery_query->have_posts()) : ?>
-        <section class="section home-gallery" id="selected-engagements" aria-labelledby="selected-engagements-title">
-            <div class="wrap">
-                <div class="section-heading home-gallery__heading">
-                    <div>
-                        <div class="rr-eyebrow rr-eyebrow--light eyebrow">05 / Gallery</div>
-                        <h2 class="serif" id="selected-engagements-title">The journey in <em>pictures and film</em></h2>
-                    </div>
-                    <p class="lead">Recent moments from Dr. Rao's work, travels and life.</p>
-                </div>
-                <div class="home-gallery__grid">
-                    <?php while ($homepage_gallery_query->have_posts()) : $homepage_gallery_query->the_post(); ?>
-                        <button class="home-gallery__card" type="button"
-                            data-rrj-image-popup="<?php echo esc_url(get_the_post_thumbnail_url(get_the_ID(), 'full')); ?>"
-                            data-rrj-image-alt="<?php echo esc_attr(get_the_title()); ?>"
-                            aria-label="<?php echo esc_attr(sprintf(__('View image: %s', 'ravirao-theme'), get_the_title())); ?>">
-                            <span class="home-gallery__media">
-                                <?php echo get_the_post_thumbnail(get_the_ID(), 'large', [
-                                    'class' => 'home-gallery__image',
-                                    'alt' => '',
-                                    'loading' => 'lazy',
-                                    'decoding' => 'async',
-                                ]); ?>
-                            </span>
-                            <span class="home-gallery__copy">
-                                <span class="home-gallery__title"><?php echo esc_html(get_the_title()); ?></span>
-                                <!-- <span class="home-gallery__date"><?php echo esc_html(get_the_date('F Y')); ?></span> -->
-                            </span>
-                        </button>
-                    <?php endwhile; ?>
-                </div>
-                <div class="home-gallery__footer">
-                    <a class="home-gallery__link" href="<?php echo esc_url(home_url('/gallery/')); ?>"
-                        data-cta="home_gallery_all">View the gallery <span aria-hidden="true">→</span></a>
-                </div>
-            </div>
-        </section>
-        <?php wp_reset_postdata(); ?>
-    <?php endif; ?>
 
     <?php get_template_part('template-parts/sections/industry-testimonials', null, ['variant' => 'homepage-design']); ?>
 
+    <section class="section research" id="research" aria-labelledby="research-title">
+        <div class="wrap research__wrap">
+            <header class="research__heading">
+                <div class="research__heading-copy">
+                    <p class="rr-eyebrow eyebrow">06 / Research &amp; Teaching</p>
+                    <h2 class="serif" id="research-title">A practice that also trains the next generation</h2>
+                </div>
+                <p class="research__lead">Dr. Rao teaches the methodology behind his consultations to students, architects and designers worldwide.</p>
+            </header>
+            <div class="research-grid">
+                <article class="research-card research-card--featured">
+                    <h3 class="serif">Vaastu Courses</h3>
+                    <p>For architects, designers, developers and homeowners who want to apply Vaastu principles with rigour.</p>
+                    <a class="research-card__link" href="<?php echo esc_url(home_url('/education/vaastu-courses/#guidance')); ?>" data-cta="home_edu_vaastu">Register your interest <span aria-hidden="true">→</span></a>
+                </article>
+                <article class="research-card research-card--featured">
+                    <h3 class="serif">Jyotish Courses</h3>
+                    <p>Structured, multilingual programmes in Vedic astrology, from foundations to predictive methods.</p>
+                    <a class="research-card__link" href="<?php echo esc_url(home_url('/education/jyotish-courses/')); ?>" data-cta="home_edu_jyotish">Explore Jyotish Courses <span aria-hidden="true">→</span></a>
+                </article>
+                <article class="research-card research-card--featured">
+                    <h3 class="serif">Workshops &amp; Seminars</h3>
+                    <p>Focused workshops on Jyotish and Vaastu, led by Dr. Rao. Tell us what you would like to learn, and we will let you know when the next one opens.</p>
+                    <a class="research-card__link" href="<?php echo esc_url(home_url('/education/workshops-seminars/#request')); ?>" data-cta="home_edu_workshops">Suggest a topic <span aria-hidden="true">→</span></a>
+                </article>
+            </div>
+            <p class="research__article"><a href="<?php echo esc_url(home_url('/education/#disciplines')); ?>" data-cta="home_edu_article">Why study Vaastu and Jyotish <span aria-hidden="true">→</span></a></p>
+        </div>
+    </section>
     <section class="section books" id="recognition">
         <div class="wrap">
             <div class="section-heading">
@@ -573,35 +563,28 @@ $homepage_upcoming_events = get_posts([
             'caption' => 'India’s industrial growth and Vaastu · Dr. Ravi Rao – Vaastu Consultant, 2024.',
         ]); ?>
     </section>
-    <section class="section research" id="research" aria-labelledby="research-title">
-        <div class="wrap research__wrap">
-            <header class="research__heading">
-                <div class="research__heading-copy">
-                    <p class="rr-eyebrow eyebrow">08 / Research &amp; Teaching</p>
-                    <h2 class="serif" id="research-title">A practice that also trains the next generation</h2>
+    <?php if ($homepage_gallery_query->have_posts()) : ?>
+        <section class="section home-gallery rrg-tone--cream" id="selected-engagements" aria-labelledby="selected-engagements-title">
+            <div class="wrap">
+                <div class="section-heading home-gallery__heading">
+                    <div>
+                        <div class="rr-eyebrow rr-eyebrow--light eyebrow">08 / Gallery</div>
+                        <h2 class="serif" id="selected-engagements-title">The journey in <em>pictures and film</em></h2>
+                    </div>
+                    <p class="lead">Recent moments from Dr. Rao's work, travels and life.</p>
                 </div>
-                <p class="research__lead">Dr. Rao teaches the methodology behind his consultations to students, architects and designers worldwide.</p>
-            </header>
-            <div class="research-grid">
-                <article class="research-card research-card--featured">
-                    <h3 class="serif">Vaastu Courses</h3>
-                    <p>For architects, designers, developers and homeowners who want to apply Vaastu principles with rigour.</p>
-                    <a class="research-card__link" href="<?php echo esc_url(home_url('/education/')); ?>" data-cta="home_edu_vaastu">Register your interest <span aria-hidden="true">→</span></a>
-                </article>
-                <article class="research-card research-card--featured">
-                    <h3 class="serif">Jyotish Courses</h3>
-                    <p>Structured, multilingual programmes in Vedic astrology, from foundations to predictive methods.</p>
-                    <a class="research-card__link" href="<?php echo esc_url(home_url('/education/jyotish-courses/')); ?>" data-cta="home_edu_jyotish">Explore Jyotish Courses <span aria-hidden="true">→</span></a>
-                </article>
-                <article class="research-card research-card--featured">
-                    <h3 class="serif">Workshops &amp; Seminars</h3>
-                    <p>Focused workshops on Jyotish and Vaastu, led by Dr. Rao. Tell us what you would like to learn, and we will let you know when the next one opens.</p>
-                    <a class="research-card__link" href="<?php echo esc_url(home_url('/education/')); ?>" data-cta="home_edu_workshops">Suggest a topic <span aria-hidden="true">→</span></a>
-                </article>
+                <div class="rrg-grid">
+                    <?php while ($homepage_gallery_query->have_posts()) : $homepage_gallery_query->the_post(); ravirao_gallery_photo(get_the_ID()); endwhile; ?>
+                </div>
+                <div class="home-gallery__footer">
+                    <a class="home-gallery__link" href="<?php echo esc_url(home_url('/gallery/')); ?>"
+                        data-cta="home_gallery_all">View the gallery <span aria-hidden="true">→</span></a>
+                </div>
             </div>
-            <p class="research__article"><a href="<?php echo esc_url(home_url('/education/#disciplines')); ?>" data-cta="home_edu_article">Why study Vaastu and Jyotish <span aria-hidden="true">→</span></a></p>
-        </div>
-    </section>
+        </section>
+        <?php wp_reset_postdata(); ?>
+    <?php endif; ?>
+
     <section class="section journal" id="journal" aria-labelledby="journal-title">
         <div class="wrap">
             <div class="section-heading">

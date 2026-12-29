@@ -1005,3 +1005,64 @@ function ravirao_journal_render_content_setup_page() {
     </div>
     <?php
 }
+
+function ravirao_gallery_register_display_fields() {
+    if (!function_exists('acf_add_local_field_group')) {
+        return;
+    }
+
+    acf_add_local_field_group([
+        'key' => 'group_ravirao_gallery_display',
+        'title' => 'How this photo is shown',
+        'show_in_rest' => 1,
+        'position' => 'normal',
+        'menu_order' => -5,
+        'location' => [[['param' => 'post_type', 'operator' => '==', 'value' => 'gallery']]],
+        'fields' => [
+            [
+                'key' => 'field_ravirao_gallery_section',
+                'label' => 'Gallery section',
+                'name' => 'gallery_section',
+                'type' => 'select',
+                'choices' => [
+                    'industry' => 'Industry & Business',
+                    'temples' => 'Temples & Rituals',
+                    'events' => 'Events & Recognition',
+                    'travels' => 'Travels',
+                ],
+                'allow_null' => 1,
+                'return_format' => 'value',
+                'instructions' => 'Photos only. Videos always go to Films.',
+            ],
+            [
+                'key' => 'field_ravirao_gallery_show_caption',
+                'label' => 'Show caption',
+                'name' => 'gallery_show_caption',
+                'type' => 'true_false',
+                'default_value' => 1,
+                'ui' => 1,
+                'instructions' => 'Switch off to hide the title under this photo.',
+            ],
+            [
+                'key' => 'field_ravirao_gallery_featured',
+                'label' => 'Large photo at the top of the Gallery',
+                'name' => 'gallery_featured',
+                'type' => 'true_false',
+                'default_value' => 0,
+                'ui' => 1,
+                'instructions' => 'Use for one photo only.',
+            ],
+            [
+                'key' => 'field_ravirao_gallery_focus',
+                'label' => 'Which part of the photo to keep',
+                'name' => 'gallery_focus',
+                'type' => 'range',
+                'min' => 0,
+                'max' => 100,
+                'default_value' => 50,
+                'instructions' => '0 = top of the photo, 100 = bottom. Change it if a head is cut off.',
+            ],
+        ],
+    ]);
+}
+add_action('acf/init', 'ravirao_gallery_register_display_fields');

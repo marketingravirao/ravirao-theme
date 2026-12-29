@@ -46,10 +46,10 @@ get_header();
           <span aria-hidden="true">/</span>
           <span aria-current="page">Townships &amp; Public Places</span>
         </nav>
-        <p class="rr-eyebrow rr-eyebrow--light residential-vaastu__eyebrow">Specialized Vaastu Consultation / Townships &amp; Public Places</p>
+        <p class="rr-eyebrow rr-eyebrow--light residential-vaastu__eyebrow">Specialised Vaastu Consultation / Townships &amp; Public Places</p>
         <h1 class="rr-hero__title residential-vaastu__hero-title" id="township-public-vaastu-title">Vaastu for Townships <em>&amp; Public Places</em></h1>
         <p class="rr-hero__lead residential-vaastu__lead">Traditional Vaastu wisdom for large-scale developments and shared environments.</p>
-        <p class="rr-hero__supporting-copy residential-vaastu__text residential-vaastu__text--hero">Dr. Ravi Rao provides specialized Vaastu guidance for townships, integrated developments and public spaces, bringing the ancient principles of Vaastu Shastra into contemporary master planning, architecture and spatial organization.</p>
+        <p class="rr-hero__supporting-copy residential-vaastu__text residential-vaastu__text--hero">Dr. Ravi Rao provides specialised Vaastu guidance for townships, integrated developments and public spaces, bringing the ancient principles of Vaastu Shastra into contemporary master planning, architecture and spatial organisation.</p>
         <a class="residential-vaastu__button residential-vaastu__button--large" href="#business-enquiry">Discuss Your Development Project <span aria-hidden="true">→</span></a>
       </div>
       <div class="residential-vaastu__compass" role="img" aria-label="<?php esc_attr_e('Vaastu compass for large-scale township and public place planning', 'ravirao-theme'); ?>">
@@ -119,7 +119,7 @@ get_header();
       'title' => 'Beyond individual buildings. <em>An integrated spatial system.</em>',
       'paragraphs' => [
           'In Vaastu for Townships and Public Places, the focus of consultation extends beyond individual buildings to the entire development as an integrated spatial system — its land, architecture, infrastructure, public spaces and the relationships between them.',
-          'Every township or public development brings together residential and commercial buildings, road networks, open spaces, water bodies, natural landscapes and community facilities. Drawing upon over 35 years of professional experience, Dr. Ravi Rao integrates the ancient wisdom of Vaastu Shastra with contemporary master planning, architecture and urban development.',
+          'Every township or public development brings together residential and commercial buildings, road networks, open spaces, water bodies, natural landscapes and community facilities. Drawing upon 35+ years of professional experience, Dr. Ravi Rao integrates the ancient wisdom of Vaastu Shastra with contemporary master planning, architecture and urban development.',
       ],
       'image' => $rr_township_image('perspective.webp'),
       'alt' => __('Modern waterfront building viewed from across the water', 'ravirao-theme'),
@@ -171,7 +171,7 @@ get_header();
         </article>
         <article class="residential-vaastu__service-card">
           <svg class="residential-vaastu__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V8l9-5 9 5v13zM8 21v-7h8v7M3 8l9 5 9-5"/></svg>
-          <h3 class="residential-vaastu__service-title">Master Planning &amp; Functional Zoning</h3><p class="residential-vaastu__service-description">Spatial organization of residential, commercial, institutional, recreational and other functional zones within the master plan.</p>
+          <h3 class="residential-vaastu__service-title">Master Planning &amp; Functional Zoning</h3><p class="residential-vaastu__service-description">Spatial organisation of residential, commercial, institutional, recreational and other functional zones within the master plan.</p>
         </article>
         <article class="residential-vaastu__service-card">
           <svg class="residential-vaastu__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V5h16v16M8 9h3v4H8zm6 0h3v4h-3zM9 21v-4h6v4"/></svg>
@@ -183,7 +183,7 @@ get_header();
         </article>
         <article class="residential-vaastu__service-card">
           <svg class="residential-vaastu__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8l9-5 9 5v8l-9 5-9-5zM3 8l9 5 9-5M12 13v8"/></svg>
-          <h3 class="residential-vaastu__service-title">Open Spaces &amp; Natural Elements</h3><p class="residential-vaastu__service-description">Placement and organization of parks, gardens, courtyards, water bodies, landscaped areas and community spaces.</p>
+          <h3 class="residential-vaastu__service-title">Open Spaces &amp; Natural Elements</h3><p class="residential-vaastu__service-description">Placement and organisation of parks, gardens, courtyards, water bodies, landscaped areas and community spaces.</p>
         </article>
         <article class="residential-vaastu__service-card">
           <svg class="residential-vaastu__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V8l9-5 9 5v13M8 21v-6h8v6M3 8l9 5 9-5"/><path d="M17 3v5"/></svg>
@@ -200,7 +200,7 @@ get_header();
           <p class="rr-eyebrow residential-vaastu__eyebrow">04 / Spaces</p>
           <h2 class="residential-vaastu__title" id="residential-vaastu-spaces-title">Developments &amp; Public Spaces We Serve</h2>
         </div>
-        <p>Specialized Vaastu guidance for diverse environments that bring people, architecture and infrastructure together.</p>
+        <p>Specialised Vaastu guidance for diverse environments that bring people, architecture and infrastructure together.</p>
       </div>
       <div class="residential-vaastu__space-grid">
         <article class="residential-vaastu__space-card">
@@ -225,7 +225,7 @@ get_header();
         <p class="rr-eyebrow rr-eyebrow--inverse residential-vaastu__eyebrow">An important consideration</p>
         <h2 class="residential-vaastu__title" id="residential-vaastu-planning-title">The scale of a project makes early planning essential.</h2>
       </div>
-      <p>In large-scale developments, decisions concerning land use, orientation, road networks, building placement and infrastructure can influence the entire project.<br><br><strong>Integrating Vaastu considerations at the master planning stage</strong> allows recommendations to be evaluated alongside architectural, engineering and infrastructure requirements before major development decisions are finalized. Early consultation provides greater flexibility and can help minimize the need for complex and costly alterations at later stages.</p>
+      <p>In large-scale developments, decisions concerning land use, orientation, road networks, building placement and infrastructure can influence the entire project.<br><br><strong>Integrating Vaastu considerations at the master planning stage</strong> allows recommendations to be evaluated alongside architectural, engineering and infrastructure requirements before major development decisions are finalised. Early consultation provides greater flexibility and can help minimise the need for complex and costly alterations at later stages.</p>
     </div>
   </section>
 
@@ -241,7 +241,7 @@ get_header();
       'caption' => 'Integrating Vaastu principles into the planning of large-scale environments.',
       'steps' => [
           ['Understand the Development', 'Review the site characteristics, project vision, intended land use, development objectives and available master plans.'],
-          ['Assess Spatial Organization', 'Examine orientation, functional zoning, access points, building relationships, infrastructure and the distribution of open spaces.'],
+          ['Assess Spatial Organisation', 'Examine orientation, functional zoning, access points, building relationships, infrastructure and the distribution of open spaces.'],
           ['Develop Tailored Recommendations', 'Provide project-specific Vaastu guidance that can be considered and coordinated with developers, architects, engineers and planning professionals.'],
       ],
       'expert' => 'Traditional Vaastu wisdom applied to the complexities of contemporary development.',
@@ -249,9 +249,9 @@ get_header();
 
   <?php get_template_part('template-parts/sections/vaastu-faq', null, [
       'items' => [
-          ['When is the best stage to involve Vaastu in a township development?', 'Ideally, consultation should begin during land selection or preliminary master planning, before major decisions concerning zoning, infrastructure and building placement are finalized.'],
-          ['Can Vaastu be applied to existing townships and public spaces?', 'Yes. Existing developments can be assessed in relation to their current spatial organization, with recommendations based on practical feasibility and project-specific constraints.'],
-          ['Does Vaastu consultation replace architectural or master planning services?', 'No. Vaastu consultation provides specialized spatial guidance intended to complement the work of architects, urban planners, engineers and other development professionals.'],
+          ['When is the best stage to involve Vaastu in a township development?', 'Ideally, consultation should begin during land selection or preliminary master planning, before major decisions concerning zoning, infrastructure and building placement are finalised.'],
+          ['Can Vaastu be applied to existing townships and public spaces?', 'Yes. Existing developments can be assessed in relation to their current spatial organisation, with recommendations based on practical feasibility and project-specific constraints.'],
+          ['Does Vaastu consultation replace architectural or master planning services?', 'No. Vaastu consultation provides specialised spatial guidance intended to complement the work of architects, urban planners, engineers and other development professionals.'],
       ],
       'cta' => 'Discuss Your Development Project',
   ]); ?>

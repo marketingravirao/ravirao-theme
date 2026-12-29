@@ -2,6 +2,9 @@
   'use strict';
 
   let videoDialog;
+  let group = [];
+  let groupIndex = 0;
+  let captionsHidden = false;
 
   const createVideoDialog = () => {
     const dialog = document.createElement('dialog');
@@ -21,7 +24,43 @@
     close.textContent = '×';
     close.addEventListener('click', () => dialog.close());
 
-    panel.append(player, close);
+    const arrow = (name, label, path, step) => {
+      const control = document.createElement('button');
+      control.type = 'button';
+      control.className = 'rrj-video-dialog__arrow rrj-video-dialog__arrow--' + name;
+      control.setAttribute('aria-label', label);
+      control.innerHTML = '<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="' + path + '"></path></svg>';
+      control.addEventListener('click', () => showGroupImage(groupIndex + step));
+      return control;
+    };
+    const prev = arrow('prev', 'Previous photo', 'M15 4 7 12l8 8', -1);
+    const next = arrow('next', 'Next photo', 'm9 4 8 8-8 8', 1);
+    const bar = document.createElement('div');
+    bar.className = 'rrj-video-dialog__bar';
+    const count = document.createElement('span');
+    count.className = 'rrj-video-dialog__count';
+    const caption = document.createElement('span');
+    caption.className = 'rrj-video-dialog__caption';
+    caption.setAttribute('aria-live', 'polite');
+    const toggle = document.createElement('button');
+    toggle.type = 'button';
+    toggle.className = 'rrj-video-dialog__toggle';
+    toggle.addEventListener('click', () => {
+      captionsHidden = !captionsHidden;
+      showGroupImage(groupIndex);
+    });
+    bar.append(count, caption, toggle);
+
+    panel.append(player, prev, next, bar, close);
+    dialog.addEventListener('keydown', (event) => {
+      if (!dialog.classList.contains('rrj-video-dialog--gallery')) {
+        return;
+      }
+      if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+        event.preventDefault();
+        showGroupImage(groupIndex + (event.key === 'ArrowLeft' ? -1 : 1));
+      }
+    });
     dialog.append(panel);
     dialog.addEventListener('click', (event) => {
       if (event.target === dialog) {
@@ -30,11 +69,30 @@
     });
     dialog.addEventListener('close', () => {
       player.replaceChildren();
-      dialog.classList.remove('rrj-video-dialog--image');
+      dialog.classList.remove('rrj-video-dialog--image', 'rrj-video-dialog--gallery');
     });
     document.body.append(dialog);
 
-    return { dialog, player };
+    return { dialog, player, prev, next, count, caption, toggle };
+  };
+
+  const showGroupImage = (position) => {
+    if (!group.length) {
+      return;
+    }
+    groupIndex = (position + group.length) % group.length;
+    const item = group[groupIndex];
+    const image = document.createElement('img');
+    image.src = item.dataset.rrjImagePopup;
+    image.alt = item.dataset.rrjImageAlt || '';
+    image.decoding = 'async';
+    videoDialog.player.replaceChildren(image);
+    const text = item.dataset.rrjImageCaption || '';
+    videoDialog.count.textContent = (groupIndex + 1) + ' / ' + group.length;
+    videoDialog.caption.textContent = captionsHidden ? '' : text;
+    videoDialog.toggle.textContent = captionsHidden ? 'Show caption' : 'Hide caption';
+    videoDialog.toggle.hidden = !text;
+    videoDialog.prev.hidden = videoDialog.next.hidden = group.length < 2;
   };
 
   document.addEventListener('click', (event) => {
@@ -62,7 +120,13 @@
     const title = button.dataset.rrjVideoTitle || button.dataset.rrjImageAlt || 'Video';
     videoDialog.dialog.setAttribute('aria-label', `${imageUrl ? 'Image viewer' : 'Video player'}: ${title}`);
 
-    if (imageUrl) {
+    const groupName = button.dataset.rrjImageGroup;
+    if (imageUrl && groupName) {
+      group = Array.from(document.querySelectorAll('[data-rrj-image-group]')).filter((item) => item.dataset.rrjImageGroup === groupName);
+      videoDialog.dialog.classList.add('rrj-video-dialog--image', 'rrj-video-dialog--gallery');
+      videoDialog.dialog.setAttribute('aria-label', 'Image viewer');
+      showGroupImage(group.indexOf(button));
+    } else if (imageUrl) {
       videoDialog.dialog.classList.add('rrj-video-dialog--image');
       const image = document.createElement('img');
       image.src = imageUrl;

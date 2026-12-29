@@ -5,7 +5,8 @@ if (!defined('ABSPATH')) {
 
 $education_overview_url = $args['education_overview_url'];
 $assets_url = get_template_directory_uri() . '/assets/images/jyotisha/';
-$course_url = 'https://onlineastrologyclasses.com';
+$course_tags = '?utm_source=ravirao.com&utm_medium=referral&utm_campaign=jyotish_courses';
+$course_url = 'https://onlineastrologyclasses.com/' . $course_tags;
 $programmes = [
     [
         'title' => 'Predictive Astrologer',
@@ -45,7 +46,7 @@ $programmes = [
         'description' => 'Deepen your knowledge of Jyotisha through the study of principles, calculations and advanced techniques.',
         'image' => 'course-3.webp',
         'alt' => 'A man looks up at a cosmic clock whose face is a spiral galaxy, with an hourglass beside him',
-        'lessons' => '17 Video Lessons',
+        'lessons' => '16 Video Lessons',
         'curriculum' => [
             'Panchanga',
             'Muhurta (Electional Astrology)',
@@ -165,7 +166,7 @@ $latest_article_fallbacks = [
         <img src="<?php echo esc_url($assets_url . 'dr-ravi-rao.webp'); ?>" width="683" height="854" alt="Dr. Ravi Rao" loading="lazy">
       </figure>
       <div class="rr-jyotisha__glass-card rr-jyotisha__teacher-panel">
-        <p>Dr. Ravi Rao is a Vedic astrologer, Astro-Vaastu consultant, author, educator and founder of the Astro-Vaastu Research Center.</p>
+        <p>Dr. Ravi Rao is a Vedic astrologer, Astro-Vaastu consultant, author, educator and founder of the Astro-Vaastu Research Centre.</p>
         <div class="rr-jyotisha__teacher-more">
           <p>Trained by his Guruji, Shri Sachitananda Murthy, and guided by his grandfather, Shri K. Narasimham, Dr. Ravi Rao carries forward the traditional knowledge of Jyotisha, combining classical teachings with extensive research and practical experience.</p>
           <p>His educational programmes reflect the depth and diversity of the Jyotisha tradition, encompassing its fundamental principles, classical predictive systems and specialised branches.</p>
@@ -236,7 +237,7 @@ $latest_article_fallbacks = [
       </div>
       <div class="rr-jyotisha__stats" aria-label="Programme overview">
         <div class="rr-jyotisha__stat"><strong>4</strong><span>Programmes</span></div>
-        <div class="rr-jyotisha__stat"><strong>52</strong><span>Video Lessons</span></div>
+        <div class="rr-jyotisha__stat"><strong>51</strong><span>Video Lessons</span></div>
         <div class="rr-jyotisha__stat"><strong>6</strong><span>Months per Course</span></div>
         <div class="rr-jyotisha__stat"><strong>100%</strong><span>Online Learning</span></div>
       </div>
@@ -255,7 +256,7 @@ $latest_article_fallbacks = [
                 <?php endforeach; ?>
               </ul>
               <div class="rr-jyotisha__programme-tags"><span>6 Months</span><span>Online</span><span><?php echo esc_html($programme['lessons']); ?></span></div>
-              <a class="rr-education-button rr-education-button--outline rr-jyotisha__programme-cta" href="<?php echo esc_url($course_url); ?>" target="_blank" rel="noopener noreferrer" data-cta="course_<?php echo esc_attr(str_replace('-', '_', sanitize_title($programme['title']))); ?>">Explore Course</a>
+              <a class="rr-education-button rr-education-button--outline rr-jyotisha__programme-cta" href="<?php echo esc_url('https://onlineastrologyclasses.com/courses/' . sanitize_title($programme['title']) . '/' . $course_tags); ?>" target="_blank" rel="noopener noreferrer" data-cta="course_<?php echo esc_attr(str_replace('-', '_', sanitize_title($programme['title']))); ?>">Explore Course</a>
             </div>
           </article>
         <?php endforeach; ?>
@@ -387,8 +388,8 @@ $latest_article_fallbacks = [
         <p class="rr-jyotisha__section-lead">Whether you are taking your first steps into Vedic astrology, expanding your existing knowledge or pursuing advanced professional studies, our educational programmes offer different opportunities to explore the depth of Jyotisha.</p>
         <p class="rr-jyotisha__guidance-prompt">Tell us about your current knowledge, areas of interest and educational goals.</p>
       </div>
-      <div class="rr-jyotisha__guidance-panel" data-ghl-form="course-guidance">
-        Course Guidance form (GoHighLevel embed)
+      <div class="rr-jyotisha__guidance-panel">
+        <a class="rr-education-button" href="<?php echo esc_url('https://onlineastrologyclasses.com/contact-us/' . $course_tags); ?>" target="_blank" rel="noopener noreferrer" data-cta="course_guidance">Get Course Guidance</a>
       </div>
     </div>
   </section>

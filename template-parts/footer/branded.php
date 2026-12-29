@@ -40,7 +40,7 @@ if (!$rr_privacy_policy_url) {
         <?php if ($rr_is_temple_vaastu_page) : ?>
           <p class="business-enquiry-section__consultation-label">Request a consultation</p>
           <h3 class="business-enquiry-section__temple-title">Thoughtful guidance begins with understanding your sacred space</h3>
-          <p class="business-enquiry-section__description">Whether you are planning a new temple, restoring an existing sacred structure or preparing for consecration, Dr. Ravi Rao provides personalized Astro-Vaastu guidance and sacred ritual expertise tailored to the requirements of your temple project.</p>
+          <p class="business-enquiry-section__description">Whether you are planning a new temple, restoring an existing sacred structure or preparing for consecration, Dr. Ravi Rao provides personalised Astro-Vaastu guidance and sacred ritual expertise tailored to the requirements of your temple project.</p>
           <p class="business-enquiry-section__services">Temple Vaastu &middot; Sacred Muhurta &middot; Consecration &amp; Rituals</p>
         <?php else : ?>
           <p class="business-enquiry-section__description">Whether you are planning a new development, reviewing an existing facility or seeking personal Vaastu guidance, begin with a conversation about your requirements.</p>
@@ -74,7 +74,7 @@ if (!$rr_privacy_policy_url) {
           </li>
         </ul>
         <?php if ($rr_is_temple_vaastu_page) : ?>
-          <p class="business-enquiry-section__appointment">Consultations are held by appointment.</p>
+          <p class="business-enquiry-section__appointment">Consultations are held by appointment. The best way to reach us is by email or WhatsApp. Phone: 10:30 am to 7:00 pm IST. The fee is agreed individually for each project.</p>
           <div class="business-enquiry-section__emblem" aria-hidden="true">
             <span class="business-enquiry-section__emblem-halo"></span>
             <img class="business-enquiry-section__emblem-icon" src="<?php echo esc_url(get_theme_file_uri('/assets/images/temple-vaastu/contact-emblem.webp')); ?>" alt="" width="640" height="640">
@@ -83,7 +83,7 @@ if (!$rr_privacy_policy_url) {
             <span class="business-enquiry-section__emblem-flare"></span>
           </div>
         <?php else : ?>
-          <p class="business-enquiry-section__appointment">Consultations are held by appointment. Share a few details and the team will get back to you.</p>
+          <p class="business-enquiry-section__appointment">Consultations are held by appointment. The best way to reach us is by email or WhatsApp. Phone: 10:30 am to 7:00 pm IST. The fee is agreed individually for each project.</p>
         <?php endif; ?>
       </div>
       <div class="business-enquiry-form rr-reveal rr-reveal-right">
@@ -104,7 +104,7 @@ if (!$rr_privacy_policy_url) {
         <img src="<?php echo esc_url(get_theme_file_uri('/assets/images/homepage-design/ravirao-logo.webp')); ?>" alt="RAVIRAO" width="300" height="66">
       </a>
       <div class="footer-heading-v2"><span class="footer-bar-v2"></span> <span>About</span></div>
-      <p>Dr. Ravi Rao is an established astrologer and Vaastu consultant with over 30 years of experience. He specializes in corporate Astro-Vaastu analysis, Vaastu for industries, and holistic guidance for organizations and individuals.</p>
+      <p>Dr. Ravi Rao is an established astrologer and Vaastu consultant with 35+ years of experience. He specialises in corporate Astro-Vaastu analysis, Vaastu for industries, and holistic guidance for organisations and individuals.</p>
     </div>
     <div class="footer-col-v2 links">
       <div class="footer-heading-v2"><span class="footer-bar-v2"></span> <span>Links</span></div>
@@ -163,7 +163,7 @@ if (!$rr_privacy_policy_url) {
         <a class="rr-site-footer__logo" href="<?php echo esc_url(home_url('/')); ?>" aria-label="<?php echo esc_attr(get_bloginfo('name')); ?> home">
           <img src="<?php echo esc_url(get_theme_file_uri('/assets/images/homepage-design/ravirao-logo.webp')); ?>" alt="RAVIRAO" width="300" height="66">
         </a>
-        <p class="rr-site-footer__description">Specialized Astro-Vaastu guidance for businesses, industries, institutions and individuals.</p>
+        <p class="rr-site-footer__description">Specialised Astro-Vaastu guidance for businesses, industries, institutions and individuals.</p>
         <div class="rr-site-footer__follow">
           <span class="rr-eyebrow rr-eyebrow--light rr-site-footer__eyebrow">Follow</span>
           <ul class="rr-site-footer__social">

@@ -38,6 +38,14 @@ $rrj_gallery = new WP_Query([
 ]);
 
 get_header();
+
+// Without filters the Gallery is shown by sections; filtered links keep the list view.
+if ($rrj_search === '' && $rrj_type === '' && $rrj_topic === '' && !is_paged()) {
+    ravirao_gallery_render_page();
+    wp_reset_postdata();
+    get_footer();
+    return;
+}
 ?>
 <div class="rr-journal rrj-gallery-archive">
   <section class="rr-hero rr-hero--compact rr-hero--light rrj-hero rrj-hero--compact" aria-labelledby="rrj-gallery-title">

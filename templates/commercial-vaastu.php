@@ -43,7 +43,7 @@ get_header();
           <span aria-hidden="true">/</span>
           <span aria-current="page">Commercial Vaastu</span>
         </nav>
-        <p class="rr-eyebrow rr-eyebrow--light residential-vaastu__eyebrow">Specialized Vaastu Consultation / Commercial</p>
+        <p class="rr-eyebrow rr-eyebrow--light residential-vaastu__eyebrow">Specialised Vaastu Consultation / Commercial</p>
         <h1 class="rr-hero__title residential-vaastu__hero-title" id="commercial-vaastu-title">Commercial <em>Vaastu</em></h1>
         <p class="rr-hero__lead residential-vaastu__lead">Creating the Foundation for Prosperity, Stability &amp; Success</p>
         <p class="rr-hero__supporting-copy residential-vaastu__text residential-vaastu__text--hero">According to the principles of Vaastu Shastra, the design, orientation, and spatial arrangement of a commercial property play a vital role in its prosperity, stability, and long-term success.</p>
@@ -104,7 +104,7 @@ get_header();
       </div>
       <div class="residential-vaastu__highlight">
         <svg class="residential-vaastu__icon residential-vaastu__icon--small" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="M8.5 13.5 7 21l5-3 5 3-1.5-7.5"/></svg>
-        <div><b>30+ Years of Experience</b><span>Major commercial, hotel and architectural projects</span></div>
+        <div><b>35+ Years of Experience</b><span>Major commercial, hotel and architectural projects</span></div>
       </div>
       <div class="residential-vaastu__highlight">
         <svg class="residential-vaastu__icon residential-vaastu__icon--small" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 4 5.6 4 9s-1.4 6.4-4 9c-2.6-2.6-4-5.6-4-9s1.4-6.4 4-9z"/></svg>
@@ -120,7 +120,7 @@ get_header();
           'In traditional Vaastu Shastra, a commercial building is more than a physical structure. Its location, orientation, proportions, entrances, and internal arrangement influence the balance of energies within the property.',
           'A well-planned, Vaastu-compliant commercial development creates favourable conditions for financial prosperity, business stability, harmonious relationships, and long-term growth.',
           'Conversely, Vaastu imbalances may lead to financial difficulties, construction delays, legal complications, obstacles in obtaining approvals, and unexpected disruptions. Proper Vaastu planning is also traditionally associated with protection from accidents and adverse influences during construction.',
-          'With more than three decades of experience, Dr. Ravi Rao has contributed his Vaastu expertise to major commercial townships, hotel developments, and architectural projects in India and internationally.',
+          'With 35+ years of experience, Dr. Ravi Rao has contributed his Vaastu expertise to major commercial townships, hotel developments, and architectural projects in India and internationally.',
           'His experience includes projects in Spain, Italy, England, and South Africa, where he has collaborated with award-winning architects and development teams.',
           'By combining traditional Indian Vaastu wisdom with extensive practical experience, Dr. Rao provides guidance tailored to the architectural and commercial requirements of each project.',
       ],
@@ -252,7 +252,7 @@ get_header();
       <h2 class="residential-vaastu__title" id="residential-vaastu-planning-title">Plan Your Project with Expert Vaastu Guidance</h2>
       <div class="commercial-vaastu__cta-copy">
         <p>Whether you are developing a new commercial property, planning a major investment, or seeking Vaastu guidance for an existing building, the right decisions at the right stage can shape the future of your project.</p>
-        <p>Drawing upon the wisdom of traditional Vaastu Shastra and more than three decades of international consulting experience, Dr. Ravi Rao provides personalised guidance to help create commercial spaces aligned with prosperity, stability, harmony, and lasting success.</p>
+        <p>Drawing upon the wisdom of traditional Vaastu Shastra and 35+ years of international consulting experience, Dr. Ravi Rao provides personalised guidance to help create commercial spaces aligned with prosperity, stability, harmony, and lasting success.</p>
         <a class="residential-vaastu__button residential-vaastu__button--large commercial-vaastu__cta-button" href="#business-enquiry">Request a Commercial Vaastu Consultation <span aria-hidden="true">→</span></a>
       </div>
     </div>
@@ -273,7 +273,7 @@ get_header();
           ['Assess the Property', 'Examine orientation, entrances, proportions, circulation and the placement of key functional areas.'],
           ['Develop Tailored Recommendations', 'Provide project-specific Vaastu guidance that can be coordinated with developers, architects and project teams.'],
       ],
-      'expert' => 'More than three decades of Vaastu experience in India and internationally.',
+      'expert' => '35+ years of Vaastu experience in India and internationally.',
       'expert_url' => home_url('/about-us/about-dr-ravi-rao/'),
   ]); ?>
 
