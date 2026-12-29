@@ -14,6 +14,7 @@
  *   generate_lead   GoHighLevel form submitted (form_id)
  *   whatsapp_click  link to wa.me / api.whatsapp.com (link_location)
  *   phone_click     tel: link (link_location)
+ *   email_click     mailto: link (link_location)
  *   course_click    course button or link to onlineastrologyclasses.com (cta_id, link_url)
  *
  * Any link with href="#cookie-settings" (for example a custom link in the
@@ -167,6 +168,8 @@ add_action('wp_footer', function () {
     }
     if (/^tel:/i.test(href)) {
       track('phone_click', { link_location: where(a) });
+    } else if (/^mailto:/i.test(href)) {
+      track('email_click', { link_location: where(a) });
     } else if (/(^|\/\/)(wa\.me|api\.whatsapp\.com|(www\.)?whatsapp\.com)\b/i.test(href)) {
       track('whatsapp_click', { link_location: where(a) });
     } else if (/onlineastrologyclasses\.com/i.test(href) || a.matches('.rr-education-button, .jyotisha-hero__cta')) {

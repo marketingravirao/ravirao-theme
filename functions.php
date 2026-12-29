@@ -514,31 +514,3 @@ add_action('template_redirect', function () {
 add_filter('wpseo_robots', function ($robots) {
     return ravirao_theme_is_calendar_copy() ? 'noindex, follow' : $robots;
 }, 99);
-
-/**
- * Google Analytics 4 for ravirao.com (added 29 December 2026). Logged-in users are not counted.
- * Visitors from the EEA, UK and Switzerland get no analytics cookies until a consent banner is added.
- */
-add_action('wp_head', function () {
-    if (is_user_logged_in() || is_preview()) {
-        return;
-    }
-    ?>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-V53QC09G63"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']});
-gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted'});
-gtag('js', new Date());
-gtag('config', 'G-V53QC09G63');
-document.addEventListener('click', function (e) {
-  var a = e.target.closest ? e.target.closest('a[href]') : null;
-  if (!a) { return; }
-  var h = a.getAttribute('href');
-  var name = /wa\.me|whatsapp/i.test(h) ? 'whatsapp_click' : (/^tel:/i.test(h) ? 'phone_click' : (/^mailto:/i.test(h) ? 'email_click' : ''));
-  if (name) { gtag('event', name, {link_text: (a.textContent || a.getAttribute('aria-label') || '').trim().slice(0, 80)}); }
-}, true);
-</script>
-    <?php
-}, 1);
